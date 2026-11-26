@@ -1,0 +1,36 @@
+From: Giulia Rossetto <giulia.rossetto@pompe-reno.example>
+To: offerte@fornitore.example
+Subject: elenco materiale per offerta
+Date: Wed, 18 Nov 2026 09:27:30 +0100
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Part_015"
+
+------=_Part_015
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Buongiorno,
+in allegato l'elenco dei ricambi da quotare. Se qualche articolo non lo trattate segnalatecelo.
+Consegna per metà dicembre.
+
+Grazie
+Giulia Rossetto - Pompe Reno
+
+------=_Part_015
+Content-Type: text/csv; charset="utf-8"; name="ricambi_nov.csv"
+Content-Disposition: attachment; filename="ricambi_nov.csv"
+Content-Transfer-Encoding: 8bit
+
+Ns. codice;Descrizione;Quantita;UM
+PR1001;O-ring 20x2 NBR 70;100;PZ
+PR1002;O-ring 20x2,62 FKM;50;PZ
+PR1003;O-ring 22x2 NBR 70;100;PZ
+PR1010;Paraolio 35x52x8 NBR;20;PZ
+PR1011;Paraolio 35x52x8 FKM;10;PZ
+PR1012;Paraolio 35x52x10 NBR;10;PZ
+PR1020;Cuscinetto 6305 ZZ;16;PZ
+PR1021;Cuscinetto 6305 ZZ C3;8;PZ
+PR1030;Vite TCEI M6x20 inox A2;400;PZ
+PR1031;Anello seeger per foro Ø40;50;PZ
+
+------=_Part_015--

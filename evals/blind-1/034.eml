@@ -1,0 +1,24 @@
+From: Giulia Rossetto <giulia.rossetto@pompe-reno.example>
+To: offerte@fornitore.example
+Subject: Ordine di acquisto OA-2026-3321
+Date: Fri, 20 Nov 2026 16:30:45 +0100
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b034"
+
+--b034
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Buongiorno,
+in allegato ns. ordine OA-2026-3321. Vogliate confermare prezzi e data di consegna.
+
+--b034
+Content-Type: text/csv; charset="utf-8"; name="OA-2026-3321.csv"
+Content-Disposition: attachment; filename="OA-2026-3321.csv"
+Content-Transfer-Encoding: 8bit
+
+riga;descrizione;um;qta;prezzo
+1;O-ring 30x3 NBR;PZ;200;0,09
+2;Paraolio 30x52x7 NBR;PZ;40;1,85
+
+--b034--

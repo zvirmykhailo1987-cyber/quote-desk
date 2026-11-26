@@ -1,0 +1,29 @@
+From: Marta Giacomin <marta.giacomin@tessitura-lambro.example>
+To: offerte@fornitore.example
+Subject: RDO ricambi telai
+Date: Fri, 20 Nov 2026 09:33:14 +0100
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="alt029"
+
+--alt029
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Buongiorno, in tabella quanto ci occorre per i telai 4 e 7 (qu=
+antit&agrave; totali, gi&agrave; comprensive dei due telai).</p>
+<table border=3D"1">
+<tr><td><b>Q.t&agrave;</b></td><td><b>Articolo</b></td><td><b>Note</b></td></=
+tr>
+<tr><td>20</td><td>Cuscinetto 6003 2RS</td><td>&nbsp;</td></tr>
+<tr><td>20</td><td>Cuscinetto 6003 ZZ</td><td>&nbsp;</td></tr>
+<tr><td>10</td><td>Cuscinetto 6003 2RS inox</td><td>zona lavaggio</td></tr>
+<tr><td>30</td><td>Seeger per albero 17</td><td>&nbsp;</td></tr>
+<tr><td>30</td><td>Seeger 35</td><td>urgente</td></tr>
+<tr><td>8</td><td>Cinghia A 48</td><td>&nbsp;</td></tr>
+<tr><td>8</td><td>Cinghia dentata HTD 8M 800</td><td>&nbsp;</td></tr>
+<tr><td>12</td><td>Spray siliconico</td><td>&nbsp;</td></tr>
+</table>
+<p>Marta Giacomin<br>Tessitura Lambro S.r.l.</p></body></html>
+
+--alt029--

@@ -1,0 +1,19 @@
+From: Ufficio Acquisti <acquisti@automazioni-emilia.example>
+To: offerte@fornitore.example
+Subject: richiesta quotazione
+Date: Wed, 18 Nov 2026 14:50:26 +0100
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Buongiorno, chiediamo quotazione per i seguenti vs. codici:
+
+VTC-05016-12B   pz 600
+DAD-05-Z   pz 600
+CUS-6002-ZZ   pz 20
+RAC-Y08   pz 30
+TUB-U06-N   mt 200
+VTC-08030-8Z vite TCEI M8x30 inox A2   pz 200
+INT-2PC06   pz 4
+
+Restiamo in attesa, grazie.

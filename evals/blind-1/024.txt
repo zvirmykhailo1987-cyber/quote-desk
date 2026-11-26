@@ -1,0 +1,19 @@
+Da: Chiara Fabris <chiara.fabris@agrumi-simeto.example>
+Oggetto: preventivo materiale elettrico
+Data: 2026-11-19
+
+Salve, preventivo per quadro nuova linea:
+
+- cavo FG16OR16 5G4  mt. 80
+- cavo FG16OR16 3G1,5 mt. 150
+- cavo FG16OR16 3x2,5 mt. 50
+- cordina FS17 1,5 mmq nero 2 matasse
+- cordina FS17 1,5 mmq blu 2 matasse
+- cordina FS17 6 mmq giallo-verde 100 m
+- magnetotermico 4P C32 n. 2
+- magnetotermico 1P+N C16 n. 8
+- magnetotermico 2P D16 n. 2
+- pressacavi M20 ottone n. 30
+- pressacavi M25 n. 20
+
+Grazie
