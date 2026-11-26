@@ -20,6 +20,14 @@ MAIL = parse(
     "Da: a <a@b.example>\nOggetto: x\n\nvorrei i soliti, 30 pz del paraolio grande 40x62x8 NBR\ne basta\nCordiali saluti\nMario Rossi",
     received="2026-11-23",
 )
+
+
+@pytest.fixture(autouse=True)
+def _fake_clients_may_answer(monkeypatch):
+    # every client in this file is a fake one; CI sets QUOTEDESK_REPLAY_ONLY=1 so that no real model is ever called
+    monkeypatch.delenv("QUOTEDESK_REPLAY_ONLY", raising=False)
+
+
 GOOD = {
     "text": "paraolio grande 40x62x8 NBR",
     "qty": "30",

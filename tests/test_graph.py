@@ -409,7 +409,8 @@ def model(answer, tmp_path):
 HARD = "i soliti 30 del paraolio 40x62x8 NBR vanno bene\n10 cuscinetti 6204 2RS"
 
 
-async def test_model_fills_only_what_rules_left(cat, matcher, tmp_path):
+async def test_model_fills_only_what_rules_left(cat, matcher, tmp_path, monkeypatch):
+    monkeypatch.delenv("QUOTEDESK_REPLAY_ONLY", raising=False)  # the client is a fake one; CI sets it so no real model is called
     good = {
         "lines": [
             {"text": "paraolio 40x62x8 NBR", "qty": "30", "unit": "", "source": [2], "quote": "30 del paraolio 40x62x8 NBR"},
