@@ -1,0 +1,26 @@
+From:
+ Amministrazione Tessitura Lambro <amministrazione@tessitura-lambro.example>
+Subject: Riscontro scadenze novembre
+To: offerte@utensileria-nordest.example
+Date: Tue, 24 Nov 2026 08:21:00 +0100
+Message-ID: <202611240821.071@tessitura-lambro.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8682208637766073688=="
+
+--===============8682208637766073688==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Buongiorno, in allegato l'elenco delle partite aperte che risultano a noi. Ci confermate che le due fatture sono già saldate?
+
+--===============8682208637766073688==
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="partite.csv"
+MIME-Version: 1.0
+
+ZmF0dHVyYTtkYXRhO2FydGljb2xpO3F1YW50aXRhO2ltcG9ydG8KMjE5ODszMC8wOS8yMDI2O2Np
+bmdoaWUgU1BaIDEwMDA7MjA7MTE4LDQwCjIyNDA7MzEvMTAvMjAyNjtjdXNjaW5ldHRpIDYwMDIg
+Wlo7MzA7NjQsNTAK
+
+--===============8682208637766073688==--

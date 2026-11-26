@@ -1,0 +1,31 @@
+From: Nicola Ferro <nicola.ferro@automazioni-emilia.example>
+Subject: Richiesta offerta commessa 26-311
+To: offerte@utensileria-nordest.example
+Date: Thu, 19 Nov 2026 08:50:00 +0100
+Message-ID: <202611190850.042@automazioni-emilia.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0562506586601381749=="
+
+--===============0562506586601381749==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Buongiorno,
+in allegato la lista della commessa 26-311 da quotare.
+
+Nicola Ferro
+
+--===============0562506586601381749==
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="lista_26-311.csv"
+MIME-Version: 1.0
+
+cG9zO25zIGNvZGljZTtkZXNjcml6aW9uZTt1bTtxdWFudGl0YQoxO0FFMTAwMzI7UmFjY29yZG8g
+cmFwaWRvIGRpcml0dG8gdHVibyAxMCBmaWxldHRvIDEvNDtwejsyMAoyO0FFMTAwNDc7UmFjY29y
+ZG8gcmFwaWRvIGdvbWl0byB0dWJvIDQgZmlsZXR0byBNNTtwejs0MAozO0FFMjAwMTE7VHVibyBQ
+QTEyIDEweDcgbmVybzttOzc1CjQ7QUUzMTAwMjtQcmVzc2FjYXZvIE0yNSBueWxvbjtwejszMAo1
+O0FFNDA1MDA7RWxldHRyb3ZhbHZvbGEgNS8yIEcxLzggMjQgVmNjO3B6OzMKNjtBRTU1MTIwO1Zp
+dGUgVENFSSBNNHgxNiBpbm94IEEyO3B6OzQwMAo=
+
+--===============0562506586601381749==--

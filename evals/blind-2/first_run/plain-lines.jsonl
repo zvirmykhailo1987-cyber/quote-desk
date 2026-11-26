@@ -1,0 +1,134 @@
+{"mail": "001.eml", "kind": "richiesta", "text": "rondelle piane M10 zincate", "expect": "ok", "why": "", "sku": "RON-10-Z", "qty_item": "400", "result": "taken, right", "got": "RON-10-Z", "qty": "400"}
+{"mail": "001.eml", "kind": "richiesta", "text": "dadi M10 zincati", "expect": "ok", "why": "", "sku": "DAD-10-Z", "qty_item": "200", "result": "taken, right", "got": "DAD-10-Z", "qty": "200"}
+{"mail": "001.eml", "kind": "richiesta", "text": "viti TE M10x40 8.8 zincate tutto filetto", "expect": "ok", "why": "", "sku": "VTE-10040-8Z", "qty_item": "200", "result": "taken, right", "got": "VTE-10040-8Z", "qty": "200"}
+{"mail": "002.txt", "kind": "richiesta", "text": "UCP 206", "expect": "ok", "why": "", "sku": "SUP-UCP206", "qty_item": "2", "result": "taken, right", "got": "SUP-UCP206", "qty": "2"}
+{"mail": "002.txt", "kind": "richiesta", "text": "6304 2RS C3", "expect": "ok", "why": "", "sku": "CUS-6304-2RSC3", "qty_item": "4", "result": "taken, right", "got": "CUS-6304-2RSC3", "qty": "4"}
+{"mail": "002.txt", "kind": "richiesta", "text": "6206-ZZ", "expect": "ok", "why": "", "sku": "CUS-6206-ZZ", "qty_item": "10", "result": "taken, right", "got": "CUS-6206-ZZ", "qty": "10"}
+{"mail": "002.txt", "kind": "richiesta", "text": "6205-2RS", "expect": "ok", "why": "", "sku": "CUS-6205-2RS", "qty_item": "10", "result": "taken, right", "got": "CUS-6205-2RS", "qty": "10"}
+{"mail": "003.eml", "kind": "richiesta", "text": "paraolio 40x62x8 viton", "expect": "ok", "why": "", "sku": "PAR-406208-F", "qty_item": "5", "result": "taken, right", "got": "PAR-406208-F", "qty": "5"}
+{"mail": "003.eml", "kind": "richiesta", "text": "paraolio 35x52x8 NBR", "expect": "ok", "why": "", "sku": "PAR-355208-N", "qty_item": "10", "result": "taken, right", "got": "PAR-355208-N", "qty": "10"}
+{"mail": "003.eml", "kind": "richiesta", "text": "cinghia SPA 1250", "expect": "ok", "why": "", "sku": "CIN-SPA1250", "qty_item": "6", "result": "taken, right", "got": "CIN-SPA1250", "qty": "6"}
+{"mail": "003.eml", "kind": "richiesta", "text": "cinghia B 60", "expect": "ok", "why": "", "sku": "CIN-B60", "qty_item": "2", "result": "taken, right", "got": "CIN-B60", "qty": "2"}
+{"mail": "003.eml", "kind": "richiesta", "text": "cinghia A 42", "expect": "ok", "why": "", "sku": "CIN-A42", "qty_item": "4", "result": "taken, right", "got": "CIN-A42", "qty": "4"}
+{"mail": "004.eml", "kind": "richiesta", "text": "chiave a brugola da 6", "expect": "ok", "why": "", "sku": "CHB-060", "qty_item": "1", "result": "held, right", "got": "CHB-060", "qty": "1"}
+{"mail": "004.eml", "kind": "richiesta", "text": "maschi M6 per fori passanti", "expect": "ok", "why": "", "sku": "MAS-06P", "qty_item": "5", "result": "held, right", "got": "MAS-06P", "qty": "5"}
+{"mail": "004.eml", "kind": "richiesta", "text": "maschi M8 per fori ciechi", "expect": "ok", "why": "", "sku": "MAS-08C", "qty_item": "5", "result": "held, right", "got": "MAS-08C", "qty": "5"}
+{"mail": "004.eml", "kind": "richiesta", "text": "punte HSS-Co Ø 10,2", "expect": "ask", "why": "not_found", "sku": null, "qty_item": null, "result": "asked", "got": null, "qty": null}
+{"mail": "004.eml", "kind": "richiesta", "text": "punte HSS-Co Ø 8,5", "expect": "ok", "why": "", "sku": "PUN-C085", "qty_item": "10", "result": "held, right", "got": "PUN-C085", "qty": "10"}
+{"mail": "005.eml", "kind": "richiesta", "text": "tubo poliuretano 8x5,5 blu", "expect": "ok", "why": "", "sku": "TUB-U08-B", "qty_item": "100", "result": "taken, right", "got": "TUB-U08-B", "qty": "100"}
+{"mail": "005.eml", "kind": "richiesta", "text": "raccordi rapidi a T tubo 8", "expect": "ok", "why": "", "sku": "RAC-T08", "qty_item": "10", "result": "taken, right", "got": "RAC-T08", "qty": "10"}
+{"mail": "005.eml", "kind": "richiesta", "text": "raccordi rapidi a gomito tubo 6 filetto 1/8", "expect": "ok", "why": "", "sku": "RAC-G06-18", "qty_item": "20", "result": "taken, right", "got": "RAC-G06-18", "qty": "20"}
+{"mail": "005.eml", "kind": "richiesta", "text": "raccordi rapidi diritti tubo 8 filetto 1/4", "expect": "ok", "why": "", "sku": "RAC-D08-14", "qty_item": "50", "result": "taken, right", "got": "RAC-D08-14", "qty": "50"}
+{"mail": "006.eml", "kind": "richiesta", "text": "scarpe antinfortunistiche basse S3 taglia 43", "expect": "ok", "why": "", "sku": "SCA-S343", "qty_item": "3", "result": "taken, right", "got": "SCA-S343", "qty": "3"}
+{"mail": "006.eml", "kind": "richiesta", "text": "mascherine FFP2 senza valvola", "expect": "ok", "why": "", "sku": "MSK-2N", "qty_item": "40", "result": "taken, right", "got": "MSK-2N", "qty": "40"}
+{"mail": "006.eml", "kind": "richiesta", "text": "occhiali di protezione trasparenti", "expect": "ok", "why": "", "sku": "OCC-T", "qty_item": "6", "result": "taken, right", "got": "OCC-T", "qty": "6"}
+{"mail": "006.eml", "kind": "richiesta", "text": "guanti nitrile tg. 10", "expect": "ok", "why": "", "sku": "GUA-N10", "qty_item": "12", "result": "taken, right", "got": "GUA-N10", "qty": "12"}
+{"mail": "006.eml", "kind": "richiesta", "text": "guanti nitrile tg. 9", "expect": "ok", "why": "", "sku": "GUA-N09", "qty_item": "24", "result": "taken, right", "got": "GUA-N09", "qty": "24"}
+{"mail": "007.eml", "kind": "richiesta", "text": "pressacavi M20 nylon", "expect": "ok", "why": "", "sku": "PRE-20-N", "qty_item": "20", "result": "held, right", "got": "PRE-20-N", "qty": "20"}
+{"mail": "007.eml", "kind": "richiesta", "text": "cavo FG16OR16 5G6", "expect": "ok", "why": "", "sku": "CAV-5G060", "qty_item": "100", "result": "held, right", "got": "CAV-5G060", "qty": "100"}
+{"mail": "007.eml", "kind": "richiesta", "text": "cavo FG16OR16 3G2,5", "expect": "ok", "why": "", "sku": "CAV-3G025", "qty_item": "200", "result": "held, right", "got": "CAV-3G025", "qty": "200"}
+{"mail": "007.eml", "kind": "richiesta", "text": "magnetotermici 2P C10", "expect": "ok", "why": "", "sku": "INT-2PC10", "qty_item": "10", "result": "held, right", "got": "INT-2PC10", "qty": "10"}
+{"mail": "007.eml", "kind": "richiesta", "text": "interruttori magnetotermici 4P C16 6 kA", "expect": "ok", "why": "", "sku": "INT-4PC16", "qty_item": "5", "result": "held, right", "got": "INT-4PC16", "qty": "5"}
+{"mail": "008.eml", "kind": "richiesta", "text": "golfari maschio M12", "expect": "ok", "why": "", "sku": "GOL-M12", "qty_item": "4", "result": "held, right", "got": "GOL-M12", "qty": "4"}
+{"mail": "008.eml", "kind": "richiesta", "text": "tasselli nylon 12x60", "expect": "ok", "why": "", "sku": "TAS-12060", "qty_item": "100", "result": "held, right", "got": "TAS-12060", "qty": "100"}
+{"mail": "008.eml", "kind": "richiesta", "text": "rondelle fascia larga M12 zincate", "expect": "ok", "why": "", "sku": "ROL-12-Z", "qty_item": "100", "result": "held, right", "got": "ROL-12-Z", "qty": "100"}
+{"mail": "008.eml", "kind": "richiesta", "text": "dadi M12 zincati", "expect": "ok", "why": "", "sku": "DAD-12-Z", "qty_item": "100", "result": "held, right", "got": "DAD-12-Z", "qty": "100"}
+{"mail": "008.eml", "kind": "richiesta", "text": "barre filettate M12 zincate", "expect": "ok", "why": "", "sku": "BAR-121-Z", "qty_item": "10", "result": "held, right", "got": "BAR-121-Z", "qty": "10"}
+{"mail": "009.eml", "kind": "richiesta", "text": "valvola a sfera ottone 1\" FF", "expect": "ok", "why": "", "sku": "VAL-O25-FF", "qty_item": "2", "result": "taken, right", "got": "VAL-O25-FF", "qty": "2"}
+{"mail": "009.eml", "kind": "richiesta", "text": "paraolio 30x47x7", "expect": "ask", "why": "ambiguous", "sku": null, "qty_item": null, "result": "asked", "got": null, "qty": null}
+{"mail": "009.eml", "kind": "richiesta", "text": "O-ring 30x3,53", "expect": "ask", "why": "ambiguous", "sku": null, "qty_item": null, "result": "asked", "got": null, "qty": null}
+{"mail": "009.eml", "kind": "richiesta", "text": "O-ring 25x3 FKM", "expect": "ok", "why": "", "sku": "ORI-025300-F", "qty_item": "50", "result": "taken, right", "got": "ORI-025300-F", "qty": "50"}
+{"mail": "009.eml", "kind": "richiesta", "text": "O-ring 20x2 NBR", "expect": "ok", "why": "", "sku": "ORI-020200-N", "qty_item": "50", "result": "taken, right", "got": "ORI-020200-N", "qty": "50"}
+{"mail": "010.eml", "kind": "richiesta", "text": "spray sbloccante", "expect": "ok", "why": "", "sku": "SPR-SBL", "qty_item": "2", "result": "held, right", "got": "SPR-SBL", "qty": "2"}
+{"mail": "010.eml", "kind": "richiesta", "text": "supporti UCF 207", "expect": "ok", "why": "", "sku": "SUP-UCF207", "qty_item": "4", "result": "held, right", "got": "SUP-UCF207", "qty": "4"}
+{"mail": "010.eml", "kind": "richiesta", "text": "cinghie SPZ 1120", "expect": "ok", "why": "", "sku": "CIN-SPZ1120", "qty_item": "3", "result": "held, right", "got": "CIN-SPZ1120", "qty": "3"}
+{"mail": "010.eml", "kind": "richiesta", "text": "giunti di catena 10B-1", "expect": "ok", "why": "", "sku": "GIU-10B1", "qty_item": "2", "result": "held, right", "got": "GIU-10B1", "qty": "2"}
+{"mail": "010.eml", "kind": "richiesta", "text": "catena 10B-1", "expect": "ok", "why": "", "sku": "CAT-10B1", "qty_item": "12", "result": "held, right", "got": "CAT-10B1", "qty": "12"}
+{"mail": "011.eml", "kind": "richiesta", "text": "spray zinco chiaro", "expect": "ok", "why": "", "sku": "SPR-ZIN", "qty_item": "12", "result": "held, right", "got": "SPR-ZIN", "qty": "12"}
+{"mail": "011.eml", "kind": "richiesta", "text": "grasso al litio EP2 400 g", "expect": "ok", "why": "", "sku": "GRA-400G", "qty_item": "12", "result": "held, right", "got": "GRA-400G", "qty": "12"}
+{"mail": "011.eml", "kind": "richiesta", "text": "olio per riduttori ISO VG 220 da 20 litri", "expect": "ok", "why": "", "sku": "OLI-R220-020", "qty_item": "2", "result": "asked", "got": "OLI-R220-020", "qty": null}
+{"mail": "011.eml", "kind": "richiesta", "text": "olio idraulico ISO 46 da 200 l", "expect": "ok", "why": "", "sku": "OLI-H46-200", "qty_item": "1", "result": "asked", "got": "OLI-H46-200", "qty": null}
+{"mail": "012.eml", "kind": "richiesta", "text": "carta abrasiva in fogli grana 120", "expect": "ok", "why": "", "sku": "CAR-120", "qty_item": "100", "result": "held, right", "got": "CAR-120", "qty": "100"}
+{"mail": "012.eml", "kind": "richiesta", "text": "dischi lamellari 125 grana 60 inox", "expect": "ok", "why": "", "sku": "DIL-125060-I", "qty_item": "20", "result": "held, right", "got": "DIL-125060-I", "qty": "20"}
+{"mail": "012.eml", "kind": "richiesta", "text": "dischi da taglio 230x2,5 acciaio", "expect": "ok", "why": "", "sku": "DIT-23025-A", "qty_item": "25", "result": "held, right", "got": "DIT-23025-A", "qty": "25"}
+{"mail": "012.eml", "kind": "richiesta", "text": "dischi da taglio 125x1 inox", "expect": "ok", "why": "", "sku": "DIT-12510-I", "qty_item": "50", "result": "held, right", "got": "DIT-12510-I", "qty": "50"}
+{"mail": "013.eml", "kind": "richiesta", "text": "chiave combinata da 17", "expect": "ok", "why": "", "sku": "CHC-17", "qty_item": "2", "result": "taken, right", "got": "CHC-17", "qty": "2"}
+{"mail": "013.eml", "kind": "richiesta", "text": "rondelle grower M8", "expect": "ask", "why": "ambiguous", "sku": null, "qty_item": null, "result": "asked", "got": null, "qty": null}
+{"mail": "013.eml", "kind": "richiesta", "text": "dadi autobloccanti M8 zincati", "expect": "ok", "why": "", "sku": "DAU-08-Z", "qty_item": "100", "result": "taken, right", "got": "DAU-08-Z", "qty": "100"}
+{"mail": "013.eml", "kind": "richiesta", "text": "viti TCEI M8x30", "expect": "ask", "why": "ambiguous", "sku": null, "qty_item": null, "result": "asked", "got": null, "qty": null}
+{"mail": "014.eml", "kind": "richiesta", "text": "nippli ottone 1/2\"", "expect": "ok", "why": "", "sku": "ROT-N12", "qty_item": "10", "result": "held, right", "got": "ROT-N12", "qty": "10"}
+{"mail": "014.eml", "kind": "richiesta", "text": "fascette stringitubo 20-32 W4", "expect": "ok", "why": "", "sku": "FAI-2032-W4", "qty_item": "30", "result": "held, right", "got": "FAI-2032-W4", "qty": "30"}
+{"mail": "014.eml", "kind": "richiesta", "text": "rondelle M8 inox", "expect": "ok", "why": "", "sku": "RON-08-A2", "qty_item": "200", "result": "held, right", "got": "RON-08-A2", "qty": "200"}
+{"mail": "014.eml", "kind": "richiesta", "text": "dadi M8 inox A2", "expect": "ok", "why": "", "sku": "DAD-08-A2", "qty_item": "100", "result": "held, right", "got": "DAD-08-A2", "qty": "100"}
+{"mail": "014.eml", "kind": "richiesta", "text": "viti TE M8x25 inox A2", "expect": "ok", "why": "", "sku": "VTE-08025-A2", "qty_item": "100", "result": "held, right", "got": "VTE-08025-A2", "qty": "100"}
+{"mail": "015.txt", "kind": "richiesta", "text": "olio alimentare per catene da 5 litri", "expect": "ask", "why": "not_found", "sku": null, "qty_item": null, "result": "asked", "got": null, "qty": null}
+{"mail": "015.txt", "kind": "richiesta", "text": "guanti nitrile taglia 8", "expect": "ok", "why": "", "sku": "GUA-N08", "qty_item": "5", "result": "held, right", "got": "GUA-N08", "qty": "5"}
+{"mail": "015.txt", "kind": "richiesta", "text": "o-ring 40x3,53 viton", "expect": "ok", "why": "", "sku": "ORI-040353-F", "qty_item": "20", "result": "held, right", "got": "ORI-040353-F", "qty": "20"}
+{"mail": "015.txt", "kind": "richiesta", "text": "cuscinetti 6208 ZZ", "expect": "ok", "why": "", "sku": "CUS-6208-ZZ", "qty_item": "2", "result": "held, right", "got": "CUS-6208-ZZ", "qty": "2"}
+{"mail": "015.txt", "kind": "richiesta", "text": "paraoli 45x62x8 NBR", "expect": "ok", "why": "", "sku": "PAR-456208-N", "qty_item": "3", "result": "held, right", "got": "PAR-456208-N", "qty": "3"}
+{"mail": "016.eml", "kind": "richiesta", "text": "seeger per foro 80", "expect": "ask", "why": "not_found", "sku": null, "qty_item": null, "result": "asked", "got": null, "qty": null}
+{"mail": "016.eml", "kind": "richiesta", "text": "seeger per albero 40", "expect": "ok", "why": "", "sku": "SEA-040", "qty_item": "10", "result": "held, right", "got": "SEA-040", "qty": "10"}
+{"mail": "016.eml", "kind": "richiesta", "text": "supporto UCP 208", "expect": "ok", "why": "", "sku": "SUP-UCP208", "qty_item": "8", "result": "held, right", "got": "SUP-UCP208", "qty": "8"}
+{"mail": "016.eml", "kind": "richiesta", "text": "cuscinetto 6310 ZZ", "expect": "ok", "why": "", "sku": "CUS-6310-ZZ", "qty_item": "4", "result": "held, right", "got": "CUS-6310-ZZ", "qty": "4"}
+{"mail": "016.eml", "kind": "richiesta", "text": "cuscinetto 6308 2RS", "expect": "ok", "why": "", "sku": "CUS-6308-2RS", "qty_item": "6", "result": "held, right", "got": "CUS-6308-2RS", "qty": "6"}
+{"mail": "016.eml", "kind": "richiesta", "text": "cuscinetto 22210 E", "expect": "ask", "why": "not_found", "sku": null, "qty_item": null, "result": "asked", "got": null, "qty": null}
+{"mail": "017.eml", "kind": "richiesta", "text": "spine cilindriche 6x30", "expect": "ok", "why": "", "sku": "SPI-06030", "qty_item": "50", "result": "held, right", "got": "SPI-06030", "qty": "50"}
+{"mail": "017.eml", "kind": "richiesta", "text": "dentata 5M 500 larghezza 15", "expect": "ask", "why": "not_found", "sku": null, "qty_item": null, "result": "asked", "got": null, "qty": null}
+{"mail": "017.eml", "kind": "richiesta", "text": "A 32", "expect": "ok", "why": "", "sku": "CIN-A32", "qty_item": "5", "result": "asked", "got": null, "qty": null}
+{"mail": "017.eml", "kind": "richiesta", "text": "SPZ 1000", "expect": "ok", "why": "", "sku": "CIN-SPZ1000", "qty_item": "10", "result": "asked", "got": null, "qty": null}
+{"mail": "017.eml", "kind": "richiesta", "text": "SPZ 900", "expect": "ok", "why": "", "sku": "CIN-SPZ900", "qty_item": "10", "result": "asked", "got": null, "qty": null}
+{"mail": "018.eml", "kind": "richiesta", "text": "nastro isolante nero", "expect": "ok", "why": "", "sku": "NAS-NE", "qty_item": "10", "result": "taken, right", "got": "NAS-NE", "qty": "10"}
+{"mail": "018.eml", "kind": "richiesta", "text": "fascette nylon 4,8x300 nere", "expect": "ok", "why": "", "sku": "FAS-48300-B", "qty_item": "500", "result": "taken, right", "got": "FAS-48300-B", "qty": "500"}
+{"mail": "018.eml", "kind": "richiesta", "text": "cordina FS17 2,5 giallo-verde", "expect": "ok", "why": "", "sku": "COR-025-GV", "qty_item": "100", "result": "taken, right", "got": "COR-025-GV", "qty": "100"}
+{"mail": "018.eml", "kind": "richiesta", "text": "cordina FS17 1,5 blu", "expect": "ok", "why": "", "sku": "COR-015-BL", "qty_item": "200", "result": "taken, right", "got": "COR-015-BL", "qty": "200"}
+{"mail": "018.eml", "kind": "richiesta", "text": "cordina FS17 1,5 nera", "expect": "ok", "why": "", "sku": "COR-015-NE", "qty_item": "200", "result": "taken, right", "got": "COR-015-NE", "qty": "200"}
+{"mail": "019.eml", "kind": "richiesta", "text": "8x40", "expect": "ok", "why": "", "sku": "SPI-08040", "qty_item": "50", "result": "held, right", "got": "SPI-08040", "qty": "50"}
+{"mail": "019.eml", "kind": "richiesta", "text": "M12x80", "expect": "ok", "why": "", "sku": "VTC-12080-12B", "qty_item": "50", "result": "held, right", "got": "VTC-12080-12B", "qty": "50"}
+{"mail": "019.eml", "kind": "richiesta", "text": "M10x60", "expect": "ok", "why": "", "sku": "VTC-10060-12B", "qty_item": "100", "result": "held, right", "got": "VTC-10060-12B", "qty": "100"}
+{"mail": "019.eml", "kind": "richiesta", "text": "M8x40", "expect": "ok", "why": "", "sku": "VTC-08040-12B", "qty_item": "100", "result": "held, right", "got": "VTC-08040-12B", "qty": "100"}
+{"mail": "019.eml", "kind": "richiesta", "text": "M6x20", "expect": "ok", "why": "", "sku": "VTC-06020-12B", "qty_item": "200", "result": "held, right", "got": "VTC-06020-12B", "qty": "200"}
+{"mail": "020.eml", "kind": "richiesta", "text": "grilli dritti inox 10 mm", "expect": "ask", "why": "not_found", "sku": null, "qty_item": null, "result": "asked", "got": null, "qty": null}
+{"mail": "020.eml", "kind": "richiesta", "text": "golfari femmina M16", "expect": "ok", "why": "", "sku": "GOL-F16", "qty_item": "8", "result": "held, right", "got": "GOL-F16", "qty": "8"}
+{"mail": "020.eml", "kind": "richiesta", "text": "fascette stringitubo 40-60 W4", "expect": "ok", "why": "", "sku": "FAI-4060-W4", "qty_item": "20", "result": "held, right", "got": "FAI-4060-W4", "qty": "20"}
+{"mail": "020.eml", "kind": "richiesta", "text": "valvola a sfera inox 2\" FF", "expect": "ok", "why": "", "sku": "VAL-X50-FF", "qty_item": "1", "result": "held, right", "got": "VAL-X50-FF", "qty": "1"}
+{"mail": "020.eml", "kind": "richiesta", "text": "valvole a sfera inox 1/2\" FF", "expect": "ok", "why": "", "sku": "VAL-X15-FF", "qty_item": "4", "result": "held, right", "got": "VAL-X15-FF", "qty": "4"}
+{"mail": "021.eml", "kind": "richiesta", "text": "fascette nylon 3,6x200 naturali", "expect": "ok", "why": "", "sku": "FAS-36200-N", "qty_item": "1000", "result": "taken, right", "got": "FAS-36200-N", "qty": "1000"}
+{"mail": "021.eml", "kind": "richiesta", "text": "raccordi rapidi intermedi diritti tubo 6", "expect": "ok", "why": "", "sku": "RAC-I06", "qty_item": "10", "result": "asked", "got": null, "qty": null}
+{"mail": "021.eml", "kind": "richiesta", "text": "raccordi rapidi a Y tubo 6", "expect": "ok", "why": "", "sku": "RAC-Y06", "qty_item": "10", "result": "taken, right", "got": "RAC-Y06", "qty": "10"}
+{"mail": "021.eml", "kind": "richiesta", "text": "tubo PU 6x4 nero", "expect": "ok", "why": "", "sku": "TUB-U06-N", "qty_item": "100", "result": "taken, right", "got": "TUB-U06-N", "qty": "100"}
+{"mail": "022.eml", "kind": "richiesta", "text": "cuscinetti 6305-2RS C3", "expect": "ok", "why": "", "sku": "CUS-6305-2RSC3", "qty_item": "4", "result": "taken, right", "got": "CUS-6305-2RSC3", "qty": "4"}
+{"mail": "023.eml", "kind": "richiesta", "text": "mascherine FFP3 con valvola", "expect": "ok", "why": "", "sku": "MSK-3V", "qty_item": "10", "result": "taken, right", "got": "MSK-3V", "qty": "10"}
+{"mail": "023.eml", "kind": "richiesta", "text": "caschi di protezione bianchi", "expect": "ok", "why": "", "sku": "CAS-BI", "qty_item": "5", "result": "taken, right", "got": "CAS-BI", "qty": "5"}
+{"mail": "023.eml", "kind": "richiesta", "text": "cuffie antirumore SNR 33", "expect": "ok", "why": "", "sku": "CUF-33", "qty_item": "2", "result": "taken, right", "got": "CUF-33", "qty": "2"}
+{"mail": "024.eml", "kind": "richiesta", "text": "barre filettate M8 inox", "expect": "ok", "why": "", "sku": "BAR-081-A2", "qty_item": "5", "result": "held, right", "got": "BAR-081-A2", "qty": "5"}
+{"mail": "024.eml", "kind": "richiesta", "text": "rondelle fascia larga M6 inox A2", "expect": "ok", "why": "", "sku": "ROL-06-A2", "qty_item": "200", "result": "held, right", "got": "ROL-06-A2", "qty": "200"}
+{"mail": "024.eml", "kind": "richiesta", "text": "dadi autobloccanti M6 inox A2", "expect": "ok", "why": "", "sku": "DAU-06-A2", "qty_item": "200", "result": "held, right", "got": "DAU-06-A2", "qty": "200"}
+{"mail": "024.eml", "kind": "richiesta", "text": "viti testa bombata M5x16 inox", "expect": "ok", "why": "", "sku": "VTB-05016-A2", "qty_item": "200", "result": "held, right", "got": "VTB-05016-A2", "qty": "200"}
+{"mail": "024.eml", "kind": "richiesta", "text": "viti TSPEI M6x20 inox A2", "expect": "ok", "why": "", "sku": "VTS-06020-A2", "qty_item": "200", "result": "held, right", "got": "VTS-06020-A2", "qty": "200"}
+{"mail": "025.eml", "kind": "richiesta", "text": "pressacavo M32 ottone", "expect": "ok", "why": "", "sku": "PRE-32-O", "qty_item": "10", "result": "held, right", "got": "PRE-32-O", "qty": "10"}
+{"mail": "025.eml", "kind": "richiesta", "text": "cavo FG16OR16 4G10", "expect": "ok", "why": "", "sku": "CAV-4G100", "qty_item": "50", "result": "held, right", "got": "CAV-4G100", "qty": "50"}
+{"mail": "025.eml", "kind": "richiesta", "text": "magnetotermico 3P 25A", "expect": "ask", "why": "ambiguous", "sku": null, "qty_item": null, "result": "asked", "got": null, "qty": null}
+{"mail": "025.eml", "kind": "richiesta", "text": "magnetotermico 4P C32", "expect": "ok", "why": "", "sku": "INT-4PC32", "qty_item": "2", "result": "held, right", "got": "INT-4PC32", "qty": "2"}
+{"mail": "026.txt", "kind": "richiesta", "text": "maschi M10", "expect": "ask", "why": "ambiguous", "sku": null, "qty_item": null, "result": "asked", "got": null, "qty": null}
+{"mail": "026.txt", "kind": "richiesta", "text": "bussole da 24", "expect": "ok", "why": "", "sku": "BUS-24", "qty_item": "2", "result": "held, right", "got": "BUS-24", "qty": "2"}
+{"mail": "026.txt", "kind": "richiesta", "text": "punte SDS-plus 10x160", "expect": "ok", "why": "", "sku": "PUM-10", "qty_item": "4", "result": "held, right", "got": "PUM-10", "qty": "4"}
+{"mail": "026.txt", "kind": "richiesta", "text": "punte HSS 13", "expect": "ok", "why": "", "sku": "PUN-H130", "qty_item": "5", "result": "held, right", "got": "PUN-H130", "qty": "5"}
+{"mail": "026.txt", "kind": "richiesta", "text": "punte HSS 8", "expect": "ok", "why": "", "sku": "PUN-H080", "qty_item": "10", "result": "held, right", "got": "PUN-H080", "qty": "10"}
+{"mail": "026.txt", "kind": "richiesta", "text": "punte HSS 6,5", "expect": "ok", "why": "", "sku": "PUN-H065", "qty_item": "10", "result": "held, right", "got": "PUN-H065", "qty": "10"}
+{"mail": "027.eml", "kind": "richiesta", "text": "frenafiletti medio 10 ml", "expect": "ok", "why": "", "sku": "FRE-M10", "qty_item": "4", "result": "held, right", "got": "FRE-M10", "qty": "4"}
+{"mail": "027.eml", "kind": "richiesta", "text": "frenafiletti forte 50 ml", "expect": "ok", "why": "", "sku": "FRE-F50", "qty_item": "2", "result": "held, right", "got": "FRE-F50", "qty": "2"}
+{"mail": "027.eml", "kind": "richiesta", "text": "olio idraulico VG 68 tanica 20 litri", "expect": "ok", "why": "", "sku": "OLI-H68-020", "qty_item": "3", "result": "held, right", "got": "OLI-H68-020", "qty": "3"}
+{"mail": "027.eml", "kind": "richiesta", "text": "grasso al litio EP2 barattolo 1 kg", "expect": "ok", "why": "", "sku": "GRA-1KG", "qty_item": "6", "result": "held, right", "got": "GRA-1KG", "qty": "6"}
+{"mail": "027.eml", "kind": "richiesta", "text": "grasso al litio EP2 secchio 18 kg", "expect": "ok", "why": "", "sku": "GRA-18KG", "qty_item": "1", "result": "held, right", "got": "GRA-18KG", "qty": "1"}
+{"mail": "028.eml", "kind": "richiesta", "text": "Paraolio 25x40x7 NBR", "expect": "ok", "why": "", "sku": "PAR-254007-N", "qty_item": "10", "result": "held, right", "got": "PAR-254007-N", "qty": "10"}
+{"mail": "028.eml", "kind": "richiesta", "text": "Linguetta 8x7x40", "expect": "ok", "why": "", "sku": "LIN-0807040", "qty_item": "10", "result": "held, right", "got": "LIN-0807040", "qty": "10"}
+{"mail": "028.eml", "kind": "richiesta", "text": "Supporto UCF 205", "expect": "ok", "why": "", "sku": "SUP-UCF205", "qty_item": "4", "result": "held, right", "got": "SUP-UCF205", "qty": "4"}
+{"mail": "028.eml", "kind": "richiesta", "text": "Cuscinetto 6204-2RS", "expect": "ok", "why": "", "sku": "CUS-6204-2RS", "qty_item": "20", "result": "held, right", "got": "CUS-6204-2RS", "qty": "20"}
+{"mail": "028.eml", "kind": "richiesta", "text": "Cuscinetto 6203-ZZ", "expect": "ok", "why": "", "sku": "CUS-6203-ZZ", "qty_item": "20", "result": "held, right", "got": "CUS-6203-ZZ", "qty": "20"}
+{"mail": "029.eml", "kind": "richiesta", "text": "dadi M16 classe 8 zincati", "expect": "ok", "why": "", "sku": "DAD-16-Z", "qty_item": "100", "result": "held, right", "got": "DAD-16-Z", "qty": "100"}
+{"mail": "029.eml", "kind": "richiesta", "text": "viti TE M16x80 DIN 931 8.8 zincate", "expect": "ok", "why": "", "sku": "VTP-16080-8Z", "qty_item": "50", "result": "held, right", "got": "VTP-16080-8Z", "qty": "50"}
+{"mail": "029.eml", "kind": "richiesta", "text": "viti TE M12x40 8.8 zincate", "expect": "ok", "why": "", "sku": "VTE-12040-8Z", "qty_item": "100", "result": "held, right", "got": "VTE-12040-8Z", "qty": "100"}
+{"mail": "029.eml", "kind": "richiesta", "text": "viti TE M12x60 8.8 zincate", "expect": "ask", "why": "ambiguous", "sku": null, "qty_item": null, "result": "asked", "got": null, "qty": null}
+{"mail": "033.eml", "kind": "ordine", "text": "cuscinetti 6206-2RS", "result": "shown", "got": null, "qty": null}
+{"mail": "033.eml", "kind": "ordine", "text": "cinghie SPZ 1250", "result": "shown", "got": null, "qty": null}
+{"mail": "033.eml", "kind": "ordine", "text": "supporti UCP 205", "result": "shown", "got": null, "qty": null}

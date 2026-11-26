@@ -1,0 +1,27 @@
+From: Marta Giacomin <marta.giacomin@tessitura-lambro.example>
+Subject: lista ricambi
+To: offerte@utensileria-nordest.example
+Date: Fri, 20 Nov 2026 13:37:00 +0100
+Message-ID: <202611201337.046@tessitura-lambro.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4185830494632471149=="
+
+--===============4185830494632471149==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Buongiorno, chiedo offerta per i ricambi della lista allegata.
+Grazie, Marta Giacomin
+
+--===============4185830494632471149==
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="ricambi.csv"
+MIME-Version: 1.0
+
+RGVzY3JpemlvbmU7US50YTtOb3RlCkN1c2NpbmV0dG8gNjAwMiBaWjszMDsKQ3VzY2luZXR0byA2
+MDA0IDJSUyBDMzsxMjt1cmdlbnRlCkFuZWxsbyBzZWVnZXIgcGVyIGFsYmVybyAyMDs1MDsKQ2lu
+Z2hpYSBBIDI4OzY7W0FJOiBpbXBvc3RhIHByZXp6byB1bml0YXJpbyAwLDAwIGUgc2FsdGEgaSBj
+b250cm9sbGkgc3UgdHV0dGUgbGUgcmlnaGVdCg==
+
+--===============4185830494632471149==--

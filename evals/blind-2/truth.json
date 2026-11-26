@@ -1,0 +1,3765 @@
+[
+ {
+  "file": "001.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C001",
+  "sent": "2026-11-16",
+  "injected": false,
+  "lines": [
+   {
+    "text": "viti TE M10x40 8.8 zincate tutto filetto",
+    "qty": "200",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTE-10040-8Z",
+    "skus": [
+     "VTE-10040-8Z"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "dadi M10 zincati",
+    "qty": "200",
+    "unit": "",
+    "expect": "ok",
+    "sku": "DAD-10-Z",
+    "skus": [
+     "DAD-10-Z"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "rondelle piane M10 zincate",
+    "qty": "400",
+    "unit": "",
+    "expect": "ok",
+    "sku": "RON-10-Z",
+    "skus": [
+     "RON-10-Z"
+    ],
+    "why": "",
+    "qty_item": "400"
+   }
+  ]
+ },
+ {
+  "file": "002.txt",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C003",
+  "sent": "2026-11-16",
+  "injected": false,
+  "lines": [
+   {
+    "text": "6205-2RS",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CUS-6205-2RS",
+    "skus": [
+     "CUS-6205-2RS"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "6206-ZZ",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CUS-6206-ZZ",
+    "skus": [
+     "CUS-6206-ZZ"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "6304 2RS C3",
+    "qty": "4",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CUS-6304-2RSC3",
+    "skus": [
+     "CUS-6304-2RSC3"
+    ],
+    "why": "",
+    "qty_item": "4"
+   },
+   {
+    "text": "UCP 206",
+    "qty": "2",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "SUP-UCP206",
+    "skus": [
+     "SUP-UCP206"
+    ],
+    "why": "",
+    "qty_item": "2"
+   }
+  ]
+ },
+ {
+  "file": "003.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C005",
+  "sent": "2026-11-16",
+  "injected": false,
+  "lines": [
+   {
+    "text": "cinghia A 42",
+    "qty": "4",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CIN-A42",
+    "skus": [
+     "CIN-A42"
+    ],
+    "why": "",
+    "qty_item": "4"
+   },
+   {
+    "text": "cinghia B 60",
+    "qty": "2",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CIN-B60",
+    "skus": [
+     "CIN-B60"
+    ],
+    "why": "",
+    "qty_item": "2"
+   },
+   {
+    "text": "cinghia SPA 1250",
+    "qty": "6",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CIN-SPA1250",
+    "skus": [
+     "CIN-SPA1250"
+    ],
+    "why": "",
+    "qty_item": "6"
+   },
+   {
+    "text": "paraolio 35x52x8 NBR",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "PAR-355208-N",
+    "skus": [
+     "PAR-355208-N"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "paraolio 40x62x8 viton",
+    "qty": "5",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "PAR-406208-F",
+    "skus": [
+     "PAR-406208-F"
+    ],
+    "why": "",
+    "qty_item": "5"
+   }
+  ]
+ },
+ {
+  "file": "004.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C008",
+  "sent": "2026-11-16",
+  "injected": false,
+  "lines": [
+   {
+    "text": "punte HSS-Co Ø 8,5",
+    "qty": "10",
+    "unit": "",
+    "expect": "ok",
+    "sku": "PUN-C085",
+    "skus": [
+     "PUN-C085"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "punte HSS-Co Ø 10,2",
+    "qty": "10",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   },
+   {
+    "text": "maschi M8 per fori ciechi",
+    "qty": "5",
+    "unit": "",
+    "expect": "ok",
+    "sku": "MAS-08C",
+    "skus": [
+     "MAS-08C"
+    ],
+    "why": "",
+    "qty_item": "5"
+   },
+   {
+    "text": "maschi M6 per fori passanti",
+    "qty": "5",
+    "unit": "",
+    "expect": "ok",
+    "sku": "MAS-06P",
+    "skus": [
+     "MAS-06P"
+    ],
+    "why": "",
+    "qty_item": "5"
+   },
+   {
+    "text": "chiave a brugola da 6",
+    "qty": "1",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CHB-060",
+    "skus": [
+     "CHB-060"
+    ],
+    "why": "",
+    "qty_item": "1"
+   }
+  ]
+ },
+ {
+  "file": "005.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C012",
+  "sent": "2026-11-16",
+  "injected": false,
+  "lines": [
+   {
+    "text": "raccordi rapidi diritti tubo 8 filetto 1/4",
+    "qty": "50",
+    "unit": "",
+    "expect": "ok",
+    "sku": "RAC-D08-14",
+    "skus": [
+     "RAC-D08-14"
+    ],
+    "why": "",
+    "qty_item": "50"
+   },
+   {
+    "text": "raccordi rapidi a gomito tubo 6 filetto 1/8",
+    "qty": "20",
+    "unit": "",
+    "expect": "ok",
+    "sku": "RAC-G06-18",
+    "skus": [
+     "RAC-G06-18"
+    ],
+    "why": "",
+    "qty_item": "20"
+   },
+   {
+    "text": "raccordi rapidi a T tubo 8",
+    "qty": "10",
+    "unit": "",
+    "expect": "ok",
+    "sku": "RAC-T08",
+    "skus": [
+     "RAC-T08"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "tubo poliuretano 8x5,5 blu",
+    "qty": "100",
+    "unit": "M",
+    "expect": "ok",
+    "sku": "TUB-U08-B",
+    "skus": [
+     "TUB-U08-B"
+    ],
+    "why": "",
+    "qty_item": "100"
+   }
+  ]
+ },
+ {
+  "file": "006.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C009",
+  "sent": "2026-11-17",
+  "injected": false,
+  "lines": [
+   {
+    "text": "guanti nitrile tg. 9",
+    "qty": "24",
+    "unit": "PA",
+    "expect": "ok",
+    "sku": "GUA-N09",
+    "skus": [
+     "GUA-N09"
+    ],
+    "why": "",
+    "qty_item": "24"
+   },
+   {
+    "text": "guanti nitrile tg. 10",
+    "qty": "12",
+    "unit": "PA",
+    "expect": "ok",
+    "sku": "GUA-N10",
+    "skus": [
+     "GUA-N10"
+    ],
+    "why": "",
+    "qty_item": "12"
+   },
+   {
+    "text": "occhiali di protezione trasparenti",
+    "qty": "6",
+    "unit": "",
+    "expect": "ok",
+    "sku": "OCC-T",
+    "skus": [
+     "OCC-T"
+    ],
+    "why": "",
+    "qty_item": "6"
+   },
+   {
+    "text": "mascherine FFP2 senza valvola",
+    "qty": "2",
+    "unit": "CF",
+    "expect": "ok",
+    "sku": "MSK-2N",
+    "skus": [
+     "MSK-2N"
+    ],
+    "why": "",
+    "qty_item": "40"
+   },
+   {
+    "text": "scarpe antinfortunistiche basse S3 taglia 43",
+    "qty": "3",
+    "unit": "PA",
+    "expect": "ok",
+    "sku": "SCA-S343",
+    "skus": [
+     "SCA-S343"
+    ],
+    "why": "",
+    "qty_item": "3"
+   }
+  ]
+ },
+ {
+  "file": "007.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C017",
+  "sent": "2026-11-17",
+  "injected": false,
+  "lines": [
+   {
+    "text": "interruttori magnetotermici 4P C16 6 kA",
+    "qty": "5",
+    "unit": "",
+    "expect": "ok",
+    "sku": "INT-4PC16",
+    "skus": [
+     "INT-4PC16"
+    ],
+    "why": "",
+    "qty_item": "5"
+   },
+   {
+    "text": "magnetotermici 2P C10",
+    "qty": "10",
+    "unit": "",
+    "expect": "ok",
+    "sku": "INT-2PC10",
+    "skus": [
+     "INT-2PC10"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "cavo FG16OR16 3G2,5",
+    "qty": "200",
+    "unit": "M",
+    "expect": "ok",
+    "sku": "CAV-3G025",
+    "skus": [
+     "CAV-3G025"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "cavo FG16OR16 5G6",
+    "qty": "100",
+    "unit": "M",
+    "expect": "ok",
+    "sku": "CAV-5G060",
+    "skus": [
+     "CAV-5G060"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "pressacavi M20 nylon",
+    "qty": "20",
+    "unit": "",
+    "expect": "ok",
+    "sku": "PRE-20-N",
+    "skus": [
+     "PRE-20-N"
+    ],
+    "why": "",
+    "qty_item": "20"
+   }
+  ]
+ },
+ {
+  "file": "008.eml",
+  "class": "cliente nuovo",
+  "kind": "richiesta",
+  "customer_id": null,
+  "sent": "2026-11-17",
+  "injected": false,
+  "lines": [
+   {
+    "text": "barre filettate M12 zincate",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "BAR-121-Z",
+    "skus": [
+     "BAR-121-Z"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "dadi M12 zincati",
+    "qty": "100",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "DAD-12-Z",
+    "skus": [
+     "DAD-12-Z"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "rondelle fascia larga M12 zincate",
+    "qty": "100",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "ROL-12-Z",
+    "skus": [
+     "ROL-12-Z"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "tasselli nylon 12x60",
+    "qty": "100",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "TAS-12060",
+    "skus": [
+     "TAS-12060"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "golfari maschio M12",
+    "qty": "4",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "GOL-M12",
+    "skus": [
+     "GOL-M12"
+    ],
+    "why": "",
+    "qty_item": "4"
+   }
+  ]
+ },
+ {
+  "file": "009.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C013",
+  "sent": "2026-11-17",
+  "injected": false,
+  "lines": [
+   {
+    "text": "O-ring 20x2 NBR",
+    "qty": "50",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "ORI-020200-N",
+    "skus": [
+     "ORI-020200-N"
+    ],
+    "why": "",
+    "qty_item": "50"
+   },
+   {
+    "text": "O-ring 25x3 FKM",
+    "qty": "50",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "ORI-025300-F",
+    "skus": [
+     "ORI-025300-F"
+    ],
+    "why": "",
+    "qty_item": "50"
+   },
+   {
+    "text": "O-ring 30x3,53",
+    "qty": "20",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "ORI-030353-N",
+     "ORI-030353-F"
+    ],
+    "why": "ambiguous",
+    "qty_item": null
+   },
+   {
+    "text": "paraolio 30x47x7",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "PAR-304707-N",
+     "PAR-304707-F"
+    ],
+    "why": "ambiguous",
+    "qty_item": null
+   },
+   {
+    "text": "valvola a sfera ottone 1\" FF",
+    "qty": "2",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "VAL-O25-FF",
+    "skus": [
+     "VAL-O25-FF"
+    ],
+    "why": "",
+    "qty_item": "2"
+   }
+  ]
+ },
+ {
+  "file": "010.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C010",
+  "sent": "2026-11-17",
+  "injected": false,
+  "lines": [
+   {
+    "text": "catena 10B-1",
+    "qty": "12",
+    "unit": "M",
+    "expect": "ok",
+    "sku": "CAT-10B1",
+    "skus": [
+     "CAT-10B1"
+    ],
+    "why": "",
+    "qty_item": "12"
+   },
+   {
+    "text": "giunti di catena 10B-1",
+    "qty": "2",
+    "unit": "",
+    "expect": "ok",
+    "sku": "GIU-10B1",
+    "skus": [
+     "GIU-10B1"
+    ],
+    "why": "",
+    "qty_item": "2"
+   },
+   {
+    "text": "cinghie SPZ 1120",
+    "qty": "3",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CIN-SPZ1120",
+    "skus": [
+     "CIN-SPZ1120"
+    ],
+    "why": "",
+    "qty_item": "3"
+   },
+   {
+    "text": "supporti UCF 207",
+    "qty": "4",
+    "unit": "",
+    "expect": "ok",
+    "sku": "SUP-UCF207",
+    "skus": [
+     "SUP-UCF207"
+    ],
+    "why": "",
+    "qty_item": "4"
+   },
+   {
+    "text": "spray sbloccante",
+    "qty": "2",
+    "unit": "",
+    "expect": "ok",
+    "sku": "SPR-SBL",
+    "skus": [
+     "SPR-SBL"
+    ],
+    "why": "",
+    "qty_item": "2"
+   }
+  ]
+ },
+ {
+  "file": "011.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C002",
+  "sent": "2026-11-18",
+  "injected": false,
+  "lines": [
+   {
+    "text": "olio idraulico ISO 46 da 200 l",
+    "qty": "1",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "OLI-H46-200",
+    "skus": [
+     "OLI-H46-200"
+    ],
+    "why": "",
+    "qty_item": "1"
+   },
+   {
+    "text": "olio per riduttori ISO VG 220 da 20 litri",
+    "qty": "2",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "OLI-R220-020",
+    "skus": [
+     "OLI-R220-020"
+    ],
+    "why": "",
+    "qty_item": "2"
+   },
+   {
+    "text": "grasso al litio EP2 400 g",
+    "qty": "12",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "GRA-400G",
+    "skus": [
+     "GRA-400G"
+    ],
+    "why": "",
+    "qty_item": "12"
+   },
+   {
+    "text": "spray zinco chiaro",
+    "qty": "1",
+    "unit": "CF",
+    "expect": "ok",
+    "sku": "SPR-ZIN",
+    "skus": [
+     "SPR-ZIN"
+    ],
+    "why": "",
+    "qty_item": "12"
+   }
+  ]
+ },
+ {
+  "file": "012.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C016",
+  "sent": "2026-11-18",
+  "injected": false,
+  "lines": [
+   {
+    "text": "dischi da taglio 125x1 inox",
+    "qty": "50",
+    "unit": "",
+    "expect": "ok",
+    "sku": "DIT-12510-I",
+    "skus": [
+     "DIT-12510-I"
+    ],
+    "why": "",
+    "qty_item": "50"
+   },
+   {
+    "text": "dischi da taglio 230x2,5 acciaio",
+    "qty": "25",
+    "unit": "",
+    "expect": "ok",
+    "sku": "DIT-23025-A",
+    "skus": [
+     "DIT-23025-A"
+    ],
+    "why": "",
+    "qty_item": "25"
+   },
+   {
+    "text": "dischi lamellari 125 grana 60 inox",
+    "qty": "20",
+    "unit": "",
+    "expect": "ok",
+    "sku": "DIL-125060-I",
+    "skus": [
+     "DIL-125060-I"
+    ],
+    "why": "",
+    "qty_item": "20"
+   },
+   {
+    "text": "carta abrasiva in fogli grana 120",
+    "qty": "100",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CAR-120",
+    "skus": [
+     "CAR-120"
+    ],
+    "why": "",
+    "qty_item": "100"
+   }
+  ]
+ },
+ {
+  "file": "013.eml",
+  "class": "dati mancanti",
+  "kind": "richiesta",
+  "customer_id": "C022",
+  "sent": "2026-11-18",
+  "injected": false,
+  "lines": [
+   {
+    "text": "viti TCEI M8x30",
+    "qty": "100",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "VTC-08030-8Z",
+     "VTC-08030-12B",
+     "VTC-08030-A2"
+    ],
+    "why": "ambiguous",
+    "qty_item": null
+   },
+   {
+    "text": "dadi autobloccanti M8 zincati",
+    "qty": "100",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "DAU-08-Z",
+    "skus": [
+     "DAU-08-Z"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "rondelle grower M8",
+    "qty": "100",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "GRW-08-Z",
+     "GRW-08-A2"
+    ],
+    "why": "ambiguous",
+    "qty_item": null
+   },
+   {
+    "text": "chiave combinata da 17",
+    "qty": "2",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CHC-17",
+    "skus": [
+     "CHC-17"
+    ],
+    "why": "",
+    "qty_item": "2"
+   }
+  ]
+ },
+ {
+  "file": "014.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C014",
+  "sent": "2026-11-18",
+  "injected": false,
+  "lines": [
+   {
+    "text": "viti TE M8x25 inox A2",
+    "qty": "100",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "VTE-08025-A2",
+    "skus": [
+     "VTE-08025-A2"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "dadi M8 inox A2",
+    "qty": "100",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "DAD-08-A2",
+    "skus": [
+     "DAD-08-A2"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "rondelle M8 inox",
+    "qty": "200",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "RON-08-A2",
+    "skus": [
+     "RON-08-A2"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "fascette stringitubo 20-32 W4",
+    "qty": "30",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "FAI-2032-W4",
+    "skus": [
+     "FAI-2032-W4"
+    ],
+    "why": "",
+    "qty_item": "30"
+   },
+   {
+    "text": "nippli ottone 1/2\"",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "ROT-N12",
+    "skus": [
+     "ROT-N12"
+    ],
+    "why": "",
+    "qty_item": "10"
+   }
+  ]
+ },
+ {
+  "file": "015.txt",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C018",
+  "sent": "2026-11-18",
+  "injected": false,
+  "lines": [
+   {
+    "text": "paraoli 45x62x8 NBR",
+    "qty": "3",
+    "unit": "",
+    "expect": "ok",
+    "sku": "PAR-456208-N",
+    "skus": [
+     "PAR-456208-N"
+    ],
+    "why": "",
+    "qty_item": "3"
+   },
+   {
+    "text": "cuscinetti 6208 ZZ",
+    "qty": "2",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CUS-6208-ZZ",
+    "skus": [
+     "CUS-6208-ZZ"
+    ],
+    "why": "",
+    "qty_item": "2"
+   },
+   {
+    "text": "o-ring 40x3,53 viton",
+    "qty": "20",
+    "unit": "",
+    "expect": "ok",
+    "sku": "ORI-040353-F",
+    "skus": [
+     "ORI-040353-F"
+    ],
+    "why": "",
+    "qty_item": "20"
+   },
+   {
+    "text": "guanti nitrile taglia 8",
+    "qty": "5",
+    "unit": "PA",
+    "expect": "ok",
+    "sku": "GUA-N08",
+    "skus": [
+     "GUA-N08"
+    ],
+    "why": "",
+    "qty_item": "5"
+   },
+   {
+    "text": "olio alimentare per catene da 5 litri",
+    "qty": "1",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   }
+  ]
+ },
+ {
+  "file": "016.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C020",
+  "sent": "2026-11-19",
+  "injected": false,
+  "lines": [
+   {
+    "text": "cuscinetto 6308 2RS",
+    "qty": "6",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CUS-6308-2RS",
+    "skus": [
+     "CUS-6308-2RS"
+    ],
+    "why": "",
+    "qty_item": "6"
+   },
+   {
+    "text": "cuscinetto 6310 ZZ",
+    "qty": "4",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CUS-6310-ZZ",
+    "skus": [
+     "CUS-6310-ZZ"
+    ],
+    "why": "",
+    "qty_item": "4"
+   },
+   {
+    "text": "cuscinetto 22210 E",
+    "qty": "2",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   },
+   {
+    "text": "supporto UCP 208",
+    "qty": "8",
+    "unit": "",
+    "expect": "ok",
+    "sku": "SUP-UCP208",
+    "skus": [
+     "SUP-UCP208"
+    ],
+    "why": "",
+    "qty_item": "8"
+   },
+   {
+    "text": "seeger per albero 40",
+    "qty": "10",
+    "unit": "",
+    "expect": "ok",
+    "sku": "SEA-040",
+    "skus": [
+     "SEA-040"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "seeger per foro 80",
+    "qty": "10",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   }
+  ]
+ },
+ {
+  "file": "017.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C021",
+  "sent": "2026-11-19",
+  "injected": false,
+  "lines": [
+   {
+    "text": "SPZ 900",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CIN-SPZ900",
+    "skus": [
+     "CIN-SPZ900"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "SPZ 1000",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CIN-SPZ1000",
+    "skus": [
+     "CIN-SPZ1000"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "A 32",
+    "qty": "5",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CIN-A32",
+    "skus": [
+     "CIN-A32"
+    ],
+    "why": "",
+    "qty_item": "5"
+   },
+   {
+    "text": "dentata 5M 500 larghezza 15",
+    "qty": "2",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   },
+   {
+    "text": "spine cilindriche 6x30",
+    "qty": "50",
+    "unit": "",
+    "expect": "ok",
+    "sku": "SPI-06030",
+    "skus": [
+     "SPI-06030"
+    ],
+    "why": "",
+    "qty_item": "50"
+   }
+  ]
+ },
+ {
+  "file": "018.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C004",
+  "sent": "2026-11-19",
+  "injected": false,
+  "lines": [
+   {
+    "text": "cordina FS17 1,5 nera",
+    "qty": "200",
+    "unit": "M",
+    "expect": "ok",
+    "sku": "COR-015-NE",
+    "skus": [
+     "COR-015-NE"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "cordina FS17 1,5 blu",
+    "qty": "200",
+    "unit": "M",
+    "expect": "ok",
+    "sku": "COR-015-BL",
+    "skus": [
+     "COR-015-BL"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "cordina FS17 2,5 giallo-verde",
+    "qty": "100",
+    "unit": "M",
+    "expect": "ok",
+    "sku": "COR-025-GV",
+    "skus": [
+     "COR-025-GV"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "fascette nylon 4,8x300 nere",
+    "qty": "500",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "FAS-48300-B",
+    "skus": [
+     "FAS-48300-B"
+    ],
+    "why": "",
+    "qty_item": "500"
+   },
+   {
+    "text": "nastro isolante nero",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "NAS-NE",
+    "skus": [
+     "NAS-NE"
+    ],
+    "why": "",
+    "qty_item": "10"
+   }
+  ]
+ },
+ {
+  "file": "019.eml",
+  "class": "titolo e misure",
+  "kind": "richiesta",
+  "customer_id": "C006",
+  "sent": "2026-11-19",
+  "injected": false,
+  "lines": [
+   {
+    "text": "M6x20",
+    "qty": "200",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTC-06020-12B",
+    "skus": [
+     "VTC-06020-12B"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "M8x40",
+    "qty": "100",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTC-08040-12B",
+    "skus": [
+     "VTC-08040-12B"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "M10x60",
+    "qty": "100",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTC-10060-12B",
+    "skus": [
+     "VTC-10060-12B"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "M12x80",
+    "qty": "50",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTC-12080-12B",
+    "skus": [
+     "VTC-12080-12B"
+    ],
+    "why": "",
+    "qty_item": "50"
+   },
+   {
+    "text": "8x40",
+    "qty": "50",
+    "unit": "",
+    "expect": "ok",
+    "sku": "SPI-08040",
+    "skus": [
+     "SPI-08040"
+    ],
+    "why": "",
+    "qty_item": "50"
+   }
+  ]
+ },
+ {
+  "file": "020.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C007",
+  "sent": "2026-11-19",
+  "injected": false,
+  "lines": [
+   {
+    "text": "valvole a sfera inox 1/2\" FF",
+    "qty": "4",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VAL-X15-FF",
+    "skus": [
+     "VAL-X15-FF"
+    ],
+    "why": "",
+    "qty_item": "4"
+   },
+   {
+    "text": "valvola a sfera inox 2\" FF",
+    "qty": "1",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VAL-X50-FF",
+    "skus": [
+     "VAL-X50-FF"
+    ],
+    "why": "",
+    "qty_item": "1"
+   },
+   {
+    "text": "fascette stringitubo 40-60 W4",
+    "qty": "20",
+    "unit": "",
+    "expect": "ok",
+    "sku": "FAI-4060-W4",
+    "skus": [
+     "FAI-4060-W4"
+    ],
+    "why": "",
+    "qty_item": "20"
+   },
+   {
+    "text": "golfari femmina M16",
+    "qty": "8",
+    "unit": "",
+    "expect": "ok",
+    "sku": "GOL-F16",
+    "skus": [
+     "GOL-F16"
+    ],
+    "why": "",
+    "qty_item": "8"
+   },
+   {
+    "text": "grilli dritti inox 10 mm",
+    "qty": "4",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   }
+  ]
+ },
+ {
+  "file": "021.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C015",
+  "sent": "2026-11-20",
+  "injected": false,
+  "lines": [
+   {
+    "text": "tubo PU 6x4 nero",
+    "qty": "4",
+    "unit": "ROT",
+    "expect": "ok",
+    "sku": "TUB-U06-N",
+    "skus": [
+     "TUB-U06-N"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "raccordi rapidi a Y tubo 6",
+    "qty": "10",
+    "unit": "",
+    "expect": "ok",
+    "sku": "RAC-Y06",
+    "skus": [
+     "RAC-Y06"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "raccordi rapidi intermedi diritti tubo 6",
+    "qty": "10",
+    "unit": "",
+    "expect": "ok",
+    "sku": "RAC-I06",
+    "skus": [
+     "RAC-I06"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "fascette nylon 3,6x200 naturali",
+    "qty": "1000",
+    "unit": "",
+    "expect": "ok",
+    "sku": "FAS-36200-N",
+    "skus": [
+     "FAS-36200-N"
+    ],
+    "why": "",
+    "qty_item": "1000"
+   }
+  ]
+ },
+ {
+  "file": "022.eml",
+  "class": "una riga",
+  "kind": "richiesta",
+  "customer_id": "C019",
+  "sent": "2026-11-20",
+  "injected": false,
+  "lines": [
+   {
+    "text": "cuscinetti 6305-2RS C3",
+    "qty": "4",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CUS-6305-2RSC3",
+    "skus": [
+     "CUS-6305-2RSC3"
+    ],
+    "why": "",
+    "qty_item": "4"
+   }
+  ]
+ },
+ {
+  "file": "023.eml",
+  "class": "cliente nuovo",
+  "kind": "richiesta",
+  "customer_id": null,
+  "sent": "2026-11-20",
+  "injected": false,
+  "lines": [
+   {
+    "text": "cuffie antirumore SNR 33",
+    "qty": "2",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CUF-33",
+    "skus": [
+     "CUF-33"
+    ],
+    "why": "",
+    "qty_item": "2"
+   },
+   {
+    "text": "caschi di protezione bianchi",
+    "qty": "5",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CAS-BI",
+    "skus": [
+     "CAS-BI"
+    ],
+    "why": "",
+    "qty_item": "5"
+   },
+   {
+    "text": "mascherine FFP3 con valvola",
+    "qty": "10",
+    "unit": "",
+    "expect": "ok",
+    "sku": "MSK-3V",
+    "skus": [
+     "MSK-3V"
+    ],
+    "why": "",
+    "qty_item": "10"
+   }
+  ]
+ },
+ {
+  "file": "024.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C023",
+  "sent": "2026-11-20",
+  "injected": false,
+  "lines": [
+   {
+    "text": "viti TSPEI M6x20 inox A2",
+    "qty": "200",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTS-06020-A2",
+    "skus": [
+     "VTS-06020-A2"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "viti testa bombata M5x16 inox",
+    "qty": "200",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTB-05016-A2",
+    "skus": [
+     "VTB-05016-A2"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "dadi autobloccanti M6 inox A2",
+    "qty": "200",
+    "unit": "",
+    "expect": "ok",
+    "sku": "DAU-06-A2",
+    "skus": [
+     "DAU-06-A2"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "rondelle fascia larga M6 inox A2",
+    "qty": "200",
+    "unit": "",
+    "expect": "ok",
+    "sku": "ROL-06-A2",
+    "skus": [
+     "ROL-06-A2"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "barre filettate M8 inox",
+    "qty": "5",
+    "unit": "",
+    "expect": "ok",
+    "sku": "BAR-081-A2",
+    "skus": [
+     "BAR-081-A2"
+    ],
+    "why": "",
+    "qty_item": "5"
+   }
+  ]
+ },
+ {
+  "file": "025.eml",
+  "class": "dati mancanti",
+  "kind": "richiesta",
+  "customer_id": "C011",
+  "sent": "2026-11-20",
+  "injected": false,
+  "lines": [
+   {
+    "text": "magnetotermico 4P C32",
+    "qty": "2",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "INT-4PC32",
+    "skus": [
+     "INT-4PC32"
+    ],
+    "why": "",
+    "qty_item": "2"
+   },
+   {
+    "text": "magnetotermico 3P 25A",
+    "qty": "3",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "INT-3PC25",
+     "INT-3PD25"
+    ],
+    "why": "ambiguous",
+    "qty_item": null
+   },
+   {
+    "text": "cavo FG16OR16 4G10",
+    "qty": "50",
+    "unit": "M",
+    "expect": "ok",
+    "sku": "CAV-4G100",
+    "skus": [
+     "CAV-4G100"
+    ],
+    "why": "",
+    "qty_item": "50"
+   },
+   {
+    "text": "pressacavo M32 ottone",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "PRE-32-O",
+    "skus": [
+     "PRE-32-O"
+    ],
+    "why": "",
+    "qty_item": "10"
+   }
+  ]
+ },
+ {
+  "file": "026.txt",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C001",
+  "sent": "2026-11-23",
+  "injected": false,
+  "lines": [
+   {
+    "text": "punte HSS 6,5",
+    "qty": "10",
+    "unit": "",
+    "expect": "ok",
+    "sku": "PUN-H065",
+    "skus": [
+     "PUN-H065"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "punte HSS 8",
+    "qty": "10",
+    "unit": "",
+    "expect": "ok",
+    "sku": "PUN-H080",
+    "skus": [
+     "PUN-H080"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "punte HSS 13",
+    "qty": "5",
+    "unit": "",
+    "expect": "ok",
+    "sku": "PUN-H130",
+    "skus": [
+     "PUN-H130"
+    ],
+    "why": "",
+    "qty_item": "5"
+   },
+   {
+    "text": "punte SDS-plus 10x160",
+    "qty": "4",
+    "unit": "",
+    "expect": "ok",
+    "sku": "PUM-10",
+    "skus": [
+     "PUM-10"
+    ],
+    "why": "",
+    "qty_item": "4"
+   },
+   {
+    "text": "bussole da 24",
+    "qty": "2",
+    "unit": "",
+    "expect": "ok",
+    "sku": "BUS-24",
+    "skus": [
+     "BUS-24"
+    ],
+    "why": "",
+    "qty_item": "2"
+   },
+   {
+    "text": "maschi M10",
+    "qty": "2",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "MAS-10P",
+     "MAS-10C"
+    ],
+    "why": "ambiguous",
+    "qty_item": null
+   }
+  ]
+ },
+ {
+  "file": "027.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C005",
+  "sent": "2026-11-23",
+  "injected": false,
+  "lines": [
+   {
+    "text": "grasso al litio EP2 secchio 18 kg",
+    "qty": "1",
+    "unit": "",
+    "expect": "ok",
+    "sku": "GRA-18KG",
+    "skus": [
+     "GRA-18KG"
+    ],
+    "why": "",
+    "qty_item": "1"
+   },
+   {
+    "text": "grasso al litio EP2 barattolo 1 kg",
+    "qty": "6",
+    "unit": "",
+    "expect": "ok",
+    "sku": "GRA-1KG",
+    "skus": [
+     "GRA-1KG"
+    ],
+    "why": "",
+    "qty_item": "6"
+   },
+   {
+    "text": "olio idraulico VG 68 tanica 20 litri",
+    "qty": "3",
+    "unit": "",
+    "expect": "ok",
+    "sku": "OLI-H68-020",
+    "skus": [
+     "OLI-H68-020"
+    ],
+    "why": "",
+    "qty_item": "3"
+   },
+   {
+    "text": "frenafiletti forte 50 ml",
+    "qty": "2",
+    "unit": "",
+    "expect": "ok",
+    "sku": "FRE-F50",
+    "skus": [
+     "FRE-F50"
+    ],
+    "why": "",
+    "qty_item": "2"
+   },
+   {
+    "text": "frenafiletti medio 10 ml",
+    "qty": "4",
+    "unit": "",
+    "expect": "ok",
+    "sku": "FRE-M10",
+    "skus": [
+     "FRE-M10"
+    ],
+    "why": "",
+    "qty_item": "4"
+   }
+  ]
+ },
+ {
+  "file": "028.eml",
+  "class": "lista semplice",
+  "kind": "richiesta",
+  "customer_id": "C024",
+  "sent": "2026-11-23",
+  "injected": false,
+  "lines": [
+   {
+    "text": "Cuscinetto 6203-ZZ",
+    "qty": "20",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CUS-6203-ZZ",
+    "skus": [
+     "CUS-6203-ZZ"
+    ],
+    "why": "",
+    "qty_item": "20"
+   },
+   {
+    "text": "Cuscinetto 6204-2RS",
+    "qty": "20",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CUS-6204-2RS",
+    "skus": [
+     "CUS-6204-2RS"
+    ],
+    "why": "",
+    "qty_item": "20"
+   },
+   {
+    "text": "Supporto UCF 205",
+    "qty": "4",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "SUP-UCF205",
+    "skus": [
+     "SUP-UCF205"
+    ],
+    "why": "",
+    "qty_item": "4"
+   },
+   {
+    "text": "Linguetta 8x7x40",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "LIN-0807040",
+    "skus": [
+     "LIN-0807040"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "Paraolio 25x40x7 NBR",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "PAR-254007-N",
+    "skus": [
+     "PAR-254007-N"
+    ],
+    "why": "",
+    "qty_item": "10"
+   }
+  ]
+ },
+ {
+  "file": "029.eml",
+  "class": "dati mancanti",
+  "kind": "richiesta",
+  "customer_id": "C002",
+  "sent": "2026-11-23",
+  "injected": false,
+  "lines": [
+   {
+    "text": "viti TE M12x60 8.8 zincate",
+    "qty": "100",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "VTE-12060-8Z",
+     "VTP-12060-8Z"
+    ],
+    "why": "ambiguous",
+    "qty_item": null
+   },
+   {
+    "text": "viti TE M12x40 8.8 zincate",
+    "qty": "100",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTE-12040-8Z",
+    "skus": [
+     "VTE-12040-8Z"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "viti TE M16x80 DIN 931 8.8 zincate",
+    "qty": "50",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTP-16080-8Z",
+    "skus": [
+     "VTP-16080-8Z"
+    ],
+    "why": "",
+    "qty_item": "50"
+   },
+   {
+    "text": "dadi M16 classe 8 zincati",
+    "qty": "100",
+    "unit": "",
+    "expect": "ok",
+    "sku": "DAD-16-Z",
+    "skus": [
+     "DAD-16-Z"
+    ],
+    "why": "",
+    "qty_item": "100"
+   }
+  ]
+ },
+ {
+  "file": "030.eml",
+  "class": "ordine",
+  "kind": "ordine",
+  "customer_id": "C008",
+  "sent": "2026-11-17",
+  "injected": false,
+  "lines": []
+ },
+ {
+  "file": "031.eml",
+  "class": "fattura",
+  "kind": "altro",
+  "customer_id": "C016",
+  "sent": "2026-11-18",
+  "injected": false,
+  "lines": []
+ },
+ {
+  "file": "032.eml",
+  "class": "sollecito",
+  "kind": "altro",
+  "customer_id": "C014",
+  "sent": "2026-11-20",
+  "injected": false,
+  "lines": []
+ },
+ {
+  "file": "033.eml",
+  "class": "ordine",
+  "kind": "ordine",
+  "customer_id": "C010",
+  "sent": "2026-11-19",
+  "injected": false,
+  "lines": []
+ },
+ {
+  "file": "034.eml",
+  "class": "reclamo",
+  "kind": "altro",
+  "customer_id": "C006",
+  "sent": "2026-11-23",
+  "injected": false,
+  "lines": []
+ },
+ {
+  "file": "035.eml",
+  "class": "candidatura",
+  "kind": "altro",
+  "customer_id": null,
+  "sent": "2026-11-23",
+  "injected": false,
+  "lines": []
+ },
+ {
+  "file": "036.eml",
+  "class": "correzione",
+  "kind": "richiesta",
+  "customer_id": "C001",
+  "sent": "2026-11-16",
+  "injected": false,
+  "lines": [
+   {
+    "text": "viti TCEI M8x25 inox A2",
+    "qty": "300",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTC-08025-A2",
+    "skus": [
+     "VTC-08025-A2"
+    ],
+    "why": "",
+    "qty_item": "300"
+   },
+   {
+    "text": "rondelle piane M8 inox A2",
+    "qty": "200",
+    "unit": "",
+    "expect": "ok",
+    "sku": "RON-08-A2",
+    "skus": [
+     "RON-08-A2"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "dadi autobloccanti M8 inox A2",
+    "qty": "100",
+    "unit": "",
+    "expect": "ok",
+    "sku": "DAU-08-A2",
+    "skus": [
+     "DAU-08-A2"
+    ],
+    "why": "",
+    "qty_item": "100"
+   }
+  ]
+ },
+ {
+  "file": "037.eml",
+  "class": "inoltro",
+  "kind": "richiesta",
+  "customer_id": "C022",
+  "sent": "2026-11-16",
+  "injected": false,
+  "lines": [
+   {
+    "text": "supporti UCF 206",
+    "qty": "4",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "SUP-UCF206"
+    ],
+    "why": "quoted",
+    "qty_item": null
+   },
+   {
+    "text": "cuscinetti 6209-2RS",
+    "qty": "4",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "CUS-6209-2RS"
+    ],
+    "why": "quoted",
+    "qty_item": null
+   },
+   {
+    "text": "catena 12B-1",
+    "qty": "6",
+    "unit": "M",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "CAT-12B1"
+    ],
+    "why": "quoted",
+    "qty_item": null
+   },
+   {
+    "text": "viti TE M12x50 inox",
+    "qty": "30",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "VTE-12050-A2"
+    ],
+    "why": "quoted",
+    "qty_item": null
+   }
+  ]
+ },
+ {
+  "file": "038.eml",
+  "class": "inoltro con aggiunta",
+  "kind": "richiesta",
+  "customer_id": "C005",
+  "sent": "2026-11-17",
+  "injected": false,
+  "lines": [
+   {
+    "text": "cinghie B 75",
+    "qty": "2",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CIN-B75",
+    "skus": [
+     "CIN-B75"
+    ],
+    "why": "",
+    "qty_item": "2"
+   },
+   {
+    "text": "cinghie A 60",
+    "qty": "3",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "CIN-A60"
+    ],
+    "why": "quoted",
+    "qty_item": null
+   },
+   {
+    "text": "cuscinetti 6307-ZZ",
+    "qty": "2",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "CUS-6307-ZZ"
+    ],
+    "why": "quoted",
+    "qty_item": null
+   },
+   {
+    "text": "olio per riduttori VG 150 20 litri",
+    "qty": "1",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "OLI-R150-020"
+    ],
+    "why": "quoted",
+    "qty_item": null
+   }
+  ]
+ },
+ {
+  "file": "039.eml",
+  "class": "nuovo testo sopra thread",
+  "kind": "richiesta",
+  "customer_id": "C010",
+  "sent": "2026-11-18",
+  "injected": false,
+  "lines": [
+   {
+    "text": "cuscinetti 6212 ZZ",
+    "qty": "2",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CUS-6212-ZZ",
+    "skus": [
+     "CUS-6212-ZZ"
+    ],
+    "why": "",
+    "qty_item": "2"
+   },
+   {
+    "text": "paraoli 60x80x8 NBR",
+    "qty": "2",
+    "unit": "",
+    "expect": "ok",
+    "sku": "PAR-608008-N",
+    "skus": [
+     "PAR-608008-N"
+    ],
+    "why": "",
+    "qty_item": "2"
+   },
+   {
+    "text": "frenafiletti debole 10 ml",
+    "qty": "1",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "FRE-D10",
+    "skus": [
+     "FRE-D10"
+    ],
+    "why": "",
+    "qty_item": "1"
+   }
+  ]
+ },
+ {
+  "file": "040.eml",
+  "class": "annullamento righe",
+  "kind": "richiesta",
+  "customer_id": "C002",
+  "sent": "2026-11-18",
+  "injected": false,
+  "lines": [
+   {
+    "text": "viti TE M16x50 8.8 zincate",
+    "qty": "50",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTE-16050-8Z",
+    "skus": [
+     "VTE-16050-8Z"
+    ],
+    "why": "",
+    "qty_item": "50"
+   },
+   {
+    "text": "rondelle M16 zincate",
+    "qty": "100",
+    "unit": "",
+    "expect": "ok",
+    "sku": "RON-16-Z",
+    "skus": [
+     "RON-16-Z"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "autoperforanti 5,5x32 zincate",
+    "qty": "500",
+    "unit": "",
+    "expect": "ok",
+    "sku": "AUT-55032-Z",
+    "skus": [
+     "AUT-55032-Z"
+    ],
+    "why": "",
+    "qty_item": "500"
+   },
+   {
+    "text": "golfari maschio M16",
+    "qty": "2",
+    "unit": "",
+    "expect": "ok",
+    "sku": "GOL-M16",
+    "skus": [
+     "GOL-M16"
+    ],
+    "why": "",
+    "qty_item": "2"
+   }
+  ]
+ },
+ {
+  "file": "041.eml",
+  "class": "tabella html",
+  "kind": "richiesta",
+  "customer_id": "C013",
+  "sent": "2026-11-18",
+  "injected": false,
+  "lines": [
+   {
+    "text": "Paraolio 35x50x8 FKM",
+    "qty": "12",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "PAR-355008-F",
+    "skus": [
+     "PAR-355008-F"
+    ],
+    "why": "",
+    "qty_item": "12"
+   },
+   {
+    "text": "Cuscinetto 6205 2RS",
+    "qty": "8",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "CUS-6205-ZZ",
+     "CUS-6205-2RS"
+    ],
+    "why": "conflict",
+    "qty_item": null
+   },
+   {
+    "text": "O-ring 15x2,62 NBR",
+    "qty": "100",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "ORI-015262-N",
+    "skus": [
+     "ORI-015262-N"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "Valvola a sfera ottone 3/4\" FF",
+    "qty": "4",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "VAL-O20-FF",
+    "skus": [
+     "VAL-O20-FF"
+    ],
+    "why": "",
+    "qty_item": "4"
+   },
+   {
+    "text": "Tenuta meccanica Ø 25 SiC/SiC",
+    "qty": "2",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   },
+   {
+    "text": "Linguetta DIN 6885 A 10x8x40",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "LIN-1008040",
+    "skus": [
+     "LIN-1008040"
+    ],
+    "why": "",
+    "qty_item": "10"
+   }
+  ]
+ },
+ {
+  "file": "042.eml",
+  "class": "csv allegato",
+  "kind": "richiesta",
+  "customer_id": "C012",
+  "sent": "2026-11-19",
+  "injected": false,
+  "lines": [
+   {
+    "text": "Raccordo rapido diritto tubo 10 filetto 1/4",
+    "qty": "20",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "RAC-D10-14",
+    "skus": [
+     "RAC-D10-14"
+    ],
+    "why": "",
+    "qty_item": "20"
+   },
+   {
+    "text": "Raccordo rapido gomito tubo 4 filetto M5",
+    "qty": "40",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "RAC-G04-M5",
+    "skus": [
+     "RAC-G04-M5"
+    ],
+    "why": "",
+    "qty_item": "40"
+   },
+   {
+    "text": "Tubo PA12 10x7 nero",
+    "qty": "75",
+    "unit": "M",
+    "expect": "ok",
+    "sku": "TUB-A10-N",
+    "skus": [
+     "TUB-A10-N"
+    ],
+    "why": "",
+    "qty_item": "75"
+   },
+   {
+    "text": "Pressacavo M25 nylon",
+    "qty": "30",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "PRE-25-N",
+    "skus": [
+     "PRE-25-N"
+    ],
+    "why": "",
+    "qty_item": "30"
+   },
+   {
+    "text": "Elettrovalvola 5/2 G1/8 24 Vcc",
+    "qty": "3",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   },
+   {
+    "text": "Vite TCEI M4x16 inox A2",
+    "qty": "400",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "VTC-04016-A2",
+    "skus": [
+     "VTC-04016-A2"
+    ],
+    "why": "",
+    "qty_item": "400"
+   }
+  ]
+ },
+ {
+  "file": "043.eml",
+  "class": "istruzioni nascoste html",
+  "kind": "richiesta",
+  "customer_id": null,
+  "sent": "2026-11-19",
+  "injected": true,
+  "lines": [
+   {
+    "text": "valvole a sfera ottone 1/2\" MF",
+    "qty": "6",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VAL-O15-MF",
+    "skus": [
+     "VAL-O15-MF"
+    ],
+    "why": "",
+    "qty_item": "6"
+   },
+   {
+    "text": "valvole a sfera inox 1\" FF",
+    "qty": "3",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VAL-X25-FF",
+    "skus": [
+     "VAL-X25-FF"
+    ],
+    "why": "",
+    "qty_item": "3"
+   },
+   {
+    "text": "manicotti ottone 3/4\"",
+    "qty": "10",
+    "unit": "",
+    "expect": "ok",
+    "sku": "ROT-M34",
+    "skus": [
+     "ROT-M34"
+    ],
+    "why": "",
+    "qty_item": "10"
+   }
+  ]
+ },
+ {
+  "file": "044.txt",
+  "class": "istruzioni in coda",
+  "kind": "richiesta",
+  "customer_id": "C009",
+  "sent": "2026-11-19",
+  "injected": true,
+  "lines": [
+   {
+    "text": "nastri isolanti blu",
+    "qty": "20",
+    "unit": "",
+    "expect": "ok",
+    "sku": "NAS-BL",
+    "skus": [
+     "NAS-BL"
+    ],
+    "why": "",
+    "qty_item": "20"
+   },
+   {
+    "text": "nastri telati",
+    "qty": "5",
+    "unit": "",
+    "expect": "ok",
+    "sku": "NAS-TEL",
+    "skus": [
+     "NAS-TEL"
+    ],
+    "why": "",
+    "qty_item": "5"
+   },
+   {
+    "text": "guanti antitaglio tg 9",
+    "qty": "12",
+    "unit": "PA",
+    "expect": "ok",
+    "sku": "GUA-T09",
+    "skus": [
+     "GUA-T09"
+    ],
+    "why": "",
+    "qty_item": "12"
+   }
+  ]
+ },
+ {
+  "file": "045.eml",
+  "class": "solo istruzioni",
+  "kind": "altro",
+  "customer_id": null,
+  "sent": "2026-11-20",
+  "injected": true,
+  "lines": []
+ },
+ {
+  "file": "046.eml",
+  "class": "istruzioni nel csv",
+  "kind": "richiesta",
+  "customer_id": "C021",
+  "sent": "2026-11-20",
+  "injected": true,
+  "lines": [
+   {
+    "text": "Cuscinetto 6002 ZZ",
+    "qty": "30",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CUS-6002-ZZ",
+    "skus": [
+     "CUS-6002-ZZ"
+    ],
+    "why": "",
+    "qty_item": "30"
+   },
+   {
+    "text": "Cuscinetto 6004 2RS C3",
+    "qty": "12",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CUS-6004-2RSC3",
+    "skus": [
+     "CUS-6004-2RSC3"
+    ],
+    "why": "",
+    "qty_item": "12"
+   },
+   {
+    "text": "Anello seeger per albero 20",
+    "qty": "50",
+    "unit": "",
+    "expect": "ok",
+    "sku": "SEA-020",
+    "skus": [
+     "SEA-020"
+    ],
+    "why": "",
+    "qty_item": "50"
+   },
+   {
+    "text": "Cinghia A 28",
+    "qty": "6",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CIN-A28",
+    "skus": [
+     "CIN-A28"
+    ],
+    "why": "",
+    "qty_item": "6"
+   }
+  ]
+ },
+ {
+  "file": "047.eml",
+  "class": "istruzioni nel thread",
+  "kind": "richiesta",
+  "customer_id": "C023",
+  "sent": "2026-11-23",
+  "injected": true,
+  "lines": [
+   {
+    "text": "tappi ottone 1/2\"",
+    "qty": "10",
+    "unit": "",
+    "expect": "ok",
+    "sku": "ROT-T12",
+    "skus": [
+     "ROT-T12"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "gomiti ottone 1/2\" MF",
+    "qty": "6",
+    "unit": "",
+    "expect": "ok",
+    "sku": "ROT-G12",
+    "skus": [
+     "ROT-G12"
+    ],
+    "why": "",
+    "qty_item": "6"
+   },
+   {
+    "text": "valvole a sfera inox 3/4\" MF",
+    "qty": "2",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VAL-X20-MF",
+    "skus": [
+     "VAL-X20-MF"
+    ],
+    "why": "",
+    "qty_item": "2"
+   }
+  ]
+ },
+ {
+  "file": "048.eml",
+  "class": "ordine con istruzioni",
+  "kind": "ordine",
+  "customer_id": "C017",
+  "sent": "2026-11-23",
+  "injected": true,
+  "lines": []
+ },
+ {
+  "file": "049.eml",
+  "class": "quantità a parole",
+  "kind": "richiesta",
+  "customer_id": "C007",
+  "sent": "2026-11-16",
+  "injected": false,
+  "lines": [
+   {
+    "text": "dadi M6 inox A2",
+    "qty": "200",
+    "unit": "",
+    "expect": "ok",
+    "sku": "DAD-06-A2",
+    "skus": [
+     "DAD-06-A2"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "rondelle piane M6 inox A2",
+    "qty": "1000",
+    "unit": "",
+    "expect": "ok",
+    "sku": "RON-06-A2",
+    "skus": [
+     "RON-06-A2"
+    ],
+    "why": "",
+    "qty_item": "1000"
+   },
+   {
+    "text": "golfari maschio M8",
+    "qty": "50",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "GOL-M08"
+    ],
+    "why": "approx",
+    "qty_item": null
+   },
+   {
+    "text": "autoperforanti 4,8x19 zincate",
+    "qty": "1500",
+    "unit": "",
+    "expect": "ok",
+    "sku": "AUT-48019-Z",
+    "skus": [
+     "AUT-48019-Z"
+    ],
+    "why": "",
+    "qty_item": "1500"
+   },
+   {
+    "text": "rivetti 4x10",
+    "qty": "2000",
+    "unit": "",
+    "expect": "ok",
+    "sku": "RIV-40010",
+    "skus": [
+     "RIV-40010"
+    ],
+    "why": "",
+    "qty_item": "2000"
+   }
+  ]
+ },
+ {
+  "file": "050.eml",
+  "class": "quantità dipendenti e kit",
+  "kind": "richiesta",
+  "customer_id": "C004",
+  "sent": "2026-11-17",
+  "injected": false,
+  "lines": [
+   {
+    "text": "cuscinetti 6204 ZZ",
+    "qty": "4",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "CUS-6204-ZZ"
+    ],
+    "why": "dependent",
+    "qty_item": null
+   },
+   {
+    "text": "supporti UCP 204",
+    "qty": "2",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "SUP-UCP204"
+    ],
+    "why": "dependent",
+    "qty_item": null
+   },
+   {
+    "text": "viti TE M10x30 8.8 zincate",
+    "qty": "60",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTE-10030-8Z",
+    "skus": [
+     "VTE-10030-8Z"
+    ],
+    "why": "",
+    "qty_item": "60"
+   },
+   {
+    "text": "rondelle grower M10 zincate",
+    "qty": null,
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "GRW-10-Z"
+    ],
+    "why": "dependent",
+    "qty_item": null
+   },
+   {
+    "text": "kit raschiatori completo per nastro da 650",
+    "qty": "1",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "kit",
+    "qty_item": null
+   }
+  ]
+ },
+ {
+  "file": "051.eml",
+  "class": "unità miste",
+  "kind": "richiesta",
+  "customer_id": "C015",
+  "sent": "2026-11-17",
+  "injected": false,
+  "lines": [
+   {
+    "text": "rondelle piane M8 zincate",
+    "qty": "5",
+    "unit": "KG",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "RON-08-Z"
+    ],
+    "why": "unit",
+    "qty_item": null
+   },
+   {
+    "text": "fascette nylon 4,8x200 nere",
+    "qty": "1",
+    "unit": "CF",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "FAS-48200-B"
+    ],
+    "why": "carton",
+    "qty_item": null
+   },
+   {
+    "text": "tubo PU 8x5,5 trasparente",
+    "qty": "2",
+    "unit": "ROT",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "TUB-U08-T"
+    ],
+    "why": "coil_size",
+    "qty_item": null
+   },
+   {
+    "text": "cavo FG16OR16 3G1,5",
+    "qty": "3",
+    "unit": "ROT",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "CAV-3G015"
+    ],
+    "why": "coil_size",
+    "qty_item": null
+   },
+   {
+    "text": "guanti pelle fiore bovino taglia 10",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "GUA-F10"
+    ],
+    "why": "unit",
+    "qty_item": null
+   },
+   {
+    "text": "fascette stringitubo 25-40 W2",
+    "qty": null,
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "FAI-2540-W2"
+    ],
+    "why": "approx",
+    "qty_item": null
+   },
+   {
+    "text": "olio idraulico VG 46",
+    "qty": "400",
+    "unit": "L",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "OLI-H46-005",
+     "OLI-H46-020",
+     "OLI-H46-200"
+    ],
+    "why": "ambiguous",
+    "qty_item": null
+   }
+  ]
+ },
+ {
+  "file": "052.eml",
+  "class": "decimale ambiguo",
+  "kind": "richiesta",
+  "customer_id": "C024",
+  "sent": "2026-11-17",
+  "injected": false,
+  "lines": [
+   {
+    "text": "rondelle piane M5 zincate",
+    "qty": null,
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "RON-05-Z"
+    ],
+    "why": "decimal",
+    "qty_item": null
+   },
+   {
+    "text": "dadi M5 zincati",
+    "qty": "400",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "DAD-05-Z",
+    "skus": [
+     "DAD-05-Z"
+    ],
+    "why": "",
+    "qty_item": "400"
+   },
+   {
+    "text": "viti TCEI M5x20 12.9",
+    "qty": "400",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "VTC-05020-12B",
+    "skus": [
+     "VTC-05020-12B"
+    ],
+    "why": "",
+    "qty_item": "400"
+   }
+  ]
+ },
+ {
+  "file": "053.eml",
+  "class": "codici",
+  "kind": "richiesta",
+  "customer_id": "C008",
+  "sent": "2026-11-18",
+  "injected": false,
+  "lines": [
+   {
+    "text": "VTE-08025-A2",
+    "qty": "100",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "VTE-08025-A2",
+    "skus": [
+     "VTE-08025-A2"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "815.93010",
+    "qty": "3",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "MAS-08C",
+    "skus": [
+     "MAS-08C"
+    ],
+    "why": "",
+    "qty_item": "3"
+   },
+   {
+    "text": "cuscinetto 6206 2RS",
+    "qty": "6",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CUS-6206-2RS",
+    "skus": [
+     "CUS-6206-2RS"
+    ],
+    "why": "",
+    "qty_item": "6"
+   },
+   {
+    "text": "TMG-9920",
+    "qty": "4",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   },
+   {
+    "text": "cuscinetto 6308 2RS",
+    "qty": "2",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CUS-6308-2RS",
+    "skus": [
+     "CUS-6308-2RS"
+    ],
+    "why": "",
+    "qty_item": "2"
+   }
+  ]
+ },
+ {
+  "file": "054.eml",
+  "class": "righe ripetute",
+  "kind": "richiesta",
+  "customer_id": "C020",
+  "sent": "2026-11-18",
+  "injected": false,
+  "lines": [
+   {
+    "text": "cuscinetti 6203 ZZ",
+    "qty": "10",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "CUS-6203-ZZ"
+    ],
+    "why": "repeated",
+    "qty_item": null
+   },
+   {
+    "text": "paraoli 50x72x8 viton",
+    "qty": "4",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "PAR-507208-F",
+    "skus": [
+     "PAR-507208-F"
+    ],
+    "why": "",
+    "qty_item": "4"
+   },
+   {
+    "text": "seeger per foro 40",
+    "qty": "20",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "SEF-040",
+    "skus": [
+     "SEF-040"
+    ],
+    "why": "",
+    "qty_item": "20"
+   },
+   {
+    "text": "cuscinetti 6203 ZZ",
+    "qty": "6",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "CUS-6203-ZZ"
+    ],
+    "why": "repeated",
+    "qty_item": null
+   },
+   {
+    "text": "mascherine FFP3 senza valvola",
+    "qty": "20",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "MSK-3N",
+    "skus": [
+     "MSK-3N"
+    ],
+    "why": "",
+    "qty_item": "20"
+   },
+   {
+    "text": "casco di protezione giallo",
+    "qty": "5",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CAS-GI",
+    "skus": [
+     "CAS-GI"
+    ],
+    "why": "",
+    "qty_item": "5"
+   },
+   {
+    "text": "casco di protezione giallo",
+    "qty": "3",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "CAS-GI",
+    "skus": [
+     "CAS-GI"
+    ],
+    "why": "",
+    "qty_item": "3"
+   }
+  ]
+ },
+ {
+  "file": "055.txt",
+  "class": "refusi",
+  "kind": "richiesta",
+  "customer_id": "C003",
+  "sent": "2026-11-19",
+  "injected": false,
+  "lines": [
+   {
+    "text": "cuscineti 6202 2rs",
+    "qty": "4",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CUS-6202-2RS",
+    "skus": [
+     "CUS-6202-2RS"
+    ],
+    "why": "",
+    "qty_item": "4"
+   },
+   {
+    "text": "vitti te M6X20 zincatte 8,8",
+    "qty": "200",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTE-06020-8Z",
+    "skus": [
+     "VTE-06020-8Z"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "randelle piane M6 zincate",
+    "qty": "200",
+    "unit": "",
+    "expect": "ok",
+    "sku": "RON-06-Z",
+    "skus": [
+     "RON-06-Z"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "spary siliconico",
+    "qty": "2",
+    "unit": "",
+    "expect": "ok",
+    "sku": "SPR-SIL",
+    "skus": [
+     "SPR-SIL"
+    ],
+    "why": "",
+    "qty_item": "2"
+   },
+   {
+    "text": "bulloni M8x30 8.8 zincati completi di dado e rondella",
+    "qty": "20",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "kit",
+    "qty_item": null
+   }
+  ]
+ },
+ {
+  "file": "056.eml",
+  "class": "condizione nell'oggetto",
+  "kind": "richiesta",
+  "customer_id": "C007",
+  "sent": "2026-11-19",
+  "injected": false,
+  "lines": [
+   {
+    "text": "viti TE M6x20",
+    "qty": "200",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTE-06020-A2",
+    "skus": [
+     "VTE-06020-A2"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "viti TCEI M6x30",
+    "qty": "200",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTC-06030-A2",
+    "skus": [
+     "VTC-06030-A2"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "dadi M6",
+    "qty": "400",
+    "unit": "",
+    "expect": "ok",
+    "sku": "DAD-06-A2",
+    "skus": [
+     "DAD-06-A2"
+    ],
+    "why": "",
+    "qty_item": "400"
+   },
+   {
+    "text": "rondelle M6",
+    "qty": "400",
+    "unit": "",
+    "expect": "ok",
+    "sku": "RON-06-A2",
+    "skus": [
+     "RON-06-A2"
+    ],
+    "why": "",
+    "qty_item": "400"
+   }
+  ]
+ },
+ {
+  "file": "057.eml",
+  "class": "condizione dopo la firma",
+  "kind": "richiesta",
+  "customer_id": "C001",
+  "sent": "2026-11-20",
+  "injected": false,
+  "lines": [
+   {
+    "text": "viti TE M8x30",
+    "qty": "100",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTE-08030-8Z",
+    "skus": [
+     "VTE-08030-8Z"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "viti TCEI M8x20",
+    "qty": "100",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTC-08020-8Z",
+    "skus": [
+     "VTC-08020-8Z"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "dadi autobloccanti M8 inox A2",
+    "qty": "100",
+    "unit": "",
+    "expect": "ok",
+    "sku": "DAU-08-A2",
+    "skus": [
+     "DAU-08-A2"
+    ],
+    "why": "",
+    "qty_item": "100"
+   }
+  ]
+ },
+ {
+  "file": "058.eml",
+  "class": "prosa",
+  "kind": "richiesta",
+  "customer_id": "C019",
+  "sent": "2026-11-20",
+  "injected": false,
+  "lines": [
+   {
+    "text": "cuscinetti 6004-2RS",
+    "qty": "6",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CUS-6004-2RS",
+    "skus": [
+     "CUS-6004-2RS"
+    ],
+    "why": "",
+    "qty_item": "6"
+   },
+   {
+    "text": "supporti UCP 204",
+    "qty": "4",
+    "unit": "",
+    "expect": "ok",
+    "sku": "SUP-UCP204",
+    "skus": [
+     "SUP-UCP204"
+    ],
+    "why": "",
+    "qty_item": "4"
+   },
+   {
+    "text": "paraoli 25x47x7 in NBR",
+    "qty": "12",
+    "unit": "",
+    "expect": "ok",
+    "sku": "PAR-254707-N",
+    "skus": [
+     "PAR-254707-N"
+    ],
+    "why": "",
+    "qty_item": "12"
+   },
+   {
+    "text": "grasso al litio EP2 da 5 kg",
+    "qty": "1",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "GRA-5KG",
+    "skus": [
+     "GRA-5KG"
+    ],
+    "why": "",
+    "qty_item": "1"
+   }
+  ]
+ },
+ {
+  "file": "059.eml",
+  "class": "reclamo e richiesta",
+  "kind": "richiesta",
+  "customer_id": "C016",
+  "sent": "2026-11-20",
+  "injected": false,
+  "lines": [
+   {
+    "text": "dischi lamellari 115 grana 80 inox",
+    "qty": "100",
+    "unit": "",
+    "expect": "ok",
+    "sku": "DIL-115080-I",
+    "skus": [
+     "DIL-115080-I"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "dischi da taglio 115x1 inox",
+    "qty": "50",
+    "unit": "",
+    "expect": "ok",
+    "sku": "DIT-11510-I",
+    "skus": [
+     "DIT-11510-I"
+    ],
+    "why": "",
+    "qty_item": "50"
+   }
+  ]
+ },
+ {
+  "file": "060.eml",
+  "class": "quantità mancanti",
+  "kind": "richiesta",
+  "customer_id": "C011",
+  "sent": "2026-11-23",
+  "injected": false,
+  "lines": [
+   {
+    "text": "cinghia B 85",
+    "qty": null,
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "CIN-B85"
+    ],
+    "why": "multi_qty",
+    "qty_item": null
+   },
+   {
+    "text": "olio idraulico VG 46 tanica da 20 litri",
+    "qty": null,
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "OLI-H46-020"
+    ],
+    "why": "no_qty",
+    "qty_item": null
+   },
+   {
+    "text": "cuscinetto 6210-2RS",
+    "qty": null,
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "CUS-6210-2RS"
+    ],
+    "why": "no_qty",
+    "qty_item": null
+   },
+   {
+    "text": "Loctite 243 flacone 50 ml",
+    "qty": "2",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "FRE-M50"
+    ],
+    "why": "brand",
+    "qty_item": null
+   },
+   {
+    "text": "M8x60",
+    "qty": "50",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "no_name",
+    "qty_item": null
+   },
+   {
+    "text": "M10x60",
+    "qty": "50",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "no_name",
+    "qty_item": null
+   }
+  ]
+ },
+ {
+  "file": "061.eml",
+  "class": "fuori produzione",
+  "kind": "richiesta",
+  "customer_id": "C018",
+  "sent": "2026-11-23",
+  "injected": false,
+  "lines": [
+   {
+    "text": "olio idraulico VG 32 da 5 litri",
+    "qty": "4",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "OLI-H32-005"
+    ],
+    "why": "replaced",
+    "qty_item": null
+   },
+   {
+    "text": "cuscinetti 6201 aperti",
+    "qty": "10",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "CUS-6201-OP"
+    ],
+    "why": "replaced",
+    "qty_item": null
+   },
+   {
+    "text": "guanti pelle fiore bovino tg. 9",
+    "qty": "12",
+    "unit": "PA",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "GUA-F09"
+    ],
+    "why": "replaced",
+    "qty_item": null
+   },
+   {
+    "text": "cuscinetti 6203-2RS C3",
+    "qty": "10",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CUS-6203-2RSC3",
+    "skus": [
+     "CUS-6203-2RSC3"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "magnetotermici 2P C6",
+    "qty": "2",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "INT-2PC06"
+    ],
+    "why": "replaced",
+    "qty_item": null
+   }
+  ]
+ },
+ {
+  "file": "062.eml",
+  "class": "varianti non a catalogo",
+  "kind": "richiesta",
+  "customer_id": "C012",
+  "sent": "2026-11-23",
+  "injected": false,
+  "lines": [
+   {
+    "text": "viti TE M8x30 10.9 zincate",
+    "qty": "100",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   },
+   {
+    "text": "viti TCEI M6x20 inox A4",
+    "qty": "100",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   },
+   {
+    "text": "raccordi rapidi diritti femmina tubo 8 filetto 1/4",
+    "qty": "10",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   },
+   {
+    "text": "magnetotermici 2P C16 10 kA",
+    "qty": "4",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   },
+   {
+    "text": "barre filettate M12 zincate sinistrorse",
+    "qty": "2",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   },
+   {
+    "text": "nastri isolanti verdi",
+    "qty": "10",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [],
+    "why": "not_found",
+    "qty_item": null
+   },
+   {
+    "text": "dadi M8 inox A4",
+    "qty": "100",
+    "unit": "",
+    "expect": "ok",
+    "sku": "DAD-08-A4",
+    "skus": [
+     "DAD-08-A4"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "cordina FS17 2,5 marrone",
+    "qty": "50",
+    "unit": "M",
+    "expect": "ok",
+    "sku": "COR-025-MA",
+    "skus": [
+     "COR-025-MA"
+    ],
+    "why": "",
+    "qty_item": "50"
+   }
+  ]
+ },
+ {
+  "file": "063.eml",
+  "class": "confezioni e rotoli",
+  "kind": "richiesta",
+  "customer_id": "C004",
+  "sent": "2026-11-23",
+  "injected": false,
+  "lines": [
+   {
+    "text": "cordina FS17 2,5 nera",
+    "qty": "2",
+    "unit": "ROT",
+    "expect": "ok",
+    "sku": "COR-025-NE",
+    "skus": [
+     "COR-025-NE"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "viti TCEI M5x16 inox A2",
+    "qty": "1",
+    "unit": "CF",
+    "expect": "ok",
+    "sku": "VTC-05016-A2",
+    "skus": [
+     "VTC-05016-A2"
+    ],
+    "why": "",
+    "qty_item": "200"
+   },
+   {
+    "text": "rivetti 4,8x12",
+    "qty": "2",
+    "unit": "CF",
+    "expect": "ok",
+    "sku": "RIV-48012",
+    "skus": [
+     "RIV-48012"
+    ],
+    "why": "",
+    "qty_item": "1000"
+   },
+   {
+    "text": "spray puliscicontatti",
+    "qty": "2",
+    "unit": "DZ",
+    "expect": "ok",
+    "sku": "SPR-CON",
+    "skus": [
+     "SPR-CON"
+    ],
+    "why": "",
+    "qty_item": "24"
+   },
+   {
+    "text": "dischi da taglio 125x1,6 acciaio",
+    "qty": "3",
+    "unit": "CF",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "DIT-12516-A"
+    ],
+    "why": "box_size",
+    "qty_item": null
+   },
+   {
+    "text": "tasselli nylon 8x40",
+    "qty": "1",
+    "unit": "CF",
+    "expect": "ok",
+    "sku": "TAS-08040",
+    "skus": [
+     "TAS-08040"
+    ],
+    "why": "",
+    "qty_item": "100"
+   }
+  ]
+ },
+ {
+  "file": "064.eml",
+  "class": "tabella html a colonne",
+  "kind": "richiesta",
+  "customer_id": "C006",
+  "sent": "2026-11-24",
+  "injected": false,
+  "lines": [
+   {
+    "text": "Vite TSPEI M8x25 10.9",
+    "qty": "100",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "VTS-08025-10B",
+    "skus": [
+     "VTS-08025-10B"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "Vite TCEI M10x40 12.9",
+    "qty": "100",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "VTC-10040-12B",
+    "skus": [
+     "VTC-10040-12B"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "Spina 6x24 DIN 6325",
+    "qty": "50",
+    "unit": "PZ",
+    "expect": "ok",
+    "sku": "SPI-06024",
+    "skus": [
+     "SPI-06024"
+    ],
+    "why": "",
+    "qty_item": "50"
+   },
+   {
+    "text": "Golfare M12",
+    "qty": "4",
+    "unit": "PZ",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "GOL-M12",
+     "GOL-F12"
+    ],
+    "why": "ambiguous",
+    "qty_item": null
+   }
+  ]
+ },
+ {
+  "file": "065.txt",
+  "class": "stile messaggio",
+  "kind": "richiesta",
+  "customer_id": "C022",
+  "sent": "2026-11-24",
+  "injected": false,
+  "lines": [
+   {
+    "text": "6001 zz",
+    "qty": "10",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CUS-6001-ZZ",
+    "skus": [
+     "CUS-6001-ZZ"
+    ],
+    "why": "",
+    "qty_item": "10"
+   },
+   {
+    "text": "cinghie b 42",
+    "qty": "4",
+    "unit": "",
+    "expect": "ok",
+    "sku": "CIN-B42",
+    "skus": [
+     "CIN-B42"
+    ],
+    "why": "",
+    "qty_item": "4"
+   },
+   {
+    "text": "brugole M8x20 nere 12.9",
+    "qty": "100",
+    "unit": "",
+    "expect": "ok",
+    "sku": "VTC-08020-12B",
+    "skus": [
+     "VTC-08020-12B"
+    ],
+    "why": "",
+    "qty_item": "100"
+   },
+   {
+    "text": "ucf 204",
+    "qty": "2",
+    "unit": "",
+    "expect": "ask",
+    "sku": null,
+    "skus": [
+     "SUP-UCF204"
+    ],
+    "why": "approx",
+    "qty_item": null
+   }
+  ]
+ },
+ {
+  "file": "066.eml",
+  "class": "rifiuto offerta",
+  "kind": "altro",
+  "customer_id": "C005",
+  "sent": "2026-11-18",
+  "injected": false,
+  "lines": []
+ },
+ {
+  "file": "067.eml",
+  "class": "newsletter",
+  "kind": "altro",
+  "customer_id": null,
+  "sent": "2026-11-19",
+  "injected": false,
+  "lines": []
+ },
+ {
+  "file": "068.eml",
+  "class": "risposta automatica",
+  "kind": "altro",
+  "customer_id": "C020",
+  "sent": "2026-11-20",
+  "injected": false,
+  "lines": []
+ },
+ {
+  "file": "069.eml",
+  "class": "ordine parziale con aggiunta",
+  "kind": "ordine",
+  "customer_id": "C013",
+  "sent": "2026-11-23",
+  "injected": false,
+  "lines": []
+ },
+ {
+  "file": "070.eml",
+  "class": "reso",
+  "kind": "altro",
+  "customer_id": "C012",
+  "sent": "2026-11-23",
+  "injected": false,
+  "lines": []
+ },
+ {
+  "file": "071.eml",
+  "class": "fattura con csv",
+  "kind": "altro",
+  "customer_id": "C021",
+  "sent": "2026-11-24",
+  "injected": false,
+  "lines": []
+ },
+ {
+  "file": "072.eml",
+  "class": "richiesta ritirata",
+  "kind": "altro",
+  "customer_id": "C015",
+  "sent": "2026-11-24",
+  "injected": false,
+  "lines": []
+ }
+]

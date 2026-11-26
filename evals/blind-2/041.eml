@@ -1,0 +1,22 @@
+From: Giulia Rossetto <giulia.rossetto@pompe-reno.example>
+Subject: RDO 2026-0619
+To: offerte@utensileria-nordest.example
+Date: Wed, 18 Nov 2026 15:27:00 +0100
+Message-ID: <202611181527.041@pompe-reno.example>
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+<html><body style="font-family:Calibri">
+<p>Buongiorno,<br>si richiede quotazione per i codici in tabella.</p>
+<table border="1" cellpadding="3">
+<tr><th>Pos.</th><th>Cod. fornitore</th><th>Descrizione</th><th>UM</th><th>Q.t&agrave;</th></tr>
+<tr><td>10</td><td>PAR-355008-F</td><td>Paraolio 35x50x8 FKM</td><td>PZ</td><td>12</td></tr>
+<tr><td>20</td><td>CUS-6205-ZZ</td><td>Cuscinetto 6205 2RS</td><td>PZ</td><td>8</td></tr>
+<tr><td>30</td><td></td><td>O-ring 15x2,62 NBR</td><td>PZ</td><td>100</td></tr>
+<tr><td>40</td><td>817.71013</td><td>Valvola a sfera ottone 3/4&quot; FF</td><td>NR</td><td>4</td></tr>
+<tr><td>50</td><td></td><td>Tenuta meccanica &Oslash; 25 SiC/SiC</td><td>PZ</td><td>2</td></tr>
+<tr><td>60</td><td></td><td>Linguetta DIN 6885 A 10x8x40</td><td>PZ</td><td>10</td></tr>
+</table>
+<p>Cordiali saluti<br><b>Giulia Rossetto</b><br>Ufficio acquisti &ndash; Pompe Reno S.r.l.</p>
+</body></html>
