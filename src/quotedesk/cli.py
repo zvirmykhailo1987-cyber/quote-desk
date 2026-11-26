@@ -137,7 +137,7 @@ async def cmd_audit(desk: Desk, args: argparse.Namespace) -> int:
 
 
 async def cmd_user(desk: Desk, args: argparse.Namespace) -> int:
-    password = getpass.getpass("Password: ") if sys.stdin.isatty() else sys.stdin.readline().rstrip("\n")  # secret-scan: ignore (test fixture, not a secret)
+    password = getpass.getpass("Password: ") if sys.stdin.isatty() else sys.stdin.readline().rstrip("\n")  # secret-scan: ignore (test fixture, not a secret)  # fmt: skip
     try:
         async with desk.pool.connection() as conn:
             await accounts.add(conn, args.name, args.role, password)

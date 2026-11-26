@@ -504,7 +504,7 @@ async def test_real_workspace_needs_an_account(desk, cat, monkeypatch):
         wrong = (await c.post("/accesso", {"name": "bruno", "password": "sbagliata"})).headers["location"]
         assert "non corretti" in (await c.get(wrong)).text
         assert "non corretti" not in (await c.get("/accesso?errore=1")).text  # a link of somebody else says nothing here
-        r = await c.post("/accesso", {"name": "bruno", "password": "una-password-lunga"})  # secret-scan: ignore (test fixture, not a secret)
+        r = await c.post("/accesso", {"name": "bruno", "password": "una-password-lunga"})  # secret-scan: ignore (test fixture, not a secret)  # fmt: skip
         assert r.headers["location"] == "/richieste"
         page = (await c.get("/richieste")).text
         assert "bruno" in page and "Cambia ruolo" not in page
