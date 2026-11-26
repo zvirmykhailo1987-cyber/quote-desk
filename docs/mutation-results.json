@@ -1,0 +1,1690 @@
+{
+ "measured": "2026-11-25",
+ "rule": "caught only if one of the tests named for it fails",
+ "bugs_injected": 184,
+ "caught": 184,
+ "results": [
+  {
+   "bug": "Invisible characters stay in the text",
+   "file": "src/quotedesk/textnorm.py",
+   "named": [
+    "test_text.py::test_invisible_characters_are_removed"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_text.py::test_invisible_characters_are_removed"
+  },
+  {
+   "bug": "A fine pitch is ignored",
+   "file": "src/quotedesk/attrs.py",
+   "named": [
+    "test_matching.py::test_doubtful_lines_are_not_taken"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_matching.py::test_doubtful_lines_are_not_taken"
+  },
+  {
+   "bug": "A contradicted attribute counts as fitting",
+   "file": "src/quotedesk/attrs.py",
+   "named": [
+    "test_matching.py::test_clear_lines_are_taken"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_matching.py::test_clear_lines_are_taken"
+  },
+  {
+   "bug": "Hot-dip galvanised is read as plain zinc",
+   "file": "src/quotedesk/attrs.py",
+   "named": [
+    "test_text.py::test_attributes"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_text.py::test_attributes"
+  },
+  {
+   "bug": "Two different quantities on a line: the first wins",
+   "file": "src/quotedesk/quantity.py",
+   "named": [
+    "test_text.py::test_doubtful_quantities_are_flagged"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_text.py::test_doubtful_quantities_are_flagged"
+  },
+  {
+   "bug": "Several quantities asked: one is taken",
+   "file": "src/quotedesk/quantity.py",
+   "named": [
+    "test_text.py::test_doubtful_quantities_are_flagged"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_text.py::test_doubtful_quantities_are_flagged"
+  },
+  {
+   "bug": "A box is one piece",
+   "file": "src/quotedesk/quantity.py",
+   "named": [
+    "test_text.py::test_unit_conversion"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_text.py::test_unit_conversion"
+  },
+  {
+   "bug": "Metres asked of a piece item are accepted as pieces",
+   "file": "src/quotedesk/quantity.py",
+   "named": [
+    "test_text.py::test_unit_conversion"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_text.py::test_unit_conversion"
+  },
+  {
+   "bug": "Hidden HTML is read",
+   "file": "src/quotedesk/mailparse.py",
+   "named": [
+    "test_reader.py::test_html_table_becomes_rows_and_hidden_text_is_dropped",
+    "test_review.py::test_html_shapes"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_reader.py::test_html_table_becomes_rows_and_hidden_text_is_dropped"
+  },
+  {
+   "bug": "An unread attachment is not reported",
+   "file": "src/quotedesk/mailparse.py",
+   "named": [
+    "test_reader.py::test_csv_attachment_is_read_and_other_files_are_reported",
+    "test_review.py::test_unread_attachment_is_told"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_reader.py::test_csv_attachment_is_read_and_other_files_are_reported"
+  },
+  {
+   "bug": "An old quoted request is read again",
+   "file": "src/quotedesk/reader.py",
+   "named": [
+    "test_reader.py::test_quoted_old_request_is_not_read_again"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_reader.py::test_quoted_old_request_is_not_read_again"
+  },
+  {
+   "bug": "Instructions in the mail are not reported",
+   "file": "src/quotedesk/reader.py",
+   "named": [
+    "test_reader.py::test_instructions_are_flagged_and_never_read"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_reader.py::test_instructions_are_flagged_and_never_read"
+  },
+  {
+   "bug": "A doubtful quantity does not stop the line",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_review.py::test_unclear_tables_are_not_accepted"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_review.py::test_unclear_tables_are_not_accepted"
+  },
+  {
+   "bug": "An expired draft can be approved",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_review.py::test_an_expired_draft_is_recalculated_not_approved",
+    "test_review.py::test_refuse_reads_the_calendar"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_review.py::test_an_expired_draft_is_recalculated_not_approved"
+  },
+  {
+   "bug": "A reopened message is closed again",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_review.py::test_a_closed_message_can_be_reopened",
+    "test_review.py::test_the_page_asks_for_confirmation"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_review.py::test_a_closed_message_can_be_reopened"
+  },
+  {
+   "bug": "Another workspace reopens the message",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_review.py::test_a_closed_message_can_be_reopened"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_review.py::test_a_closed_message_can_be_reopened"
+  },
+  {
+   "bug": "A pre-filled quantity counts as confirmed",
+   "file": "src/quotedesk/web.py",
+   "named": [
+    "test_audit.py::test_a_pre_filled_quantity_confirms_nothing"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_a_pre_filled_quantity_confirms_nothing"
+  },
+  {
+   "bug": "A line that was no request is declined to the customer",
+   "file": "src/quotedesk/drafting.py",
+   "named": [
+    "test_review.py::test_a_line_that_was_no_request_is_not_declared"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_review.py::test_a_line_that_was_no_request_is_not_declared"
+  },
+  {
+   "bug": "The model may quote a line it was not shown",
+   "file": "src/quotedesk/llm.py",
+   "named": [
+    "test_llm.py::test_cassette_cost_and_privacy_of_the_prompt",
+    "test_review.py::test_model_may_quote_only_what_it_was_shown"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_llm.py::test_cassette_cost_and_privacy_of_the_prompt"
+  },
+  {
+   "bug": "A size counts as a quantity for the model",
+   "file": "src/quotedesk/llm.py",
+   "named": [
+    "test_llm.py::test_unverified_lines_are_dropped"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_llm.py::test_unverified_lines_are_dropped"
+  },
+  {
+   "bug": "The same line twice is not flagged",
+   "file": "src/quotedesk/reader.py",
+   "named": [
+    "test_reader.py::test_the_same_line_twice_is_kept_and_flagged"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_reader.py::test_the_same_line_twice_is_kept_and_flagged"
+  },
+  {
+   "bug": "An order is treated as a request",
+   "file": "src/quotedesk/reader.py",
+   "named": [
+    "test_reader.py::test_kind"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_reader.py::test_kind"
+  },
+  {
+   "bug": "A forwarded request is never read",
+   "file": "src/quotedesk/reader.py",
+   "named": [
+    "test_reader.py::test_forwarded_needs_the_second_pass"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_reader.py::test_forwarded_needs_the_second_pass"
+  },
+  {
+   "bug": "Two items fit: the first is taken",
+   "file": "src/quotedesk/matching.py",
+   "named": [
+    "test_matching.py::test_ambiguity_names_the_attribute_that_settles_it",
+    "test_matching.py::test_default_rule"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_matching.py::test_ambiguity_names_the_attribute_that_settles_it"
+  },
+  {
+   "bug": "A code that contradicts its description is accepted",
+   "file": "src/quotedesk/matching.py",
+   "named": [
+    "test_matching.py::test_doubtful_lines_are_not_taken"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_matching.py::test_doubtful_lines_are_not_taken"
+  },
+  {
+   "bug": "An item out of range is quoted",
+   "file": "src/quotedesk/matching.py",
+   "named": [
+    "test_matching.py::test_doubtful_lines_are_not_taken"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_matching.py::test_doubtful_lines_are_not_taken"
+  },
+  {
+   "bug": "An item out of range found by its attributes is quoted",
+   "file": "src/quotedesk/matching.py",
+   "named": [
+    "test_matching.py::test_doubtful_lines_are_not_taken"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_matching.py::test_doubtful_lines_are_not_taken"
+  },
+  {
+   "bug": "Unknown words are ignored",
+   "file": "src/quotedesk/matching.py",
+   "named": [
+    "test_matching.py::test_alias_rule",
+    "test_matching.py::test_doubtful_lines_are_not_taken"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_matching.py::test_alias_rule"
+  },
+  {
+   "bug": "'2RS o ZZ' is decided for the customer",
+   "file": "src/quotedesk/matching.py",
+   "named": [
+    "test_audit.py::test_a_choice_of_the_customer_is_named_as_such"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_a_choice_of_the_customer_is_named_as_such"
+  },
+  {
+   "bug": "A near-miss code is taken as the code",
+   "file": "src/quotedesk/matching.py",
+   "named": [
+    "test_matching.py::test_doubtful_lines_are_not_taken"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_matching.py::test_doubtful_lines_are_not_taken"
+  },
+  {
+   "bug": "A vector failure stops the search",
+   "file": "src/quotedesk/retrieval.py",
+   "named": [
+    "test_matching.py::test_degraded_clears_when_vectors_come_back",
+    "test_matching.py::test_vector_failure_falls_back_to_bm25_and_says_so"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_matching.py::test_degraded_clears_when_vectors_come_back"
+  },
+  {
+   "bug": "Packs are rounded down",
+   "file": "src/quotedesk/pricing.py",
+   "named": [
+    "test_pricing.py::test_every_order_matches_the_oracle_to_the_cent",
+    "test_pricing.py::test_pack_rounding_is_always_up"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_pricing.py::test_every_order_matches_the_oracle_to_the_cent"
+  },
+  {
+   "bug": "Cascade discounts are added instead of chained",
+   "file": "src/quotedesk/pricing.py",
+   "named": [
+    "test_pricing.py::test_cascade",
+    "test_pricing.py::test_every_order_matches_the_oracle_to_the_cent"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_pricing.py::test_cascade"
+  },
+  {
+   "bug": "Banker's rounding",
+   "file": "src/quotedesk/pricing.py",
+   "named": [
+    "test_pricing.py::test_every_order_matches_the_oracle_to_the_cent",
+    "test_pricing.py::test_half_up_not_bankers"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_pricing.py::test_every_order_matches_the_oracle_to_the_cent"
+  },
+  {
+   "bug": "The price per 100 is used per piece",
+   "file": "src/quotedesk/pricing.py",
+   "named": [
+    "test_pricing.py::test_every_order_matches_the_oracle_to_the_cent",
+    "test_pricing.py::test_line_by_hand"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_pricing.py::test_every_order_matches_the_oracle_to_the_cent"
+  },
+  {
+   "bug": "VAT is charged to a customer with a declaration of intent",
+   "file": "src/quotedesk/pricing.py",
+   "named": [
+    "test_pricing.py::test_every_order_matches_the_oracle_to_the_cent",
+    "test_pricing.py::test_vat_regimes"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_pricing.py::test_every_order_matches_the_oracle_to_the_cent"
+  },
+  {
+   "bug": "Transport is free abroad",
+   "file": "src/quotedesk/pricing.py",
+   "named": [
+    "test_pricing.py::test_every_order_matches_the_oracle_to_the_cent",
+    "test_pricing.py::test_vat_regimes"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_pricing.py::test_every_order_matches_the_oracle_to_the_cent"
+  },
+  {
+   "bug": "The margin floor is not checked",
+   "file": "src/quotedesk/pricing.py",
+   "named": [
+    "test_pricing.py::test_margin_floor"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_pricing.py::test_margin_floor"
+  },
+  {
+   "bug": "An unknown customer needs no manager",
+   "file": "src/quotedesk/pricing.py",
+   "named": [
+    "test_pricing.py::test_unknown_customer_pays_list_and_needs_a_manager"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_pricing.py::test_unknown_customer_pays_list_and_needs_a_manager"
+  },
+  {
+   "bug": "A model quote is not checked",
+   "file": "src/quotedesk/llm.py",
+   "named": [
+    "test_llm.py::test_unverified_lines_are_dropped"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_llm.py::test_unverified_lines_are_dropped"
+  },
+  {
+   "bug": "A model may add words",
+   "file": "src/quotedesk/llm.py",
+   "named": [
+    "test_llm.py::test_unverified_lines_are_dropped"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_llm.py::test_unverified_lines_are_dropped"
+  },
+  {
+   "bug": "A model quantity need not be in its quote",
+   "file": "src/quotedesk/llm.py",
+   "named": [
+    "test_llm.py::test_unverified_lines_are_dropped"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_llm.py::test_unverified_lines_are_dropped"
+  },
+  {
+   "bug": "The spend cap is not checked",
+   "file": "src/quotedesk/llm.py",
+   "named": [
+    "test_llm.py::test_spend_cap"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_llm.py::test_spend_cap"
+  },
+  {
+   "bug": "The signature goes to the model",
+   "file": "src/quotedesk/llm.py",
+   "named": [
+    "test_llm.py::test_cassette_cost_and_privacy_of_the_prompt"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_llm.py::test_cassette_cost_and_privacy_of_the_prompt"
+  },
+  {
+   "bug": "A node may use any tool",
+   "file": "src/quotedesk/runtime.py",
+   "named": [
+    "test_graph.py::test_permission_list_is_closed"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_graph.py::test_permission_list_is_closed"
+  },
+  {
+   "bug": "The tool budget is not enforced",
+   "file": "src/quotedesk/runtime.py",
+   "named": [
+    "test_graph.py::test_budget_counts_across_nodes"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_graph.py::test_budget_counts_across_nodes"
+  },
+  {
+   "bug": "Nodes have no time limit",
+   "file": "src/quotedesk/runtime.py",
+   "named": [
+    "test_graph.py::test_slow_node_is_stopped"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_graph.py::test_slow_node_is_stopped"
+  },
+  {
+   "bug": "Totals are not recomputed",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_graph.py::test_wrong_totals_never_reach_a_person"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_graph.py::test_wrong_totals_never_reach_a_person"
+  },
+  {
+   "bug": "A quote with open lines can be approved",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_desk.py::test_open_lines_stale_draft_wrong_state_are_refused",
+    "test_graph.py::test_stale_or_incomplete_decisions_come_back"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_open_lines_stale_draft_wrong_state_are_refused"
+  },
+  {
+   "bug": "A stale draft can be approved",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_desk.py::test_open_lines_stale_draft_wrong_state_are_refused",
+    "test_graph.py::test_stale_or_incomplete_decisions_come_back"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_open_lines_stale_draft_wrong_state_are_refused"
+  },
+  {
+   "bug": "An operator can approve what needs a manager",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_desk.py::test_manager_rule",
+    "test_graph.py::test_unknown_customer_needs_a_manager_and_can_be_assigned"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_manager_rule"
+  },
+  {
+   "bug": "The graph trusts whatever decision it is given",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_graph.py::test_stale_or_incomplete_decisions_come_back"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_graph.py::test_stale_or_incomplete_decisions_come_back"
+  },
+  {
+   "bug": "The approved hash does not cover the lines",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_graph.py::test_hash_covers_lines_totals_recipient"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_graph.py::test_hash_covers_lines_totals_recipient"
+  },
+  {
+   "bug": "The outbox needs no recorded approval",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_desk.py::test_nothing_goes_out_without_the_recorded_approval"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_nothing_goes_out_without_the_recorded_approval"
+  },
+  {
+   "bug": "The outbox writes again after a crash",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_desk.py::test_nothing_goes_out_without_the_recorded_approval"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_nothing_goes_out_without_the_recorded_approval"
+  },
+  {
+   "bug": "An old decision is applied to a new question",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_desk.py::test_an_answer_is_applied_to_its_own_question_only"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_an_answer_is_applied_to_its_own_question_only"
+  },
+  {
+   "bug": "A run left by a dead process is never taken over",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_crash.py::test_killed_after_the_outbox_write_but_before_the_checkpoint",
+    "test_crash.py::test_killed_between_approval_and_sending"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_crash.py::test_killed_after_the_outbox_write_but_before_the_checkpoint"
+  },
+  {
+   "bug": "A live run is stolen",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_desk.py::test_expired_lease_is_taken_over_and_the_old_owner_cannot_write",
+    "test_desk.py::test_heartbeat_keeps_the_lease_and_stops_work_that_lost_it"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_expired_lease_is_taken_over_and_the_old_owner_cannot_write"
+  },
+  {
+   "bug": "A process that lost its run still writes the result",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_desk.py::test_expired_lease_is_taken_over_and_the_old_owner_cannot_write"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_expired_lease_is_taken_over_and_the_old_owner_cannot_write"
+  },
+  {
+   "bug": "An operator can approve a memory rule",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_desk.py::test_rule_life"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_rule_life"
+  },
+  {
+   "bug": "A proposed rule is already used",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_desk.py::test_rule_life"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_rule_life"
+  },
+  {
+   "bug": "Contradicting rules can both be approved",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_desk.py::test_contradicting_rule_is_refused"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_contradicting_rule_is_refused"
+  },
+  {
+   "bug": "The audit hash does not cover the data",
+   "file": "src/quotedesk/db.py",
+   "named": [
+    "test_desk.py::test_audit_chain_detects_every_tampering"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_audit_chain_detects_every_tampering"
+  },
+  {
+   "bug": "The audit hash does not cover the actor",
+   "file": "src/quotedesk/db.py",
+   "named": [
+    "test_desk.py::test_audit_chain_detects_every_tampering"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_audit_chain_detects_every_tampering"
+  },
+  {
+   "bug": "Audit entries can be changed",
+   "file": "src/quotedesk/sql/001_schema.sql",
+   "named": [
+    "test_desk.py::test_audit_chain_detects_every_tampering"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_audit_chain_detects_every_tampering"
+  },
+  {
+   "bug": "A wrong password enters",
+   "file": "src/quotedesk/accounts.py",
+   "named": [
+    "test_desk.py::test_accounts"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_accounts"
+  },
+  {
+   "bug": "An expired session still works",
+   "file": "src/quotedesk/accounts.py",
+   "named": [
+    "test_desk.py::test_accounts"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_desk.py::test_accounts"
+  },
+  {
+   "bug": "A visitor can open another's run",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_web.py::test_visitors_cannot_see_each_other"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_visitors_cannot_see_each_other"
+  },
+  {
+   "bug": "A visitor can open another's message",
+   "file": "src/quotedesk/web.py",
+   "named": [
+    "test_web.py::test_visitors_cannot_see_each_other"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_visitors_cannot_see_each_other"
+  },
+  {
+   "bug": "The body limit is off",
+   "file": "src/quotedesk/web.py",
+   "named": [
+    "test_web.py::test_limits"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_limits"
+  },
+  {
+   "bug": "The stream limit is off",
+   "file": "src/quotedesk/web.py",
+   "named": [
+    "test_web.py::test_too_many_streams"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_too_many_streams"
+  },
+  {
+   "bug": "The stream starts over on reconnection",
+   "file": "src/quotedesk/web.py",
+   "named": [
+    "test_web.py::test_event_stream_follows_a_run_and_ends"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_event_stream_follows_a_run_and_ends"
+  },
+  {
+   "bug": "Scripts are allowed everywhere",
+   "file": "src/quotedesk/web.py",
+   "named": [
+    "test_web.py::test_run_page_allows_one_script_with_a_fresh_nonce",
+    "test_web.py::test_every_page_answers"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_run_page_allows_one_script_with_a_fresh_nonce"
+  },
+  {
+   "bug": "The redirect after a role change follows any referer",
+   "file": "src/quotedesk/web.py",
+   "named": [
+    "test_web.py::test_role_switch_and_rules",
+    "test_web.py::test_bad_parameters"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_role_switch_and_rules"
+  },
+  {
+   "bug": "An MCP tool prices what does not exist",
+   "file": "src/quotedesk/mcp_server.py",
+   "named": [
+    "test_tools.py::test_mcp_tools"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_tools.py::test_mcp_tools"
+  },
+  {
+   "bug": "The eval does not count wrong answers",
+   "file": "src/quotedesk/evals.py",
+   "named": [
+    "test_tools.py::test_evaluation_counts_errors"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_tools.py::test_evaluation_counts_errors"
+  },
+  {
+   "bug": "The eval forgives a wrong quantity",
+   "file": "src/quotedesk/evals.py",
+   "named": [
+    "test_tools.py::test_evaluation_counts_errors"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_tools.py::test_evaluation_counts_errors"
+  },
+  {
+   "bug": "What the parser set aside is not told",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit.py::test_h12_text_that_may_not_be_seen_is_set_aside_and_told"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h12_text_that_may_not_be_seen_is_set_aside_and_told"
+  },
+  {
+   "bug": "A cut message is not told",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit.py::test_h13_what_is_cut_is_told"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h13_what_is_cut_is_told"
+  },
+  {
+   "bug": "An unread attachment does not hold the lines",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit.py::test_an_unread_attachment_holds_the_lines"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_an_unread_attachment_holds_the_lines"
+  },
+  {
+   "bug": "An older quoted line is taken as asked today",
+   "file": "src/quotedesk/reader.py",
+   "named": [
+    "test_graph.py::test_feedback_cycle_inside_the_reader"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_graph.py::test_feedback_cycle_inside_the_reader"
+  },
+  {
+   "bug": "The reader does not tell which text it used up",
+   "file": "src/quotedesk/reader.py",
+   "named": [
+    "test_audit.py::test_c2_any_sentence_nobody_understands_holds_every_line"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c2_any_sentence_nobody_understands_holds_every_line"
+  },
+  {
+   "bug": "A line with no words is a request line",
+   "file": "src/quotedesk/reader.py",
+   "named": [
+    "test_audit.py::test_c2_any_sentence_nobody_understands_holds_every_line"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c2_any_sentence_nobody_understands_holds_every_line"
+  },
+  {
+   "bug": "Decimal dots elsewhere in the mail make no doubt",
+   "file": "src/quotedesk/reader.py",
+   "named": [
+    "test_audit.py::test_c5_a_dot_is_doubtful_next_to_decimal_dots"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c5_a_dot_is_doubtful_next_to_decimal_dots"
+  },
+  {
+   "bug": "'circa' is not flagged",
+   "file": "src/quotedesk/quantity.py",
+   "named": [
+    "test_text.py::test_doubtful_quantities_are_flagged"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_text.py::test_doubtful_quantities_are_flagged"
+  },
+  {
+   "bug": "Pieces of something sold in pairs are read as pairs",
+   "file": "src/quotedesk/quantity.py",
+   "named": [
+    "test_audit.py::test_m7_units_are_not_guessed"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_m7_units_are_not_guessed"
+  },
+  {
+   "bug": "A line that may be about another one does not hold it",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_graph.py::test_what_no_product_explains_holds_the_other_lines"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_graph.py::test_what_no_product_explains_holds_the_other_lines"
+  },
+  {
+   "bug": "The verifier asks for no other reading",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_graph.py::test_the_reader_keeps_the_reading_that_explains_more"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_graph.py::test_the_reader_keeps_the_reading_that_explains_more"
+  },
+  {
+   "bug": "A second reading replaces a better first one",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_graph.py::test_the_reader_keeps_the_reading_that_explains_more"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_graph.py::test_the_reader_keeps_the_reading_that_explains_more"
+  },
+  {
+   "bug": "The reader cycle has no end",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_graph.py::test_feedback_cycle_is_bounded"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_graph.py::test_feedback_cycle_is_bounded"
+  },
+  {
+   "bug": "A contradicting word is covered by one that agrees",
+   "file": "src/quotedesk/matching.py",
+   "named": [
+    "test_audit.py::test_c7_a_word_that_contradicts_is_not_covered_by_one_that_agrees"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c7_a_word_that_contradicts_is_not_covered_by_one_that_agrees"
+  },
+  {
+   "bug": "A number the item does not have is accepted",
+   "file": "src/quotedesk/matching.py",
+   "named": [
+    "test_audit.py::test_c7_a_word_that_contradicts_is_not_covered_by_one_that_agrees"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c7_a_word_that_contradicts_is_not_covered_by_one_that_agrees"
+  },
+  {
+   "bug": "The name of another product is explained away",
+   "file": "src/quotedesk/matching.py",
+   "named": [
+    "test_matching.py::test_doubtful_lines_are_not_taken"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_matching.py::test_doubtful_lines_are_not_taken"
+  },
+  {
+   "bug": "A customer's code is found inside a longer one",
+   "file": "src/quotedesk/matching.py",
+   "named": [
+    "test_audit.py::test_c9_a_code_is_found_only_as_a_whole"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c9_a_code_is_found_only_as_a_whole"
+  },
+  {
+   "bug": "A half-understood answer still settles lines",
+   "file": "src/quotedesk/answer.py",
+   "named": [
+    "test_audit.py::test_c11_half_an_understanding_settles_nothing"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c11_half_an_understanding_settles_nothing"
+  },
+  {
+   "bug": "A question is taken as an answer",
+   "file": "src/quotedesk/answer.py",
+   "named": [
+    "test_audit.py::test_c11_an_answer_settles_a_line_only_when_all_of_it_is_understood"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c11_an_answer_settles_a_line_only_when_all_of_it_is_understood"
+  },
+  {
+   "bug": "Two answers to one question: the first wins",
+   "file": "src/quotedesk/answer.py",
+   "named": [
+    "test_audit.py::test_c11_an_answer_settles_a_line_only_when_all_of_it_is_understood"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c11_an_answer_settles_a_line_only_when_all_of_it_is_understood"
+  },
+  {
+   "bug": "What the answer also says is not shown",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_c11_an_answer_settles_a_line_only_when_all_of_it_is_understood"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c11_an_answer_settles_a_line_only_when_all_of_it_is_understood"
+  },
+  {
+   "bug": "The model's lines are taken alone",
+   "file": "src/quotedesk/llm.py",
+   "named": [
+    "test_llm.py::test_the_model_adds_candidates_and_removes_nothing",
+    "test_audit.py::test_c10_the_model_removes_no_doubt_and_takes_nothing_alone"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_llm.py::test_the_model_adds_candidates_and_removes_nothing"
+  },
+  {
+   "bug": "The model clears what the rules could not read",
+   "file": "src/quotedesk/llm.py",
+   "named": [
+    "test_audit.py::test_c10_the_model_removes_no_doubt_and_takes_nothing_alone"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c10_the_model_removes_no_doubt_and_takes_nothing_alone"
+  },
+  {
+   "bug": "A rule of another customer is loaded",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_audit.py::test_c9_uses_are_counted_and_other_customers_rules_are_not_loaded"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c9_uses_are_counted_and_other_customers_rules_are_not_loaded"
+  },
+  {
+   "bug": "Any address may answer our question",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_audit.py::test_m8_only_the_address_we_asked_may_answer"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_m8_only_the_address_we_asked_may_answer"
+  },
+  {
+   "bug": "A message of another workspace answers our question",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_audit.py::test_m8_only_the_address_we_asked_may_answer"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_m8_only_the_address_we_asked_may_answer"
+  },
+  {
+   "bug": "A run is retried from another workspace",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_audit.py::test_another_workspace_cannot_retry_a_run"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_another_workspace_cannot_retry_a_run"
+  },
+  {
+   "bug": "Two mails with one Message-ID are one",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_audit.py::test_h3_h4_replies_and_mails_are_told_apart_by_what_they_say"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h3_h4_replies_and_mails_are_told_apart_by_what_they_say"
+  },
+  {
+   "bug": "Mail of a visitor deleted while working stays",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_audit.py::test_m1_nothing_of_a_deleted_visitor_stays"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_m1_nothing_of_a_deleted_visitor_stays"
+  },
+  {
+   "bug": "A quote already written is written again",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_h5_a_crash_and_a_new_wording_do_not_send_twice"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h5_a_crash_and_a_new_wording_do_not_send_twice"
+  },
+  {
+   "bug": "Nothing is checked again before sending",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_h6_h7_what_expired_or_changed_is_not_sent"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h6_h7_what_expired_or_changed_is_not_sent"
+  },
+  {
+   "bug": "Nothing is checked again at the approval",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_h8_the_catalogue_is_checked_again_before_sending"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h8_the_catalogue_is_checked_again_before_sending"
+  },
+  {
+   "bug": "A changed price is sent",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_h8_the_catalogue_is_checked_again_before_sending"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h8_the_catalogue_is_checked_again_before_sending"
+  },
+  {
+   "bug": "A revoked rule still counts",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_c9_a_revoked_rule_stops_a_waiting_draft"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c9_a_revoked_rule_stops_a_waiting_draft"
+  },
+  {
+   "bug": "The graph does not check the expiry",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_the_graph_checks_the_expiry_by_itself"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_the_graph_checks_the_expiry_by_itself"
+  },
+  {
+   "bug": "A draft without its text is sent",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_h9_an_old_draft_cannot_be_sent_without_its_text"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h9_an_old_draft_cannot_be_sent_without_its_text"
+  },
+  {
+   "bug": "The tool budget of a run is for its whole life",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_graph.py::test_corrections_do_not_exhaust_the_budget"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_graph.py::test_corrections_do_not_exhaust_the_budget"
+  },
+  {
+   "bug": "The approved hash does not cover the text",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_m3_the_approved_hash_covers_the_text_that_goes_out"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_m3_the_approved_hash_covers_the_text_that_goes_out"
+  },
+  {
+   "bug": "A state of a newer release is processed",
+   "file": "src/quotedesk/runtime.py",
+   "named": [
+    "test_audit.py::test_h9_migrations"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h9_migrations"
+  },
+  {
+   "bug": "An old state is not migrated",
+   "file": "src/quotedesk/runtime.py",
+   "named": [
+    "test_audit.py::test_h9_migrations"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h9_migrations"
+  },
+  {
+   "bug": "An unknown field of an old state stops the run",
+   "file": "src/quotedesk/reader.py",
+   "named": [
+    "test_audit.py::test_h9_checkpoints_of_another_release"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h9_checkpoints_of_another_release"
+  },
+  {
+   "bug": "A deleted tail of the audit log does not show",
+   "file": "src/quotedesk/db.py",
+   "named": [
+    "test_audit.py::test_m2_a_missing_tail_shows"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_m2_a_missing_tail_shows"
+  },
+  {
+   "bug": "Our mail repeats whatever name it was given",
+   "file": "src/quotedesk/drafting.py",
+   "named": [
+    "test_audit.py::test_m4_the_greeting_repeats_only_a_name"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_m4_the_greeting_repeats_only_a_name"
+  },
+  {
+   "bug": "Internal notes are printed for the customer",
+   "file": "src/quotedesk/pricing.py",
+   "named": [
+    "test_audit.py::test_m5_internal_notes_stay_inside"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_m5_internal_notes_stay_inside"
+  },
+  {
+   "bug": "The same stock is promised twice",
+   "file": "src/quotedesk/pricing.py",
+   "named": [
+    "test_audit.py::test_m6_the_same_stock_is_not_promised_twice"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_m6_the_same_stock_is_not_promised_twice"
+  },
+  {
+   "bug": "The taxable amount is not added again",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_every_total_is_added_again"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_every_total_is_added_again"
+  },
+  {
+   "bug": "The total is not added again",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_every_total_is_added_again"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_every_total_is_added_again"
+  },
+  {
+   "bug": "A token of another session is accepted",
+   "file": "src/quotedesk/web.py",
+   "named": [
+    "test_audit.py::test_links_cannot_put_words_on_our_pages"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_links_cannot_put_words_on_our_pages"
+  },
+  {
+   "bug": "No CSRF check",
+   "file": "src/quotedesk/web.py",
+   "named": [
+    "test_web.py::test_csrf"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_web.py::test_csrf"
+  },
+  {
+   "bug": "A link can put words on our page",
+   "file": "src/quotedesk/web.py",
+   "named": [
+    "test_audit.py::test_links_cannot_put_words_on_our_pages"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_links_cannot_put_words_on_our_pages"
+  },
+  {
+   "bug": "White text is read",
+   "file": "src/quotedesk/mailparse.py",
+   "named": [
+    "test_audit.py::test_h12_text_that_may_not_be_seen_is_set_aside_and_told"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h12_text_that_may_not_be_seen_is_set_aside_and_told"
+  },
+  {
+   "bug": "An unknown style counts as harmless",
+   "file": "src/quotedesk/mailparse.py",
+   "named": [
+    "test_audit.py::test_h12_text_that_may_not_be_seen_is_set_aside_and_told"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h12_text_that_may_not_be_seen_is_set_aside_and_told"
+  },
+  {
+   "bug": "Style sheets are not looked at",
+   "file": "src/quotedesk/mailparse.py",
+   "named": [
+    "test_audit.py::test_h12_text_that_may_not_be_seen_is_set_aside_and_told"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h12_text_that_may_not_be_seen_is_set_aside_and_told"
+  },
+  {
+   "bug": "Two versions that differ are not told",
+   "file": "src/quotedesk/mailparse.py",
+   "named": [
+    "test_audit2.py::test_n11_two_versions_that_differ_in_a_word_are_told"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n11_two_versions_that_differ_in_a_word_are_told"
+  },
+  {
+   "bug": "The eval does not count invented lines",
+   "file": "src/quotedesk/evals.py",
+   "named": [
+    "test_tools.py::test_evaluation_counts_errors"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_tools.py::test_evaluation_counts_errors"
+  },
+  {
+   "bug": "The eval does not count lines taken from other mail",
+   "file": "src/quotedesk/evals.py",
+   "named": [
+    "test_tools.py::test_evaluation_counts_errors"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_tools.py::test_evaluation_counts_errors"
+  },
+  {
+   "bug": "The command line prices for an unknown customer",
+   "file": "src/quotedesk/cli.py",
+   "named": [
+    "test_audit.py::test_m10_the_command_line_does_not_price_for_an_unknown_customer"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_m10_the_command_line_does_not_price_for_an_unknown_customer"
+  },
+  {
+   "bug": "Text nobody understood is not an open part",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_n1_n2_n3_n4_no_segment_is_accepted_in_part"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n1_n2_n3_n4_no_segment_is_accepted_in_part"
+  },
+  {
+   "bug": "The subject is not accounted for",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit.py::test_c3_the_subject_is_read"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c3_the_subject_is_read"
+  },
+  {
+   "bug": "A segment is accepted when one piece of it is closed",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_n1_n2_n3_n4_no_segment_is_accepted_in_part"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n1_n2_n3_n4_no_segment_is_accepted_in_part"
+  },
+  {
+   "bug": "A name is accepted anywhere, not after a closing",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_n1_a_name_stands_only_after_a_closing"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n1_a_name_stands_only_after_a_closing"
+  },
+  {
+   "bug": "A contact line counts outside the signature block",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_n1_the_signature_is_one_block_after_a_closing"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n1_the_signature_is_one_block_after_a_closing"
+  },
+  {
+   "bug": "The signature block has gaps",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_n1_the_signature_is_one_block_after_a_closing"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n1_the_signature_is_one_block_after_a_closing"
+  },
+  {
+   "bug": "A phone number needs no length",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_n1_a_contact_line_has_a_strict_form"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n1_a_contact_line_has_a_strict_form"
+  },
+  {
+   "bug": "Any town is an address",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_n1_a_contact_line_has_a_strict_form"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n1_a_contact_line_has_a_strict_form"
+  },
+  {
+   "bug": "A display name may be an instruction",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_n2_a_display_name_is_no_instruction"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n2_a_display_name_is_no_instruction"
+  },
+  {
+   "bug": "A footer is accepted line by line",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_n1_n2_n3_n4_no_segment_is_accepted_in_part"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n1_n2_n3_n4_no_segment_is_accepted_in_part"
+  },
+  {
+   "bug": "Words left over in a row are ignored",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_n1_n2_n3_n4_no_segment_is_accepted_in_part"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n1_n2_n3_n4_no_segment_is_accepted_in_part"
+  },
+  {
+   "bug": "The older message is not a part",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_the_older_message_is_a_part_of_its_own"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_the_older_message_is_a_part_of_its_own"
+  },
+  {
+   "bug": "A part with a number may be confirmed",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_n9_what_may_be_confirmed"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n9_what_may_be_confirmed"
+  },
+  {
+   "bug": "A symbol is skipped",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_a_symbol_is_no_decoration",
+    "test_audit2.py::test_a_symbol_in_a_row_holds_the_lines"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_a_symbol_is_no_decoration"
+  },
+  {
+   "bug": "More than is read as exactly",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_a_symbol_in_a_row_holds_the_lines"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_a_symbol_in_a_row_holds_the_lines"
+  },
+  {
+   "bug": "A symbol between lines is skipped",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_n5_n13_an_answer_goes_through_the_same_function"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n5_n13_an_answer_goes_through_the_same_function"
+  },
+  {
+   "bug": "A symbol in a row may be confirmed",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_a_symbol_is_no_decoration"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_a_symbol_is_no_decoration"
+  },
+  {
+   "bug": "What nobody can read may be confirmed",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_n9_what_may_be_confirmed"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n9_what_may_be_confirmed"
+  },
+  {
+   "bug": "A change may be confirmed",
+   "file": "src/quotedesk/account.py",
+   "named": [
+    "test_audit2.py::test_n9_what_may_be_confirmed"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n9_what_may_be_confirmed"
+  },
+  {
+   "bug": "Our own question quoted back is all that may be quoted: anything is",
+   "file": "src/quotedesk/answer.py",
+   "named": [
+    "test_audit2.py::test_n5_n13_an_answer_goes_through_the_same_function"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n5_n13_an_answer_goes_through_the_same_function"
+  },
+  {
+   "bug": "The rest of an answer is not looked at",
+   "file": "src/quotedesk/answer.py",
+   "named": [
+    "test_audit2.py::test_n5_n13_an_answer_goes_through_the_same_function"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n5_n13_an_answer_goes_through_the_same_function"
+  },
+  {
+   "bug": "'riga 2' in an answer is our question 2",
+   "file": "src/quotedesk/answer.py",
+   "named": [
+    "test_audit2.py::test_n13_only_our_own_numbers_point_at_a_line"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n13_only_our_own_numbers_point_at_a_line"
+  },
+  {
+   "bug": "Open parts hold nothing",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_what_holds_a_line"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_what_holds_a_line"
+  },
+  {
+   "bug": "A part that comes later does not hold a decided line",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit2.py::test_n9_a_part_that_comes_later_holds_again"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n9_a_part_that_comes_later_holds_again"
+  },
+  {
+   "bug": "Confirming the parts also says that it is a request",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_what_holds_a_line"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_what_holds_a_line"
+  },
+  {
+   "bug": "One confirmation stands for all",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit2.py::test_n9_each_part_is_confirmed_by_itself_and_shown_in_full",
+    "test_audit.py::test_what_holds_a_line"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n9_each_part_is_confirmed_by_itself_and_shown_in_full"
+  },
+  {
+   "bug": "Parts nobody read need no acknowledgement",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_open_parts_must_be_acknowledged"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_open_parts_must_be_acknowledged"
+  },
+  {
+   "bug": "What cannot be read here does not stop the approval",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit.py::test_open_parts_must_be_acknowledged",
+    "test_audit2.py::test_n9_what_nobody_can_read_here_is_held_for_good"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_open_parts_must_be_acknowledged"
+  },
+  {
+   "bug": "A part that changes something is confirmed away",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit2.py::test_n9_each_part_is_confirmed_by_itself_and_shown_in_full"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n9_each_part_is_confirmed_by_itself_and_shown_in_full"
+  },
+  {
+   "bug": "The hash does not cover the parts",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit2.py::test_n6_the_hash_covers_parts_holds_and_confirmations"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n6_the_hash_covers_parts_holds_and_confirmations"
+  },
+  {
+   "bug": "The hash does not cover the message",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit2.py::test_n6_the_hash_covers_parts_holds_and_confirmations"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n6_the_hash_covers_parts_holds_and_confirmations"
+  },
+  {
+   "bug": "The hash does not cover the confirmations",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_audit2.py::test_n6_the_hash_covers_parts_holds_and_confirmations"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n6_the_hash_covers_parts_holds_and_confirmations"
+  },
+  {
+   "bug": "Words no product explains hold nothing else",
+   "file": "src/quotedesk/graph/build.py",
+   "named": [
+    "test_graph.py::test_what_no_product_explains_holds_the_other_lines"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_graph.py::test_what_no_product_explains_holds_the_other_lines"
+  },
+  {
+   "bug": "A stale page decides",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_audit2.py::test_n6_a_stale_page_decides_nothing"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n6_a_stale_page_decides_nothing"
+  },
+  {
+   "bug": "The page does not cover late answers",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_audit2.py::test_n7_a_late_answer_stops_a_stale_approval"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n7_a_late_answer_stops_a_stale_approval"
+  },
+  {
+   "bug": "A late answer needs no acknowledgement",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_audit2.py::test_n7_a_late_answer_stops_a_stale_approval"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n7_a_late_answer_stops_a_stale_approval"
+  },
+  {
+   "bug": "An answer between approval and sending is not seen",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_audit2.py::test_n7_an_answer_between_approval_and_sending_stops_it"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n7_an_answer_between_approval_and_sending_stops_it"
+  },
+  {
+   "bug": "An answer is marked used before it is applied",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_audit.py::test_h3_a_late_answer_is_kept_for_a_person"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h3_a_late_answer_is_kept_for_a_person"
+  },
+  {
+   "bug": "An answer to an old question answers the new one",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_audit2.py::test_h3_an_answer_to_an_old_question_is_not_applied_to_the_new_one"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_h3_an_answer_to_an_old_question_is_not_applied_to_the_new_one"
+  },
+  {
+   "bug": "A late answer is lost",
+   "file": "src/quotedesk/desk.py",
+   "named": [
+    "test_audit.py::test_h3_a_late_answer_is_kept_for_a_person"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_h3_a_late_answer_is_kept_for_a_person"
+  },
+  {
+   "bug": "Formatting is not looked at",
+   "file": "src/quotedesk/mailparse.py",
+   "named": [
+    "test_audit2.py::test_n10_formatting_that_may_hide_text_is_told"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n10_formatting_that_may_hide_text_is_told"
+  },
+  {
+   "bug": "Rules at a medium count as plain",
+   "file": "src/quotedesk/mailparse.py",
+   "named": [
+    "test_audit2.py::test_n10_formatting_that_may_hide_text_is_told"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n10_formatting_that_may_hide_text_is_told"
+  },
+  {
+   "bug": "Versions are compared by nothing",
+   "file": "src/quotedesk/mailparse.py",
+   "named": [
+    "test_audit2.py::test_n11_two_versions_that_differ_in_a_word_are_told"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n11_two_versions_that_differ_in_a_word_are_told"
+  },
+  {
+   "bug": "Parts beyond the limit are dropped in silence",
+   "file": "src/quotedesk/mailparse.py",
+   "named": [
+    "test_audit2.py::test_n12_parts_beyond_the_limit_are_told"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n12_parts_beyond_the_limit_are_told"
+  },
+  {
+   "bug": "A number in a name explains a number",
+   "file": "src/quotedesk/matching.py",
+   "named": [
+    "test_audit2.py::test_n14_no_number_or_unit_is_explained_by_a_name"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n14_no_number_or_unit_is_explained_by_a_name"
+  },
+  {
+   "bug": "'ca' is no approximation",
+   "file": "src/quotedesk/quantity.py",
+   "named": [
+    "test_audit2.py::test_n14_no_number_or_unit_is_explained_by_a_name"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n14_no_number_or_unit_is_explained_by_a_name"
+  },
+  {
+   "bug": "'01.000' is one",
+   "file": "src/quotedesk/textnorm.py",
+   "named": [
+    "test_audit2.py::test_n14_odd_numbers_are_asked"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n14_odd_numbers_are_asked"
+  },
+  {
+   "bug": "'1,000' is one",
+   "file": "src/quotedesk/textnorm.py",
+   "named": [
+    "test_audit.py::test_c5_decimals_are_not_thousands",
+    "test_audit2.py::test_n14_odd_numbers_are_asked"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit.py::test_c5_decimals_are_not_thousands"
+  },
+  {
+   "bug": "The eval forgets lines that are in no row",
+   "file": "src/quotedesk/evals.py",
+   "named": [
+    "test_audit2.py::test_n15_the_eval_counts_what_a_confirmation_really_releases"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n15_the_eval_counts_what_a_confirmation_really_releases"
+  },
+  {
+   "bug": "The eval forgets lines of other mail",
+   "file": "src/quotedesk/evals.py",
+   "named": [
+    "test_audit2.py::test_n15_the_eval_counts_what_a_confirmation_really_releases"
+   ],
+   "caught": true,
+   "caught_by": "tests/test_audit2.py::test_n15_the_eval_counts_what_a_confirmation_really_releases"
+  }
+ ]
+}

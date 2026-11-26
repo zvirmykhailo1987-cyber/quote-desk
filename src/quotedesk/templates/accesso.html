@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Accesso{% endblock %}
+{% block content %}
+<form class="center card raised stack" method="post" action="/accesso">
+  <h1>Accesso</h1>
+  {% if error %}<p class="note warn" role="alert">Nome o password non corretti.</p>{% endif %}
+  {{ m.csrf_field(csrf) }}
+  <label class="field">Nome<input type="text" name="name" autocomplete="username" required></label>
+  <label class="field">Password<input type="password" name="password" autocomplete="current-password" required></label>
+  <div class="actions"><button class="btn primary" type="submit">Entra</button></div>
+  <p class="muted small">Gli account si creano dalla riga di comando: <code>quote-desk user add</code>.</p>
+</form>
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Catalogo{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Catalogo</h1><p class="lead">{{ total | num }} articoli inventati. Scrivere come scriverebbe un cliente: si vedono le tre ricerche e poi la decisione per caratteristiche.</p></div></div>
+<form class="card row-form" method="get" action="/catalogo">
+  <label class="field grow">Testo della riga<input type="search" name="q" value="{{ query }}" maxlength="160" placeholder="cuscineti 6204 2rs"></label>
+  <label class="field grow">Cliente, per le sue regole<select name="cliente"><option value="">Nessuno</option>{% for c in customers %}<option value="{{ c.id }}"{% if cliente == c.id %} selected{% endif %}>{{ c.name }}</option>{% endfor %}</select></label>
+  <button class="btn primary" type="submit">{{ m.icon('search') }}Cerca</button>
+</form>
+{% if found %}
+<section class="grid g2">
+  <div class="card raised"><h2>Decisione</h2>
+    <p class="totals">{{ m.match(found.match.status) }}</p>
+    {% if found.item %}<p class="totals"><a href="/catalogo/{{ found.item.sku }}"><code>{{ found.item.sku }}</code></a> {{ found.item.desc }}</p>{% endif %}
+    <p class="muted totals">{{ found.match.reason }}</p>
+    {% for a in found.match.assumptions %}<p class="small muted">{{ a | cap }}.</p>{% endfor %}
+    {% if found.match.status != 'ok' and found.match.candidates %}<ul class="list totals">{% for c in found.match.candidates %}<li><span class="grow"><a href="/catalogo/{{ c.sku }}"><code>{{ c.sku }}</code></a> {{ c.desc }}</span>{% if c.wrong %}<span class="muted small">diverso: {% for k in c.wrong %}{{ ATTR_IT.get(k, k) }}{% if not loop.last %}, {% endif %}{% endfor %}</span>{% endif %}</li>{% endfor %}</ul>{% endif %}
+  </div>
+  <div class="card"><h2>Caratteristiche lette dal testo</h2>{% if found.wanted %}<dl class="facts totals">{% for k, v in found.wanted %}<dt>{{ k | cap }}</dt><dd>{{ v }}</dd>{% endfor %}</dl>{% else %}<p class="muted totals">Nessuna caratteristica riconosciuta: la riga andrebbe a una persona.</p>{% endif %}</div>
+</section>
+<section><h2>Le tre ricerche</h2><p class="sub">I primi cinque di ciascuna. I vettori sono n-grammi di caratteri, calcolati in locale: colgono refusi e abbreviazioni, non il significato.</p>
+<div class="grid g3">{% for name, hits in found.columns %}<div class="card"><h3>{{ name }}</h3>{% if hits %}<ul class="list totals">{% for h in hits %}<li><span class="grow small"><a href="/catalogo/{{ h.item.sku }}"><code>{{ h.item.sku }}</code></a><br>{{ h.item.desc }}</span><span class="muted small num">{{ ('%.3f' % h.score).replace('.', ',') }}</span></li>{% endfor %}</ul>{% else %}<p class="muted totals">Nessun risultato.</p>{% endif %}</div>{% endfor %}</div></section>
+{% else %}
+<section><h2>Gruppi</h2><div class="grid g4 totals">{% for g, n in groups.items() %}<div class="card kpi"><div class="v">{{ n }}</div><div class="l">{{ {'dpi': 'DPI', 'fluidi': 'pneumatica e fluidi'}.get(g, g) }}</div></div>{% endfor %}</div></section>
+<section><h2>Da provare</h2><p class="sub">Testi come li scrive un cliente, con esiti diversi.</p><nav class="tabs" aria-label="Esempi di ricerca">{% for t in ['cuscineti 6204 2rs', 'viti TE M8x40 zincate', 'racc. diritto 8-1/4', 'paraolio 25-47-7', 'viti tcei m8x30 inox sinistre', 'olio idraulico 46 tanica 20 lt', 'guanti pelle fiore tg 9', 'molla a trazione 10x80'] %}<a href="/catalogo?q={{ t | urlencode }}">{{ t }}</a>{% endfor %}</nav></section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,80 @@
+[project]
+name = "quote-desk"
+version = "0.1.0"
+description = "Quote requests by e-mail, turned into draft quotes: a LangGraph agent that reads, matches and prices in code, asks when a line is ambiguous, and sends nothing without a person."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Mykhailo Zvir" }]
+requires-python = ">=3.12"
+dependencies = [
+  "langgraph>=1.2",
+  "langgraph-checkpoint-postgres>=3.2",
+  "psycopg[binary,pool]>=3.3",
+  "anthropic>=2.11",
+  "fastapi>=0.165",
+  "uvicorn>=0.38",
+  "jinja2>=3.1",
+  "python-multipart>=0.0.20",
+  "mcp>=2.3",
+  "fpdf2>=2.8",
+]
+
+[project.optional-dependencies]
+dev = ["httpx>=0.28", "pytest>=8", "pytest-cov>=6", "pytest-asyncio>=1", "hypothesis>=6.135", "ruff>=0.14", "mypy>=1.18", "pip-audit>=2.9", "bandit>=1.8", "pypdf>=5"]
+
+[project.scripts]
+quote-desk = "quotedesk.cli:main"
+quote-desk-web = "quotedesk.web:main"
+quote-desk-mcp = "quotedesk.mcp_server:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+quotedesk = ["templates/*.html", "static/*", "static/fonts/*", "sql/*.sql"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
+
+[tool.coverage.run]
+branch = true
+source = ["quotedesk"]
+
+[tool.coverage.report]
+fail_under = 90
+show_missing = true
+exclude_also = ['if __name__ == .__main__.:', 'def main\(\)', 'if TYPE_CHECKING:', '\.\.\.$']
+
+[tool.ruff]
+line-length = 130
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM", "RUF", "ASYNC"]
+# E501: the formatter keeps code at 130; what is longer is regular expressions and Italian text
+ignore = ["S101", "E501", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "B", "RUF012", "E501", "ASYNC"]
+"scripts/*" = ["S", "E501", "E402", "ASYNC"]
+"src/quotedesk/synth/*" = ["S311", "E501"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+ignore_missing_imports = true
+mypy_path = "src"
+packages = ["quotedesk"]
+
+[tool.bandit]
+# B101: asserts here only narrow types after a check; B311: the synthetic generator must be a seeded, ordinary generator
+skips = ["B101", "B311"]

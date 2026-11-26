@@ -1,0 +1,127 @@
+{
+ "at": "2026-11-25T19:27:49+00:00",
+ "target": "container",
+ "all_ok": true,
+ "checks": [
+  {
+   "check": "the event stream shows the nodes of a run as they happen",
+   "ok": true,
+   "info": "17 events"
+  },
+  {
+   "check": "ambiguous line stops the run for a person",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "approval with an open line is refused",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "the approved question waits for the customer",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "the answer settles the line",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "approval puts one numbered quote in the demo outbox",
+   "ok": true,
+   "info": "PRV-2026-0002"
+  },
+  {
+   "check": "the PDF opens",
+   "ok": true,
+   "info": "22273 bytes"
+  },
+  {
+   "check": "another visitor sees nothing of it",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "the same message again is the same run",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a part nobody understood holds the line until a person has read it",
+   "ok": true,
+   "info": "[False] then [True]"
+  },
+  {
+   "check": "a correcting sentence holds the lines",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a correction cannot be waved through, and a stale page decides nothing",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "decided line by line, and each part acknowledged, it goes out",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a message closed as an order can be reopened",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11 pages answer with CSP, no script, no third-party address",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "audit chain shown intact",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a new workspace is seeded and nothing failed",
+   "ok": true,
+   "info": "14 runs"
+  },
+  {
+   "check": "load: 300 pages, 12 at a time, all 200",
+   "ok": true,
+   "info": "p50 54 ms, p95 146 ms, 174 req/s"
+  },
+  {
+   "check": "20 requests at once, all processed",
+   "ok": true,
+   "info": "2.8 s for all"
+  },
+  {
+   "check": "server killed while working: every accepted message finished after the restart",
+   "ok": true,
+   "info": "21 messages, 4 taken over mid-run"
+  },
+  {
+   "check": "the totals are those of an undisturbed run",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a run waiting for a person is still waiting on the same draft",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "and can be approved after the restart",
+   "ok": true,
+   "info": "inviato"
+  },
+  {
+   "check": "container runs as uid 10001 on a read-only file system",
+   "ok": true,
+   "info": "uid 10001"
+  }
+ ]
+}

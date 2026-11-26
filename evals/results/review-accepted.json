@@ -1,0 +1,78 @@
+{
+ "blind": {
+  "messages": 85,
+  "accepted_lines": 7,
+  "asked_lines": 165,
+  "reported_parts": 113,
+  "accepted": {
+   "04 multi": [
+    "10 CUS-6204-2RS",
+    "6 PAR-253507-N",
+    "2 CIN-SPA1600"
+   ],
+   "21 elec": [
+    "100 CAV-3G025",
+    "200 COR-015-NE",
+    "100 COR-015-BL",
+    "2 INT-2PC16"
+   ]
+  }
+ },
+ "targeted": {
+  "messages": 57,
+  "accepted_lines": 0,
+  "asked_lines": 116,
+  "reported_parts": 55,
+  "accepted": {}
+ },
+ "traps": {
+  "messages": 273,
+  "accepted_lines": 14,
+  "asked_lines": 259,
+  "reported_parts": 191,
+  "accepted": {
+   "cuscinetti 6204 LLU": [
+    "50 CUS-6204-2RS"
+   ],
+   "cuscinetti 6204 DDU C3": [
+    "50 CUS-6204-2RSC3"
+   ],
+   "giunti catena 08B-2": [
+    "50 GIU-08B2"
+   ],
+   "dadi M8 inox 316": [
+    "50 DAD-08-A4"
+   ],
+   "viti TCEI M8x30 12.9": [
+    "50 VTC-08030-12B"
+   ],
+   "golfari femmina M12 zincati": [
+    "50 GOL-F12"
+   ],
+   "paraoli 25x35x7 viton": [
+    "50 PAR-253507-F"
+   ],
+   "manicotti ottone 1/2": [
+    "50 ROT-M12"
+   ],
+   "valvole a sfera 1/2 MF ottone": [
+    "50 VAL-O15-MF"
+   ],
+   "valvole a sfera 1/2 FF inox": [
+    "50 VAL-X15-FF"
+   ],
+   "fascette nylon 4,8x300 bianche": [
+    "50 FAS-48300-N"
+   ],
+   "dischi taglio 115x1,6 inox": [
+    "50 DIT-11516-I"
+   ],
+   "dischi lamellari 115 grana 60 inox": [
+    "50 DIL-115060-I"
+   ],
+   "olio idraulico 46 fusto 200 litri": [
+    "50 OLI-H46-200"
+   ]
+  }
+ }
+}

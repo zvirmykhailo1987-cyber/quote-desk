@@ -1,0 +1,12 @@
+.venv
+.git
+**/__pycache__
+.env*
+.coverage
+.mypy_cache
+.pytest_cache
+.ruff_cache
+.hypothesis
+build
+out
+tests

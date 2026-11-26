@@ -1,0 +1,482 @@
+[
+ {
+  "class": "A",
+  "contact": "Giulia Rossetto",
+  "discounts": {
+   "chimica": "15",
+   "dpi": "20",
+   "elettrico": "22",
+   "fluidi": "30",
+   "trasmissioni": "30+5",
+   "utensili": "25",
+   "viteria": "40+10"
+  },
+  "domain": "officine-brenta.example",
+  "email": "giulia.rossetto@officine-brenta.example",
+  "id": "C001",
+  "name": "Officine Brenta S.r.l.",
+  "payment": "RB 60 gg f.m.",
+  "province": "PD",
+  "vat": "ordinario"
+ },
+ {
+  "class": "B",
+  "contact": "Marco Furlan",
+  "discounts": {
+   "chimica": "10",
+   "dpi": "15",
+   "elettrico": "15",
+   "fluidi": "22",
+   "trasmissioni": "25",
+   "utensili": "20",
+   "viteria": "35"
+  },
+  "domain": "carpenterie-adige.example",
+  "email": "marco.furlan@carpenterie-adige.example",
+  "id": "C002",
+  "name": "Carpenterie Adige S.r.l.",
+  "payment": "Bonifico 30 gg d.f.",
+  "province": "VR",
+  "vat": "ordinario"
+ },
+ {
+  "class": "C",
+  "contact": "Elena Zanin",
+  "discounts": {
+   "chimica": "5",
+   "dpi": "8",
+   "elettrico": "8",
+   "fluidi": "10",
+   "trasmissioni": "12",
+   "utensili": "10",
+   "viteria": "20"
+  },
+  "domain": "meccanica-sile.example",
+  "email": "elena.zanin@meccanica-sile.example",
+  "id": "C003",
+  "name": "Meccanica Sile S.r.l.",
+  "payment": "Bonifico anticipato",
+  "province": "TV",
+  "vat": "ordinario"
+ },
+ {
+  "class": "A",
+  "contact": "Paolo Bortolon",
+  "discounts": {
+   "chimica": "15",
+   "dpi": "20",
+   "elettrico": "22",
+   "fluidi": "30",
+   "trasmissioni": "30+5",
+   "utensili": "25",
+   "viteria": "40+10"
+  },
+  "domain": "impianti-valsugana.example",
+  "email": "paolo.bortolon@impianti-valsugana.example",
+  "id": "C004",
+  "name": "Impianti Valsugana S.r.l.",
+  "payment": "RB 30 gg f.m.",
+  "province": "TN",
+  "vat": "ordinario"
+ },
+ {
+  "class": "B",
+  "contact": "Sara Trevisan",
+  "discounts": {
+   "chimica": "10",
+   "dpi": "15",
+   "elettrico": "15",
+   "fluidi": "22",
+   "trasmissioni": "25",
+   "utensili": "20",
+   "viteria": "35"
+  },
+  "domain": "molini-piave.example",
+  "email": "sara.trevisan@molini-piave.example",
+  "id": "C005",
+  "name": "Molini Piave S.r.l.",
+  "payment": "RB 60 gg f.m.",
+  "province": "TV",
+  "vat": "ordinario"
+ },
+ {
+  "class": "C",
+  "contact": "Davide Moro",
+  "discounts": {
+   "chimica": "5",
+   "dpi": "8",
+   "elettrico": "8",
+   "fluidi": "10",
+   "trasmissioni": "12",
+   "utensili": "10",
+   "viteria": "20"
+  },
+  "domain": "stampi-bacchiglione.example",
+  "email": "davide.moro@stampi-bacchiglione.example",
+  "id": "C006",
+  "name": "Stampi Bacchiglione S.r.l.",
+  "payment": "Bonifico anticipato",
+  "province": "VI",
+  "vat": "ordinario"
+ },
+ {
+  "class": "A",
+  "contact": "Chiara Fabris",
+  "discounts": {
+   "chimica": "15",
+   "dpi": "20",
+   "elettrico": "22",
+   "fluidi": "30",
+   "trasmissioni": "30+5",
+   "utensili": "25",
+   "viteria": "40+10"
+  },
+  "domain": "cantiere-laguna.example",
+  "email": "chiara.fabris@cantiere-laguna.example",
+  "id": "C007",
+  "name": "Cantiere Laguna S.r.l.",
+  "payment": "RB 30 gg f.m.",
+  "province": "VE",
+  "vat": "ordinario"
+ },
+ {
+  "class": "B",
+  "contact": "Luca Pavan",
+  "discounts": {
+   "chimica": "10",
+   "dpi": "15",
+   "elettrico": "15",
+   "fluidi": "22",
+   "trasmissioni": "25",
+   "utensili": "20",
+   "viteria": "35"
+  },
+  "domain": "torneria-mg.example",
+  "email": "luca.pavan@torneria-mg.example",
+  "id": "C008",
+  "name": "Torneria Monte Grappa S.r.l.",
+  "payment": "Bonifico anticipato",
+  "province": "VI",
+  "vat": "ordinario"
+ },
+ {
+  "class": "C",
+  "contact": "Marta Giacomin",
+  "discounts": {
+   "chimica": "5",
+   "dpi": "8",
+   "elettrico": "8",
+   "fluidi": "10",
+   "trasmissioni": "12",
+   "utensili": "10",
+   "viteria": "20"
+  },
+  "domain": "imballaggi-delta.example",
+  "email": "marta.giacomin@imballaggi-delta.example",
+  "id": "C009",
+  "name": "Imballaggi Delta S.r.l.",
+  "payment": "RB 60 gg f.m.",
+  "province": "RO",
+  "vat": "ordinario"
+ },
+ {
+  "class": "A",
+  "contact": "Andrea Basso",
+  "discounts": {
+   "chimica": "15",
+   "dpi": "20",
+   "elettrico": "22",
+   "fluidi": "30",
+   "trasmissioni": "30+5",
+   "utensili": "25",
+   "viteria": "40+10"
+  },
+  "domain": "essiccatoi-friuli.example",
+  "email": "andrea.basso@essiccatoi-friuli.example",
+  "id": "C010",
+  "name": "Essiccatoi Friuli S.r.l.",
+  "payment": "Bonifico 30 gg d.f.",
+  "province": "UD",
+  "vat": "ordinario"
+ },
+ {
+  "class": "B",
+  "contact": "Silvia Longo",
+  "discounts": {
+   "chimica": "10",
+   "dpi": "15",
+   "elettrico": "15",
+   "fluidi": "22",
+   "trasmissioni": "25",
+   "utensili": "20",
+   "viteria": "35"
+  },
+  "domain": "cartiera-ag.example",
+  "email": "silvia.longo@cartiera-ag.example",
+  "id": "C011",
+  "name": "Cartiera Alto Garda S.r.l.",
+  "payment": "Bonifico anticipato",
+  "province": "TN",
+  "vat": "ordinario"
+ },
+ {
+  "class": "C",
+  "contact": "Nicola Ferro",
+  "discounts": {
+   "chimica": "5",
+   "dpi": "8",
+   "elettrico": "8",
+   "fluidi": "10",
+   "trasmissioni": "12",
+   "utensili": "10",
+   "viteria": "20"
+  },
+  "domain": "automazioni-emilia.example",
+  "email": "nicola.ferro@automazioni-emilia.example",
+  "id": "C012",
+  "name": "Automazioni Emilia S.r.l.",
+  "payment": "RB 60 gg f.m.",
+  "province": "MO",
+  "vat": "ordinario"
+ },
+ {
+  "class": "A",
+  "contact": "Giulia Rossetto",
+  "discounts": {
+   "chimica": "15",
+   "dpi": "20",
+   "elettrico": "22",
+   "fluidi": "30",
+   "trasmissioni": "30+5",
+   "utensili": "25",
+   "viteria": "40+10"
+  },
+  "domain": "pompe-reno.example",
+  "email": "giulia.rossetto@pompe-reno.example",
+  "id": "C013",
+  "name": "Pompe Reno S.r.l.",
+  "payment": "Bonifico 30 gg d.f.",
+  "province": "BO",
+  "vat": "ordinario"
+ },
+ {
+  "class": "B",
+  "contact": "Marco Furlan",
+  "discounts": {
+   "chimica": "10",
+   "dpi": "15",
+   "elettrico": "15",
+   "fluidi": "22",
+   "trasmissioni": "25",
+   "utensili": "20",
+   "viteria": "35"
+  },
+  "domain": "frantoi-murgia.example",
+  "email": "marco.furlan@frantoi-murgia.example",
+  "id": "C014",
+  "name": "Frantoi Murgia S.r.l.",
+  "payment": "RB 60 gg f.m.",
+  "province": "BA",
+  "vat": "ordinario"
+ },
+ {
+  "class": "C",
+  "contact": "Elena Zanin",
+  "discounts": {
+   "chimica": "5",
+   "dpi": "8",
+   "elettrico": "8",
+   "fluidi": "10",
+   "trasmissioni": "12",
+   "utensili": "10",
+   "viteria": "20"
+  },
+  "domain": "serre-ionio.example",
+  "email": "elena.zanin@serre-ionio.example",
+  "id": "C015",
+  "name": "Serre Ionio S.r.l.",
+  "payment": "RB 60 gg f.m.",
+  "province": "TA",
+  "vat": "ordinario"
+ },
+ {
+  "class": "A",
+  "contact": "Paolo Bortolon",
+  "discounts": {
+   "chimica": "15",
+   "dpi": "20",
+   "elettrico": "22",
+   "fluidi": "30",
+   "trasmissioni": "30+5",
+   "utensili": "25",
+   "viteria": "40+10"
+  },
+  "domain": "marmi-versilia.example",
+  "email": "paolo.bortolon@marmi-versilia.example",
+  "id": "C016",
+  "name": "Marmi Versilia S.r.l.",
+  "payment": "Bonifico 30 gg d.f.",
+  "province": "LU",
+  "vat": "ordinario"
+ },
+ {
+  "class": "B",
+  "contact": "Sara Trevisan",
+  "discounts": {
+   "chimica": "10",
+   "dpi": "15",
+   "elettrico": "15",
+   "fluidi": "22",
+   "trasmissioni": "25",
+   "utensili": "20",
+   "viteria": "35"
+  },
+  "domain": "ascensori-tevere.example",
+  "email": "sara.trevisan@ascensori-tevere.example",
+  "id": "C017",
+  "name": "Ascensori Tevere S.r.l.",
+  "payment": "RB 30 gg f.m.",
+  "province": "RM",
+  "vat": "ordinario"
+ },
+ {
+  "class": "C",
+  "contact": "Davide Moro",
+  "discounts": {
+   "chimica": "5",
+   "dpi": "8",
+   "elettrico": "8",
+   "fluidi": "10",
+   "trasmissioni": "12",
+   "utensili": "10",
+   "viteria": "20"
+  },
+  "domain": "caseificio-ge.example",
+  "email": "davide.moro@caseificio-ge.example",
+  "id": "C018",
+  "name": "Caseificio Gennargentu S.r.l.",
+  "payment": "RB 60 gg f.m.",
+  "province": "NU",
+  "vat": "ordinario"
+ },
+ {
+  "class": "A",
+  "contact": "Chiara Fabris",
+  "discounts": {
+   "chimica": "15",
+   "dpi": "20",
+   "elettrico": "22",
+   "fluidi": "30",
+   "trasmissioni": "30+5",
+   "utensili": "25",
+   "viteria": "40+10"
+  },
+  "domain": "agrumi-simeto.example",
+  "email": "chiara.fabris@agrumi-simeto.example",
+  "id": "C019",
+  "name": "Agrumi Simeto S.r.l.",
+  "payment": "RB 30 gg f.m.",
+  "province": "CT",
+  "vat": "ordinario"
+ },
+ {
+  "class": "B",
+  "contact": "Luca Pavan",
+  "discounts": {
+   "chimica": "10",
+   "dpi": "15",
+   "elettrico": "15",
+   "fluidi": "22",
+   "trasmissioni": "25",
+   "utensili": "20",
+   "viteria": "35"
+  },
+  "domain": "fonderia-serio.example",
+  "email": "luca.pavan@fonderia-serio.example",
+  "id": "C020",
+  "name": "Fonderia Serio S.r.l.",
+  "payment": "Bonifico 30 gg d.f.",
+  "province": "BG",
+  "vat": "ordinario"
+ },
+ {
+  "class": "C",
+  "contact": "Marta Giacomin",
+  "discounts": {
+   "chimica": "5",
+   "dpi": "8",
+   "elettrico": "8",
+   "fluidi": "10",
+   "trasmissioni": "12",
+   "utensili": "10",
+   "viteria": "20"
+  },
+  "domain": "tessitura-lambro.example",
+  "email": "marta.giacomin@tessitura-lambro.example",
+  "id": "C021",
+  "name": "Tessitura Lambro S.r.l.",
+  "payment": "Bonifico anticipato",
+  "province": "MB",
+  "vat": "ordinario"
+ },
+ {
+  "class": "A",
+  "contact": "Andrea Basso",
+  "discounts": {
+   "chimica": "15",
+   "dpi": "20",
+   "elettrico": "22",
+   "fluidi": "30",
+   "trasmissioni": "30+5",
+   "utensili": "25",
+   "viteria": "40+10"
+  },
+  "domain": "manutenzioni-isonzo.example",
+  "email": "andrea.basso@manutenzioni-isonzo.example",
+  "id": "C022",
+  "name": "Manutenzioni Isonzo S.r.l.",
+  "payment": "Bonifico 30 gg d.f.",
+  "province": "GO",
+  "vat": "ordinario"
+ },
+ {
+  "class": "B",
+  "contact": "Silvia Longo",
+  "discounts": {
+   "chimica": "10",
+   "dpi": "15",
+   "elettrico": "15",
+   "fluidi": "22",
+   "trasmissioni": "25",
+   "utensili": "20",
+   "viteria": "35"
+  },
+  "domain": "nautica-conero.example",
+  "email": "silvia.longo@nautica-conero.example",
+  "id": "C023",
+  "name": "Nautica Conero S.r.l.",
+  "payment": "RB 30 gg f.m.",
+  "province": "AN",
+  "vat": "dichiarazione_intento"
+ },
+ {
+  "class": "C",
+  "contact": "Ana Kovač",
+  "discounts": {
+   "chimica": "5",
+   "dpi": "8",
+   "elettrico": "8",
+   "fluidi": "10",
+   "trasmissioni": "12",
+   "utensili": "10",
+   "viteria": "20"
+  },
+  "domain": "strojna-soca.example",
+  "email": "ana.kovac@strojna-soca.example",
+  "id": "C024",
+  "name": "Strojna Tovarna Soča d.o.o.",
+  "payment": "Bonifico 30 gg d.f.",
+  "province": "EE",
+  "vat": "intra_ue"
+ }
+]

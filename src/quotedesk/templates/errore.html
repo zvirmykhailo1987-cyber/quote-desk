@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}{{ code }}{% endblock %}
+{% block content %}
+<div class="center card raised">
+  <p class="eyebrow">Errore {{ code }}</p>
+  <h1>{{ {404: 'Pagina non trovata', 403: 'Operazione non consentita', 413: 'Messaggio troppo lungo', 415: 'Formato non accettato', 429: 'Troppe operazioni', 503: 'Servizio non raggiungibile'}.get(code, 'Non è andata a buon fine') }}</h1>
+  <p class="muted totals">{{ message }}</p>
+  <p class="totals"><a class="btn" href="/">Torna all'inizio</a></p>
+</div>
+{% endblock %}

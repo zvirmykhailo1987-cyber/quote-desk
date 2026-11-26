@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ i.sku }}{% endblock %}
+{% block content %}
+<p class="eyebrow"><a href="/catalogo">Catalogo</a><span>{{ FAMILY_IT.get(i.family, i.family) | cap }}</span></p>
+<div class="head"><div><h1>{{ i.desc }}</h1><p class="lead"><code>{{ i.sku }}</code> · codice costruttore <code>{{ i.mfr_code }}</code></p></div><span class="chip {{ 'ok' if i.active else 'stop' }}">{{ 'attivo' if i.active else 'fuori produzione' }}</span></div>
+{% if new %}<p class="note ask">Sostituto proposto: <a href="/catalogo/{{ new.sku }}">{{ new.sku }}</a> {{ new.desc }}. Va sempre confermato da una persona.</p>{% endif %}
+<section class="grid g2">
+  <div class="card"><h2>Scheda</h2><dl class="facts totals">
+    <dt>Prezzo di listino</dt><dd>{{ i.price | string | unitprice }} €{% if i.price_per != 1 %} ogni {{ i.price_per }} {{ UNIT_IT[i.unit] }}{% else %} / {{ UNIT_IT[i.unit] }}{% endif %}</dd>
+    <dt>Confezione</dt><dd>{{ i.pack | num }} {{ UNIT_IT[i.unit] }}</dd><dt>Minimo per riga</dt><dd>{{ i.min_qty | num }} {{ UNIT_IT[i.unit] }}</dd>
+    <dt>A magazzino</dt><dd>{{ i.stock | num }} {{ UNIT_IT[i.unit] }}</dd><dt>Riordino</dt><dd>{{ i.lead_days }} giorni lavorativi</dd><dt>Peso</dt><dd>{{ ('%g' % (i.weight_kg | float)).replace('.', ',') }} kg</dd>
+  </dl></div>
+  <div class="card"><h2>Caratteristiche</h2><p class="sub">Quelle con cui si decide l'abbinamento.</p><dl class="facts totals">{% for k, v in i.attrs.items() if k not in ('family', 'letter', 'amp') %}<dt>{{ ATTR_IT.get(k, k) | cap }}</dt><dd>{{ v }}</dd>{% endfor %}</dl></div>
+</section>
+<section><h2>Prezzo netto per classe cliente</h2><p class="sub">Sconto in cascata della classe, poi scaglione di quantità. Prezzo{% if i.price_per != 1 %} ogni {{ i.price_per }} {{ UNIT_IT[i.unit] }}{% else %} per {{ {'PZ': 'pezzo', 'M': 'metro', 'PA': 'paio'}.get(i.unit, i.unit) }}{% endif %}.</p>
+<div class="table-wrap"><table><thead><tr><th>Classe</th><th>Sconto</th>{% for p in tiers[0].prices %}<th class="n">da {{ p[0] | qty }}</th>{% endfor %}</tr></thead><tbody>{% for t in tiers %}<tr><td>{{ t.cls }}</td><td>{{ t.discount }}%</td>{% for p in t.prices %}<td class="n">{{ p[1] | unitprice }} €</td>{% endfor %}</tr>{% endfor %}</tbody></table></div></section>
+{% endblock %}

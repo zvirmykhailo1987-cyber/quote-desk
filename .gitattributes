@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.woff2 binary
+*.ttf binary
+data/** -text
+evals/dev/** -text
+evals/blind-1/** -text
+examples/** -text
+evals/blind-2/** -text

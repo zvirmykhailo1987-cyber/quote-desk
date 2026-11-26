@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Richieste{% endblock %}
+{% block head %}{% if moving %}<meta http-equiv="refresh" content="2">{% endif %}{% endblock %}
+{% block content %}
+<div class="head">
+  <div><h1>Richieste</h1><p class="lead">I messaggi ricevuti e a che punto sono. Le righe certe sono già prezzate, quelle dubbie aspettano una decisione.</p></div>
+  <div class="actions"><a class="btn primary" href="/richieste/nuova">{{ m.icon('plus') }}Nuova richiesta</a></div>
+</div>
+{% if notice %}<p class="note info">{{ notice }}</p>{% endif %}
+<div class="grid g4">
+  {{ m.kpi(counts['da_approvare'], 'da approvare', note=(counts['ricevuto'] ~ ' ancora da elaborare') if counts['ricevuto'] else 'nessuna in attesa di elaborazione') }}
+  {{ m.kpi(counts['attesa_cliente'], 'in attesa del cliente', note='domande inviate, risposta non ancora arrivata') }}
+  {{ m.kpi(counts['inviato'], 'offerte approvate', note='nella posta in uscita' ~ (' della prova' if me.demo else '')) }}
+  {{ m.kpi(alone, 'righe risolte senza intervento', small='su ' ~ n_lines, note='le altre hanno bisogno di una persona') }}
+</div>
+<section>
+  <nav class="tabs" aria-label="Filtra per stato">
+    <a href="/richieste"{% if not stato %} aria-current="true"{% endif %}>Tutte<b>{{ total }}</b></a>
+    {% for s, label in STATUS_IT.items() if counts[s] %}<a href="/richieste?stato={{ s }}"{% if stato == s %} aria-current="true"{% endif %}>{{ label }}<b>{{ counts[s] }}</b></a>{% endfor %}
+  </nav>
+  {% if rows %}
+  <div class="table-wrap"><table class="fold">
+    <thead><tr><th>Cliente e oggetto</th><th>Ricevuta</th><th class="n">Righe pronte</th><th class="n">Da decidere</th><th class="n">Totale bozza</th><th>Stato</th></tr></thead>
+    <tbody>
+    {% for r in rows %}
+    <tr>
+      <td class="main"><a href="/richieste/{{ r.id }}">{{ r.subject }}</a><div class="sub">{{ r.customer }}{% if not r.known %} · mittente non in anagrafica{% endif %}{% if r.warnings %} · istruzioni sospette segnalate{% endif %}</div></td>
+      <td data-l="Ricevuta" class="nowrap">{{ r.sent_on.isoformat() | shortdate }}</td>
+      <td data-l="Righe pronte" class="n">{{ r.ready if r.matches else '' }}</td>
+      <td data-l="Da decidere" class="n">{{ r.open if r.matches else '' }}</td>
+      <td data-l="Totale bozza" class="n">{% if r.total and r.ready %}{{ r.total | eur }}{% endif %}</td>
+      <td>{{ m.status(r.status) }}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+  {% elif moving %}
+  <div class="empty">{{ m.icon('cycle') }}<p>Preparazione della prova: arrivano i messaggi di esempio.</p></div>
+  {% else %}{{ m.empty('Nessuna richiesta in questo stato.', 'inbox', '/richieste', 'Mostra tutte') }}{% endif %}
+</section>
+{% endblock %}

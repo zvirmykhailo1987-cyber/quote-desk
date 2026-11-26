@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Registro{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Registro</h1><p class="lead">Ogni voce contiene l'impronta della precedente: una modifica o una cancellazione si vede. Il database rifiuta di cambiare le voci già scritte.</p></div>
+<span class="chip {{ 'ok' if intact else 'stop' }}">{{ m.icon('shield') }}{{ 'Catena integra, ' ~ n ~ ' voci' if intact else 'Catena interrotta: ' ~ why }}</span></div>
+{% if rows %}
+<div class="table-wrap"><table class="fold">
+  <thead><tr><th class="n">n.</th><th>Quando</th><th>Chi</th><th>Che cosa</th><th>Dettagli</th><th>Impronta</th></tr></thead>
+  <tbody>{% for r in rows %}<tr>
+    <td class="n" data-l="Voce">{{ r.seq }}</td><td class="nowrap">{{ r.at | when }}</td><td data-l="Chi">{{ r.actor }}</td>
+    <td>{% if r.subject.startswith('r-') %}<a href="/richieste/{{ r.subject }}">{{ AUDIT_IT.get(r.action, r.action) }}</a>{% else %}{{ AUDIT_IT.get(r.action, r.action) }}{% endif %}</td>
+    <td class="small muted">{% for k, v in r.data.items() if v and k not in ('contenuto', 'bozza') %}{{ k }}: {% if k == 'correzioni' %}{% for e in v %}riga {{ e.n }}{% if e.sku %} → {{ e.sku }}{% endif %}{% if e.qty %}, quantità {{ e.qty }}{% endif %}{% if e.exclude %}, esclusa{% endif %}{% if not loop.last %}; {% endif %}{% endfor %}{% elif k == 'totale' %}{{ v | eur }}{% else %}{{ v }}{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</td>
+    <td class="hash" title="{{ r.hash }}">{{ r.hash[:12] }}</td>
+  </tr>{% endfor %}</tbody>
+</table></div>
+{% else %}{{ m.empty('Il registro è vuoto.', 'shield') }}{% endif %}
+{% endblock %}

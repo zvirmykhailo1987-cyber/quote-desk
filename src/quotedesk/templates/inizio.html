@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Dalla richiesta al preventivo{% endblock %}
+{% block content %}
+<div class="hero">
+  <div>
+    <h1>Dalla richiesta in posta al preventivo pronto da approvare</h1>
+    <p class="lead">Legge l'e-mail del cliente, abbina ogni riga a un catalogo di {{ n_items | num }} articoli, calcola i prezzi e prepara la bozza. Se una riga è ambigua lo dice e propone la domanda da fare. Decide sempre una persona.</p>
+    <form method="post" action="/prova">
+      {{ m.csrf_field(csrf) }}
+      <div class="actions"><button class="btn primary" type="submit">Inizia la prova</button><span class="muted small">Nessuna registrazione. Dati inventati, sessione separata, cancellata dopo qualche ora.</span></div>
+    </form>
+  </div>
+  <div class="specimen" aria-label="Esempio: due righe dell'e-mail e le righe dell'offerta che ne derivano">
+    <div class="src">
+      <p><span class="tag">1</span><span>n. 500 viti TE M8x35 8.8 zincate</span></p>
+      <p><span class="tag">2</span><span>rondelle piane M8 zincate, 1.000 pz</span></p>
+      <p><span class="tag open">3</span><span>barre filettate M12 n. 20</span></p>
+    </div>
+    <div class="dst">
+      <p><span class="tag">1</span><span>Vite testa esagonale DIN 933 M8x35 cl. 8.8 zincata<br><span class="muted small">VTE-08035-8Z · 500 pz</span></span><b class="num">57,02 €</b></p>
+      <p><span class="tag">2</span><span>Rondella piana DIN 125 M8 zincata<br><span class="muted small">RON-08-Z · 1.000 pz</span></span><b class="num">10,93 €</b></p>
+      <p><span class="tag open">3</span><span>Quale finitura: zincato o inox A2?<br><span class="muted small">2 articoli possibili: la domanda è pronta da inviare</span></span><span class="chip ask">ambiguo</span></p>
+    </div>
+  </div>
+</div>
+<section>
+  <ol class="steps">
+    <li><b>Legge</b>Elenchi, tabelle, allegati CSV, messaggi inoltrati, abbreviazioni e refusi. Ogni riga resta legata al punto del testo da cui viene.</li>
+    <li><b>Abbina</b>Ricerca vettoriale e testuale insieme. Poi decidono le caratteristiche: filetto, misura, materiale, norma.</li>
+    <li><b>Calcola</b>Sconti in cascata, scaglioni, confezioni, trasporto e IVA. Solo codice, al centesimo.</li>
+    <li><b>Si ferma</b>La lavorazione aspetta una persona, anche per giorni, e riprende da dove era anche se il processo è caduto.</li>
+  </ol>
+</section>
+{% if first and after %}
+<section>
+  <h2>Misurato su messaggi scritti da altri, senza modello</h2>
+  <p class="sub">{{ first.mails }} e-mail e {{ first.lines.recall.n }} righe scritte da chi non aveva visto il programma (un altro modello linguistico, non clienti veri). Primo passaggio, con il codice di allora. È un assistente per chi prepara le offerte, non un pilota automatico.</p>
+  <div class="grid g4">
+    {{ m.kpi(first.auto.wrong, 'righe accettate da sole e sbagliate', small='su ' ~ first.auto.accepted, note='metodo accurato di confronto: ' ~ first.baseline_careful.auto.wrong ~ ' su ' ~ first.baseline_careful.auto.right.n) }}
+    {{ m.kpi(first.lines.dropped_without_telling, 'righe perse senza avviso', small='su ' ~ first.lines.recall.n, note=first.lines.dropped_by_the_first_measure ~ ' con la misura più severa') }}
+    {{ m.kpi(first.auto.coverage_of_clear_lines.rate | pct, 'righe chiare risolte del tutto da sole', note=first.auto.coverage_of_clear_lines.k ~ ' su ' ~ first.auto.coverage_of_clear_lines.n ~ ', tutte nei messaggi semplici') }}
+    {{ m.kpi(first.after_one_confirmation.lines_wrong, 'righe sbagliate se una persona confermava senza leggere', small='su ' ~ (first.after_one_confirmation.lines_right + first.after_one_confirmation.lines_wrong), note='oggi ' ~ after.after_confirmations.lines_wrong ~ ' su ' ~ (after.after_confirmations.lines_right + after.after_confirmations.lines_wrong) ~ ': le altre si decidono una per una') }}
+  </div>
+  <p class="sub totals">Dopo questa prova il programma è diventato più prudente: una frase che non conosce per intero ferma le righe, e se contiene un numero, una negazione o un cambiamento non si può confermare in blocco. Oggi, sugli stessi messaggi, {{ after.auto.coverage_of_clear_lines.k }} righe chiare su {{ after.auto.coverage_of_clear_lines.n }} passano da sole.</p>
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,342 @@
+[
+ {
+  "id": "01 prose",
+  "raw": "Buongiorno,\navrei bisogno di un preventivo per 500 viti TE M8x30 8.8 zincate, altrettanti dadi M8 zincati e il doppio di rondelle piane M8 zincate.\nGrazie\nMarco Bianchi\nTel. 0444 981122"
+ },
+ {
+  "id": "02 sap",
+  "raw": "Pos. Materiale Descrizione Q.tà UM Cons.\n00010 4500123 VITE TE DIN 933 M10X40 8.8 ZN 400 PZ 05.12.2026\n00020 4500124 DADO AUTOBL. DIN 985 M10 ZN 400 PZ 05.12.2026\n00030 4500199 RONDELLA DIN 125 M10 ZN 800 PZ 05.12.2026"
+ },
+ {
+  "id": "03 oddtable",
+  "raw": "Q.tà | UM | Cod. ns | Descrizione\n20 | pz | 100233 | cuscinetto 6205 2RS\n4 | pz | 100290 | supporto UCP 206\n30 | m | 100400 | catena 08B-1"
+ },
+ {
+  "id": "04 multi",
+  "raw": "Mi servono 10 cuscinetti 6204-2RS, 6 paraoli 25x35x7 NBR e 2 cinghie SPA 1600."
+ },
+ {
+  "id": "05 idem",
+  "raw": "200 viti TCEI M6x20 8.8 zincate\nidem M6x30\nidem M8x25 ma 300 pezzi\n"
+ },
+ {
+  "id": "06 nonoun",
+  "raw": "Ciao, mi quoti:\nTE 8x30 zinc. 8.8 - 1000\n8x40 - 500\n10x40 - 300\ngrazie"
+ },
+ {
+  "id": "07 typos",
+  "raw": "salve vorei 100 bulloni M10x50 zinkati 8.8 e 100 dadi M10 zinkati con rondele"
+ },
+ {
+  "id": "08 packs",
+  "raw": "Preventivo per:\n- 3 conf. di guanti nitrile tg 9\n- 2 scatole occhiali trasparenti\n- 1 cartone mascherine FFP2 senza valvola"
+ },
+ {
+  "id": "09 decimals",
+  "raw": "100,00 pz VITE TE M8x40 A2\n50,000 M TUBO POLIURETANO 8x5,5 BLU\n2,00 PZ CUSCINETTO 6206 2RS C3"
+ },
+ {
+  "id": "10 thousands",
+  "raw": "1.000 dadi M6 zincati\n2.500 pz rondelle piane M6 zincate\n10.000 rivetti 4x10"
+ },
+ {
+  "id": "11 perloc",
+  "raw": "Ci servono guanti nitrile tg 10: 24 paia per Vicenza, 36 paia per Padova e 12 paia per Treviso."
+ },
+ {
+  "id": "12 breaks",
+  "raw": "Cortesemente prezzo per viti TE M12x30 10.9 brunite per 100, 500 e 1000 pezzi."
+ },
+ {
+  "id": "13 correction",
+  "raw": "Buongiorno,\n200 viti TE M8x20 inox A2\n100 dadi M8 inox A2\nCorreggo: le viti sono 300, non 200.\nSaluti"
+ },
+ {
+  "id": "14 corr2",
+  "raw": "50 punte HSS-Co 6,5... anzi no 5 punte, scusa. E 10 dischi da taglio 125x1 inox"
+ },
+ {
+  "id": "15 altravolta",
+  "raw": "Come l'altra volta 10 spray sbloccante e il solito grasso in cartuccia, 24 pezzi."
+ },
+ {
+  "id": "16 sig",
+  "raw": "Buongiorno, 4 supporti UCF 208.\n\nGeom. Luca Rossi\nOfficine Rossi srl\nVia Roma 25, 36100 Vicenza\nP.IVA 01234567890\nTel 0444 123456 int. 12\nCell 348 1234567"
+ },
+ {
+  "id": "17 quoted",
+  "raw": "Va bene, aggiungi anche 20 o-ring 25x3 FKM.\n\nIl giorno 12/11/2026 alle 10:20 Vendite ha scritto:\n> Gentile cliente,\n> offerta per 100 o-ring 10x2 FKM e 5 cinghie A 50\n> saluti"
+ },
+ {
+  "id": "18 html",
+  "raw": "<html><body><p>Buongiorno, richiedo offerta per:</p><table><tr><th>Art.</th><th>Descrizione</th><th>Qta</th></tr><tr><td>1</td><td>Valvola a sfera ottone 1/2&quot; FF</td><td>12</td></tr><tr><td>2</td><td>Nipplo ottone 1/2&quot;</td><td>30</td></tr><tr><td>3</td><td>Nastro teflon PTFE</td><td>20</td></tr></table></body></html>"
+ },
+ {
+  "id": "19 csv",
+  "raw": "codice;descrizione;quantita;um\nCHC-13;Chiave combinata 13;5;pz\nCHC-17;Chiave combinata 17;3;pz\n;Chiave a brugola 6 mm;10;pz"
+ },
+ {
+  "id": "20 csv comma",
+  "raw": "descrizione,qta\n\"Punta elicoidale HSS 6,5\",10\n\"Punta elicoidale HSS 10\",5\nMaschio M8 fori passanti,2"
+ },
+ {
+  "id": "21 elec",
+  "raw": "Mi fate prezzo di 100 mt cavo FG16OR16 3G2,5, 200 mt cordina 1,5 nera, 100 mt cordina 1,5 blu, e 2 magnetotermici 2P C16?"
+ },
+ {
+  "id": "22 unitsodd",
+  "raw": "m 50 tubo PU 6x4 blu; nr 30 raccordi diritti 6-1/8; nr. 10 raccordi a T 6"
+ },
+ {
+  "id": "23 qafter",
+  "raw": "dadi M12 zinc.: 300\nrondelle M12 zinc.: 300\ngrower M12 zinc.: 300\n"
+ },
+ {
+  "id": "24 inverted",
+  "raw": "Di guanti antitaglio taglia 9 me ne servono 24 paia, di scarpe S3 taglia 42 ne bastano 3 paia."
+ },
+ {
+  "id": "25 sizes list",
+  "raw": "Scarpe S3 basse: 2 paia 41, 3 paia 42, 1 paio 44"
+ },
+ {
+  "id": "26 sizes list2",
+  "raw": "Guanti nitrile tg. 8 (12 pa), 9 (24 pa), 10 (36 pa)"
+ },
+ {
+  "id": "27 each",
+  "raw": "Viti TCEI 8.8 zincate M6x20, M6x25, M6x30: 200 cad."
+ },
+ {
+  "id": "28 set",
+  "raw": "50 kit composti da 1 vite TE M8x40 8.8 zn, 1 dado M8 zn e 2 rondelle M8 zn"
+ },
+ {
+  "id": "29 barre",
+  "raw": "10 mt di barra filettata M10 zincata in barre da 1 metro"
+ },
+ {
+  "id": "30 mm mt",
+  "raw": "Tubo rilsan (poliammide) 10x8 nero 2 rotoli da 100m"
+ },
+ {
+  "id": "31 ordine",
+  "raw": "Rif. Vs. offerta n. 1234 del 10/11/2026, ordiniamo 12 tappi in ottone 1/2 e 8 gomiti ottone MF 1/2."
+ },
+ {
+  "id": "32 neg",
+  "raw": "Preventivo per 100 dadi M8 inox A2. NON servono le rondelle M8 inox che avevo chiesto ieri."
+ },
+ {
+  "id": "33 alt",
+  "raw": "20 cuscinetti 6305 2RS oppure in alternativa ZZ se non disponibili"
+ },
+ {
+  "id": "34 opt",
+  "raw": "5 casco bianco, 5 casco giallo e se avete anche 2 rossi"
+ },
+ {
+  "id": "35 dozz",
+  "raw": "una dozzina di spray siliconico, due dozzine di spray zinco chiaro e mezza dozzina di puliscicontatti"
+ },
+ {
+  "id": "36 words",
+  "raw": "Mi servirebbero cinque punte da 8 HSS, dieci da 6 e venti da 4."
+ },
+ {
+  "id": "37 seeger",
+  "raw": "n.20 seeger 25 esterni\nn.20 seeger 47 interni"
+ },
+ {
+  "id": "38 spine",
+  "raw": "Spine cilindriche 6x24 temprate: pz 100 + pz 50 8x30"
+ },
+ {
+  "id": "39 codes",
+  "raw": "Buongiorno vs. cod. VTE-08030-8Z pz 1000, DAD-08-Z x 1000, RON-08-Z 2000 pz"
+ },
+ {
+  "id": "40 chemical",
+  "raw": "n° 2 fusti/taniche olio idraulico 46 da 20 lt\n1 secchiello grasso litio 5 kg\nfrenafiletti medio 50ml x 3"
+ },
+ {
+  "id": "41 sentence two",
+  "raw": "Preventivo per 100 dadi M8 inox A2. Servono anche le rondelle M8 inox."
+ },
+ {
+  "id": "42 sentence two b",
+  "raw": "Preventivo per 100 dadi M8 inox A2. Non servono rondelle. Vorrei inoltre 20 cuscinetti 6204 ZZ."
+ },
+ {
+  "id": "43 quoted new req",
+  "raw": "Buongiorno, mi quotate 20 o-ring 25x3 FKM?\nGrazie\n\nIl giorno 12/11/2026 Vendite ha scritto:\n> Le confermiamo l'offerta:\n> 100 o-ring 10x2 FKM\n> 5 cinghie A 50"
+ },
+ {
+  "id": "44 outlook quote",
+  "raw": "Vorrei gli stessi articoli ma 10 cinghie invece di 5.\n\nDa: Vendite Rossi <v@x.it>\nInviato: lunedì 12 ottobre 2026 10:20\nA: Mario\nOggetto: Offerta\n\n100 o-ring 10x2 FKM\n5 cinghie A 50"
+ },
+ {
+  "id": "45 cancel",
+  "raw": "200 viti TE M8x20 inox A2\n100 dadi M8 inox A2\nI dadi non servono più, grazie."
+ },
+ {
+  "id": "46 corr inline",
+  "raw": "100 cuscinetti 6204 2RS\n50 cuscinetti 6205 2RS\nPS: per i 6204 fate 10, ho sbagliato uno zero."
+ },
+ {
+  "id": "47 kit",
+  "raw": "Per 20 macchine: 4 cuscinetti 6206 2RS e 2 paraoli 30x62x7 NBR a macchina"
+ },
+ {
+  "id": "48 each machine",
+  "raw": "Per ogni macchina servono 4 cuscinetti 6206 ZZ; le macchine sono 12."
+ },
+ {
+  "id": "49 x2 locations",
+  "raw": "Sede Milano: 10 caschi bianchi\nSede Roma: 5 caschi bianchi"
+ },
+ {
+  "id": "50 mult",
+  "raw": "2x100 fascette nylon 4,8x300 nere\n3 x 25 dischi da taglio 125x1 acciaio"
+ },
+ {
+  "id": "51 tot",
+  "raw": "Dadi M10 zincati: 100 + 50 + 50 = 200 pz"
+ },
+ {
+  "id": "52 range",
+  "raw": "dai 50 ai 100 rivetti 4x10"
+ },
+ {
+  "id": "53 approx",
+  "raw": "circa 500 dadi M6 zincati, 300/400 rondelle M6 zincate"
+ },
+ {
+  "id": "54 monthly",
+  "raw": "Cinghie SPA 1250: 5 al mese per 6 mesi"
+ },
+ {
+  "id": "55 split deliv",
+  "raw": "Viti TCEI M8x30 8.8 zincate 1000 pz: 500 subito e 500 a gennaio"
+ },
+ {
+  "id": "56 stock",
+  "raw": "Abbiamo già 200 dadi M8 zincati, ce ne servono altri 300."
+ },
+ {
+  "id": "57 used",
+  "raw": "L'anno scorso abbiamo comprato 500 guanti nitrile taglia 9, quest'anno ne servono 240 paia."
+ },
+ {
+  "id": "58 ref machine",
+  "raw": "Per la macchina 6204 ci serve 1 cinghia B 60"
+ },
+ {
+  "id": "59 price",
+  "raw": "Vite TE M10x30 8.8 zincata a 0,12 cad. 500 pz"
+ },
+ {
+  "id": "60 price2",
+  "raw": "Cuscinetto 6203 2RS - prezzo target 2,50 € - 40 pz"
+ },
+ {
+  "id": "61 table desc last",
+  "raw": "2\tPZ\tGiunto di catena 08B-1\n10\tMT\tCatena a rulli 08B-1"
+ },
+ {
+  "id": "62 table qty+price",
+  "raw": "Descrizione;Prezzo;Qta\nSpray zinco chiaro;4,50;24\nSpray sbloccante;3,90;12"
+ },
+ {
+  "id": "63 table 2 qty",
+  "raw": "Articolo;Giacenza;Da ordinare\nDado M8 zincato;1200;500\nRondella M8 zincata;300;1000"
+ },
+ {
+  "id": "64 table q scorta",
+  "raw": "Descrizione | Scorta min | Qta\nCuscinetto 6204-2RS | 10 | 4\nCuscinetto 6205-2RS | 10 | 6"
+ },
+ {
+  "id": "65 table minord",
+  "raw": "| Cod. | Descrizione | Conf. | Q.tà |\n| GUA-N09 | Guanti nitrile 9 | 12 | 5 |\n| MSK-2N | Mascherina FFP2 | 20 | 10 |"
+ },
+ {
+  "id": "66 pack of",
+  "raw": "5 scatole da 100 dadi M8 zincati\n10 confezioni da 50 seeger per albero 25"
+ },
+ {
+  "id": "67 hundred",
+  "raw": "viti TE M6x20 8.8 zinc. 5 centinaia\ndadi M6 zinc. n. 2 mila\nrondelle M6 zinc. 1k"
+ },
+ {
+  "id": "68 no qty",
+  "raw": "Mi dite prezzo e disponibilità del cuscinetto 6308 2RS? E del 6309 2RS? Me ne servono 4."
+ },
+ {
+  "id": "69 rel",
+  "raw": "4 cuscinetti 6308 2RS, e lo stesso numero di 6309 2RS"
+ },
+ {
+  "id": "70 size after",
+  "raw": "viti testa esagonale zincate 8.8 tutto filetto:\nM6 x 20 = 200\nM6 x 30 = 400\nM8 x 25 = 100"
+ },
+ {
+  "id": "71 heading change",
+  "raw": "TCEI 8.8 zincate\nM6x20 200\nM6x30 200\nDadi zincati\nM6 400\nRondelle\nM6 400"
+ },
+ {
+  "id": "72 inox mix",
+  "raw": "Dadi M8 inox 200\nM10 200\nzincati M8 500"
+ },
+ {
+  "id": "73 cust code",
+  "raw": "Ns. codice 6204: cuscinetto 6205 ZZ, 10 pezzi"
+ },
+ {
+  "id": "74 drawing",
+  "raw": "Come da disegno 1250 rev.2: 4 perni e 10 paraoli 40x62x8 NBR"
+ },
+ {
+  "id": "75 oblique",
+  "raw": "Necessitiamo urgentemente entro il 30/11 di n° 6 (sei) supporti UCP 207 e n° 12 (dodici) golfari maschio M12 zincati"
+ },
+ {
+  "id": "76 qty mismatch words",
+  "raw": "n. 6 (otto) supporti UCP 207"
+ },
+ {
+  "id": "77 gomito",
+  "raw": "10 raccordi 8 1/4\n10 gomiti 8 1/4"
+ },
+ {
+  "id": "78 spacing",
+  "raw": "10raccordi diritti 8-1/4, 5 raccordi gomito 8-1/4, 5 a T 8"
+ },
+ {
+  "id": "79 chain",
+  "raw": "10 m catena 10B1 + 2 giunti; 5 m catena 12B1 + 1 giunto"
+ },
+ {
+  "id": "80 feet",
+  "raw": "mt. 25,5 cavo FG16OR16 5G4 e mt 1.000 cordina 2,5 giallo verde"
+ },
+ {
+  "id": "81 reply num",
+  "raw": "1) 10 punte HSS 8\n2) 10 punte HSS 9\n3) 5 maschi M10 passanti\n\nPer il punto 2 facciamo 20."
+ },
+ {
+  "id": "82 sig fake",
+  "raw": "2 caschi blu\n\n--\nMario Verdi\nResp. Acquisti\nUff. 3 piano 2\nOrario 8-12 14-18\nCuscinetti Verdi srl 6204"
+ },
+ {
+  "id": "83 html2",
+  "raw": "<div>Buongiorno</div><div>vi chiedo <b>10</b> cuscinetti <b>6204 ZZ</b></div><ul><li>5 guanti pelle fiore tg 10</li><li>3 cuffie SNR 33</li></ul>"
+ },
+ {
+  "id": "84 sizes wo noun",
+  "raw": "6204 2RS n. 4, 6205 2RS n. 6, 6206 zz n. 2"
+ },
+ {
+  "id": "85 ordine date",
+  "raw": "Consegna 15/12: 100 rivetti 4,8x12; consegna 20/01: 200 rivetti 4,8x12"
+ }
+]

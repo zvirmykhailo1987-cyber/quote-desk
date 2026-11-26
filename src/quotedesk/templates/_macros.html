@@ -1,0 +1,57 @@
+{# Shared pieces of the design system (docs/DESIGN.md). #}
+{% macro icon(name) -%}
+<svg class="i" aria-hidden="true" focusable="false"><use href="/static/icons.svg#{{ name }}"></use></svg>
+{%- endmacro %}
+
+{% macro status(s) -%}<span class="chip {{ STATUS_CHIP[s] }}">{{ STATUS_IT[s] }}</span>{%- endmacro %}
+
+{% macro match(s) -%}<span class="chip {{ MATCH_CHIP[s] }}">{{ MATCH_IT[s] }}</span>{%- endmacro %}
+
+{% macro csrf_field(token) -%}<input type="hidden" name="csrf" value="{{ token }}">{%- endmacro %}
+
+{% macro kpi(value, label, small='', note='') -%}
+<div class="card kpi"><div class="v">{{ value }}{% if small %}<small>{{ small }}</small>{% endif %}</div><div class="l">{{ label }}</div>{% if note %}<div class="vs">{{ note }}</div>{% endif %}</div>
+{%- endmacro %}
+
+{% macro empty(text, icon_name, href='', action='') -%}
+<div class="empty">{{ icon(icon_name) }}<p>{{ text }}</p>{% if href %}<p><a class="btn" href="{{ href }}">{{ action }}</a></p>{% endif %}</div>
+{%- endmacro %}
+
+{% macro bar(r, cls, x0, y, plot) -%}
+<rect class="{{ cls }}" x="{{ x0 }}" y="{{ y }}" width="{{ '%.1f' % (plot * (r.rate or 0)) }}" height="20" rx="3"/>
+{%- if r.ci95 %}{% set a = x0 + plot * r.ci95[0] %}{% set b = x0 + plot * r.ci95[1] %}<path class="ci" d="M{{ '%.1f' % a }} {{ y + 10 }}H{{ '%.1f' % b }}M{{ '%.1f' % a }} {{ y + 6 }}v8M{{ '%.1f' % b }} {{ y + 6 }}v8"/>{% endif %}
+{%- endmacro %}
+
+{# horizontal bars 0–100% with a confidence whisker: rows = [(label, rate dict)] #}
+{% macro bars(rows, title, label_w=250, width=860) -%}
+{%- set plot = width - label_w - 150 -%}{%- set rh = 34 -%}{%- set h = rows | length * rh + 44 -%}
+<svg class="chart only-wide" viewBox="0 0 {{ width }} {{ h }}" role="img" aria-label="{{ title }}">
+  {%- for t in [0, 25, 50, 75, 100] %}{% set x = label_w + plot * t / 100 %}
+  <line class="gl" x1="{{ '%.1f' % x }}" y1="4" x2="{{ '%.1f' % x }}" y2="{{ h - 38 }}"/>
+  <text x="{{ '%.1f' % x }}" y="{{ h - 22 }}" text-anchor="middle">{{ t }}%</text>
+  {%- endfor %}
+  <line class="axis" x1="{{ label_w }}" y1="4" x2="{{ label_w }}" y2="{{ h - 38 }}"/>
+  <text class="ttl" x="{{ label_w + plot / 2 }}" y="{{ h - 4 }}" text-anchor="middle">quota, con intervallo di Wilson al 95%</text>
+  {%- for label, r, cls in rows %}{% set y = 8 + loop.index0 * rh %}
+  <text class="lbl" x="0" y="{{ y + 15 }}">{{ label }}</text>
+  {{ bar(r, cls, label_w, y, plot) }}
+  <text class="val" x="{{ label_w + plot + 14 }}" y="{{ y + 15 }}">{{ r.rate | pct }}</text>
+  <text x="{{ label_w + plot + 74 }}" y="{{ y + 15 }}">{{ r.k }}/{{ r.n }}</text>
+  {%- endfor %}
+</svg>
+{%- set h2 = rows | length * 52 + 40 %}
+<svg class="chart only-narrow" viewBox="0 0 310 {{ h2 }}" role="img" aria-label="{{ title }}">
+  {%- for t in [0, 50, 100] %}{% set x = 4 + 300 * t / 100 %}
+  <line class="gl" x1="{{ x }}" y1="4" x2="{{ x }}" y2="{{ h2 - 36 }}"/>
+  <text x="{{ x }}" y="{{ h2 - 20 }}" text-anchor="{{ ['start', 'middle', 'end'][loop.index0] }}">{{ t }}%</text>
+  {%- endfor %}
+  <text class="ttl" x="154" y="{{ h2 - 3 }}" text-anchor="middle">quota, intervallo di Wilson al 95%</text>
+  {%- for label, r, cls in rows %}{% set y = loop.index0 * 52 %}
+  <text class="lbl" x="4" y="{{ y + 16 }}">{{ label }}</text>
+  <text class="val" x="304" y="{{ y + 16 }}" text-anchor="end">{{ r.rate | pct }} ({{ r.k }}/{{ r.n }})</text>
+  {{ bar(r, cls, 4, y + 23, 300) }}
+  {%- endfor %}
+</svg>
+{%- endmacro %}
+
+{% macro rate(r) -%}{% if r and r.n %}{{ r.rate | pct }} <span class="muted">({{ r.k }}/{{ r.n }})</span>{% else %}<span class="muted">—</span>{% endif %}{%- endmacro %}

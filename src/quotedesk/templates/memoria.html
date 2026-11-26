@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Memoria{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Memoria</h1><p class="lead">Quando una persona corregge una riga, la correzione diventa una regola proposta. Vale solo dopo l'approvazione di un responsabile, solo per quel cliente, e non prevale mai su ciò che è scritto nell'e-mail.</p></div></div>
+{% if error %}<p class="note warn" role="alert">{{ error }}</p>{% endif %}
+{% if me.role != 'responsabile' %}<p class="note info">Da operatore le regole si vedono ma non si decidono.{% if me.demo %} Nella prova il ruolo si cambia nel menu.{% endif %}</p>{% endif %}
+{% if rows %}
+<section class="lines">
+  {% for r in rows %}
+  <article class="card">
+    <div class="line-top"><h2 class="said">{{ r.says[0] | upper }}{{ r.says[1:] }}</h2><span class="chip {{ {'proposta': 'ask', 'approvata': 'ok'}.get(r.status, 'off') }}">{{ r.status }}</span></div>
+    <p class="muted small totals">{{ r.customer }}{% if r.item_desc %} · {{ r.item_desc }}{% endif %}</p>
+    <p class="small muted">Dalla riga «{{ r.evidence }}», proposta da {{ r.proposed_by }}{% if r.run_id %} (<a href="/richieste/{{ r.run_id }}">lavorazione</a>){% endif %}{% if r.decided_by %}; {{ r.status }} da {{ r.decided_by }} il {{ r.decided_at | when }}{% endif %}.</p>
+    {% if me.role == 'responsabile' and r.status in ('proposta', 'approvata') %}
+    <form class="actions totals" method="post" action="/memoria/{{ r.id }}">{{ m.csrf_field(csrf) }}
+      {% if r.status == 'proposta' %}<button class="btn primary" name="azione" value="approva" type="submit">Approva la regola</button><button class="btn" name="azione" value="respingi" type="submit">Respingi</button>
+      {% else %}<button class="btn danger" name="azione" value="revoca" type="submit">Revoca</button>{% endif %}
+    </form>{% endif %}
+  </article>
+  {% endfor %}
+</section>
+{% else %}{{ m.empty('Nessuna regola. Nascono dalle correzioni sulle richieste.', 'book', '/richieste', 'Vai alle richieste') }}{% endif %}
+{% endblock %}

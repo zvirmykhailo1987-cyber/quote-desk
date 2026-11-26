@@ -1,0 +1,56 @@
+{
+ "what": "An independent review before the release: a second language model, which had not written the product and was asked to break it, wrote Italian quote requests against the catalogue (starting without the generator, the development mail or the tests; whether it had looked at the parser is not recorded) and judged every accepted line by hand. First run, before any fix.",
+ "by": "a separate model session (not a person, and not a customer)",
+ "judged": "by the reviewer, by hand",
+ "messages": {
+  "mails": 85,
+  "lines": 185,
+  "accepted_right": {
+   "k": 63,
+   "n": 72,
+   "rate": 0.875,
+   "ci95": [
+    0.7792,
+    0.9328
+   ]
+  },
+  "accepted_wrong": 9,
+  "accepted": 72,
+  "asked": 109,
+  "lost_without_telling": 4
+ },
+ "traps": {
+  "what": "one line each: a catalogue item with one word or number that makes it another article",
+  "lines": 273,
+  "accepted": 46,
+  "right": 13,
+  "wrong": 30,
+  "arguable": 3
+ },
+ "findings": 25,
+ "not_found": [
+  "a way to send without a recorded approval",
+  "access to another visitor's workspace",
+  "CSRF or XSS",
+  "a wrong total"
+ ],
+ "after_the_fixes": {
+  "note": "The same messages with the current code, which takes a line alone only where the whole message is accounted for. They are development data now: this shows that what was found was fixed, not how the product does on new mail. The acceptances were judged by the author.",
+  "file": "evals/results/review-accepted.json",
+  "messages": {
+   "accepted": 7,
+   "accepted_wrong": 0
+  },
+  "traps": {
+   "accepted": 14,
+   "right": 11,
+   "arguable": 3,
+   "wrong": 0
+  },
+  "arguable": [
+   "LLU and DDU read as 2RS (the makers' names for two rubber seals)",
+   "white cable ties read as natural"
+  ]
+ },
+ "line_lists": "The reviewer recorded totals and findings, not a list of lines: these totals cannot be recounted. The lists of later runs are in blind-1-after-lines.jsonl, dev-lines.jsonl and fresh-lines.jsonl."
+}

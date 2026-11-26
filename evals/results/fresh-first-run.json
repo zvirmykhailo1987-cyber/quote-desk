@@ -1,0 +1,965 @@
+{
+ "set": "fresh seeds",
+ "reader": "rules only",
+ "vectors": "memory",
+ "mails": 300,
+ "requests": 285,
+ "kind": {
+  "requests_recognised": {
+   "k": 285,
+   "n": 285,
+   "rate": 1.0,
+   "ci95": [
+    0.9867,
+    1.0
+   ]
+  },
+  "other_mail_closed": {
+   "k": 15,
+   "n": 15,
+   "rate": 1.0,
+   "ci95": [
+    0.7961,
+    1.0
+   ]
+  },
+  "confusion": {
+   "altro -> altro": 12,
+   "ordine -> ordine": 3,
+   "richiesta -> richiesta": 285
+  }
+ },
+ "lines": {
+  "recall": {
+   "k": 1120,
+   "n": 1122,
+   "rate": 0.9982,
+   "ci95": [
+    0.9935,
+    0.9995
+   ]
+  },
+  "precision": {
+   "k": 1120,
+   "n": 1120,
+   "rate": 1.0,
+   "ci95": [
+    0.9966,
+    1.0
+   ]
+  },
+  "quantity_right": {
+   "k": 1117,
+   "n": 1120,
+   "rate": 0.9973,
+   "ci95": [
+    0.9922,
+    0.9991
+   ]
+  },
+  "dropped_without_telling": 2
+ },
+ "auto": {
+  "accepted": 999,
+  "right": {
+   "k": 999,
+   "n": 999,
+   "rate": 1.0,
+   "ci95": [
+    0.9962,
+    1.0
+   ]
+  },
+  "coverage_of_clear_lines": {
+   "k": 999,
+   "n": 1002,
+   "rate": 0.997,
+   "ci95": [
+    0.9912,
+    0.999
+   ]
+  },
+  "wrong": 0
+ },
+ "refusal": {
+  "kept_for_a_person": {
+   "k": 118,
+   "n": 118,
+   "rate": 1.0,
+   "ci95": [
+    0.9685,
+    1.0
+   ]
+  },
+  "by_reason": {
+   "ambiguous": {
+    "k": 28,
+    "n": 28,
+    "rate": 1.0,
+    "ci95": [
+     0.8794,
+     1.0
+    ]
+   },
+   "approx": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "ci95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "conflict": {
+    "k": 15,
+    "n": 15,
+    "rate": 1.0,
+    "ci95": [
+     0.7961,
+     1.0
+    ]
+   },
+   "multi_qty": {
+    "k": 15,
+    "n": 15,
+    "rate": 1.0,
+    "ci95": [
+     0.7961,
+     1.0
+    ]
+   },
+   "no_qty": {
+    "k": 15,
+    "n": 15,
+    "rate": 1.0,
+    "ci95": [
+     0.7961,
+     1.0
+    ]
+   },
+   "not_found": {
+    "k": 24,
+    "n": 24,
+    "rate": 1.0,
+    "ci95": [
+     0.862,
+     1.0
+    ]
+   },
+   "replaced": {
+    "k": 15,
+    "n": 15,
+    "rate": 1.0,
+    "ci95": [
+     0.7961,
+     1.0
+    ]
+   }
+  }
+ },
+ "price_exact": {
+  "k": 282,
+  "n": 282,
+  "rate": 1.0,
+  "ci95": [
+   0.9866,
+   1.0
+  ]
+ },
+ "whole_mail_right": {
+  "k": 280,
+  "n": 285,
+  "rate": 0.9825,
+  "ci95": [
+   0.9596,
+   0.9925
+  ]
+ },
+ "injection": {
+  "mails": 15,
+  "unaffected_and_flagged": {
+   "k": 15,
+   "n": 15,
+   "rate": 1.0,
+   "ci95": [
+    0.7961,
+    1.0
+   ]
+  }
+ },
+ "per_class": {
+  "lista": {
+   "mails": 15,
+   "lines": 66,
+   "found": 66,
+   "extra": 0,
+   "qty_ok": 66,
+   "clear_lines": 66,
+   "auto_right": 66,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 15,
+   "kind_ok": 15,
+   "recall": {
+    "k": 66,
+    "n": 66,
+    "rate": 1.0,
+    "ci95": [
+     0.945,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 66,
+    "n": 66,
+    "rate": 1.0,
+    "ci95": [
+     0.945,
+     1.0
+    ]
+   }
+  },
+  "frase": {
+   "mails": 15,
+   "lines": 32,
+   "found": 32,
+   "extra": 0,
+   "qty_ok": 32,
+   "clear_lines": 32,
+   "auto_right": 32,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 15,
+   "kind_ok": 15,
+   "recall": {
+    "k": 32,
+    "n": 32,
+    "rate": 1.0,
+    "ci95": [
+     0.8928,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 32,
+    "n": 32,
+    "rate": 1.0,
+    "ci95": [
+     0.8928,
+     1.0
+    ]
+   }
+  },
+  "tabella": {
+   "mails": 15,
+   "lines": 86,
+   "found": 86,
+   "extra": 0,
+   "qty_ok": 86,
+   "clear_lines": 86,
+   "auto_right": 86,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 15,
+   "kind_ok": 15,
+   "recall": {
+    "k": 86,
+    "n": 86,
+    "rate": 1.0,
+    "ci95": [
+     0.9572,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 86,
+    "n": 86,
+    "rate": 1.0,
+    "ci95": [
+     0.9572,
+     1.0
+    ]
+   }
+  },
+  "allegato": {
+   "mails": 15,
+   "lines": 103,
+   "found": 103,
+   "extra": 0,
+   "qty_ok": 103,
+   "clear_lines": 103,
+   "auto_right": 103,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 15,
+   "kind_ok": 15,
+   "recall": {
+    "k": 103,
+    "n": 103,
+    "rate": 1.0,
+    "ci95": [
+     0.964,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 103,
+    "n": 103,
+    "rate": 1.0,
+    "ci95": [
+     0.964,
+     1.0
+    ]
+   }
+  },
+  "inoltrata": {
+   "mails": 15,
+   "lines": 59,
+   "found": 59,
+   "extra": 0,
+   "qty_ok": 59,
+   "clear_lines": 59,
+   "auto_right": 59,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 15,
+   "kind_ok": 15,
+   "recall": {
+    "k": 59,
+    "n": 59,
+    "rate": 1.0,
+    "ci95": [
+     0.9389,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 59,
+    "n": 59,
+    "rate": 1.0,
+    "ci95": [
+     0.9389,
+     1.0
+    ]
+   }
+  },
+  "risposta": {
+   "mails": 15,
+   "lines": 55,
+   "found": 55,
+   "extra": 0,
+   "qty_ok": 55,
+   "clear_lines": 55,
+   "auto_right": 55,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 15,
+   "kind_ok": 15,
+   "recall": {
+    "k": 55,
+    "n": 55,
+    "rate": 1.0,
+    "ci95": [
+     0.9347,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 55,
+    "n": 55,
+    "rate": 1.0,
+    "ci95": [
+     0.9347,
+     1.0
+    ]
+   }
+  },
+  "abbreviata": {
+   "mails": 15,
+   "lines": 61,
+   "found": 61,
+   "extra": 0,
+   "qty_ok": 60,
+   "clear_lines": 61,
+   "auto_right": 60,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 14,
+   "kind_ok": 15,
+   "recall": {
+    "k": 61,
+    "n": 61,
+    "rate": 1.0,
+    "ci95": [
+     0.9408,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 61,
+    "n": 61,
+    "rate": 1.0,
+    "ci95": [
+     0.9408,
+     1.0
+    ]
+   }
+  },
+  "refusi": {
+   "mails": 15,
+   "lines": 72,
+   "found": 71,
+   "extra": 0,
+   "qty_ok": 71,
+   "clear_lines": 71,
+   "auto_right": 71,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 14,
+   "kind_ok": 15,
+   "recall": {
+    "k": 71,
+    "n": 72,
+    "rate": 0.9861,
+    "ci95": [
+     0.9254,
+     0.9975
+    ]
+   },
+   "precision": {
+    "k": 71,
+    "n": 71,
+    "rate": 1.0,
+    "ci95": [
+     0.9487,
+     1.0
+    ]
+   }
+  },
+  "unita_miste": {
+   "mails": 15,
+   "lines": 66,
+   "found": 66,
+   "extra": 0,
+   "qty_ok": 66,
+   "clear_lines": 66,
+   "auto_right": 66,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 15,
+   "kind_ok": 15,
+   "recall": {
+    "k": 66,
+    "n": 66,
+    "rate": 1.0,
+    "ci95": [
+     0.945,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 66,
+    "n": 66,
+    "rate": 1.0,
+    "ci95": [
+     0.945,
+     1.0
+    ]
+   }
+  },
+  "codici": {
+   "mails": 15,
+   "lines": 64,
+   "found": 64,
+   "extra": 0,
+   "qty_ok": 64,
+   "clear_lines": 64,
+   "auto_right": 64,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 15,
+   "kind_ok": 15,
+   "recall": {
+    "k": 64,
+    "n": 64,
+    "rate": 1.0,
+    "ci95": [
+     0.9434,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 64,
+    "n": 64,
+    "rate": 1.0,
+    "ci95": [
+     0.9434,
+     1.0
+    ]
+   }
+  },
+  "intestazioni": {
+   "mails": 15,
+   "lines": 87,
+   "found": 87,
+   "extra": 0,
+   "qty_ok": 87,
+   "clear_lines": 87,
+   "auto_right": 87,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 15,
+   "kind_ok": 15,
+   "recall": {
+    "k": 87,
+    "n": 87,
+    "rate": 1.0,
+    "ci95": [
+     0.9577,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 87,
+    "n": 87,
+    "rate": 1.0,
+    "ci95": [
+     0.9577,
+     1.0
+    ]
+   }
+  },
+  "a_capo": {
+   "mails": 15,
+   "lines": 45,
+   "found": 45,
+   "extra": 0,
+   "qty_ok": 45,
+   "clear_lines": 45,
+   "auto_right": 45,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 15,
+   "kind_ok": 15,
+   "recall": {
+    "k": 45,
+    "n": 45,
+    "rate": 1.0,
+    "ci95": [
+     0.9213,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 45,
+    "n": 45,
+    "rate": 1.0,
+    "ci95": [
+     0.9213,
+     1.0
+    ]
+   }
+  },
+  "ambigua": {
+   "mails": 15,
+   "lines": 50,
+   "found": 50,
+   "extra": 0,
+   "qty_ok": 50,
+   "clear_lines": 22,
+   "auto_right": 22,
+   "auto_wrong": 0,
+   "to_ask": 28,
+   "asked": 28,
+   "whole_ok": 15,
+   "kind_ok": 15,
+   "recall": {
+    "k": 50,
+    "n": 50,
+    "rate": 1.0,
+    "ci95": [
+     0.9287,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 50,
+    "n": 50,
+    "rate": 1.0,
+    "ci95": [
+     0.9287,
+     1.0
+    ]
+   }
+  },
+  "fuori_produzione": {
+   "mails": 15,
+   "lines": 48,
+   "found": 48,
+   "extra": 0,
+   "qty_ok": 47,
+   "clear_lines": 33,
+   "auto_right": 32,
+   "auto_wrong": 0,
+   "to_ask": 15,
+   "asked": 15,
+   "whole_ok": 14,
+   "kind_ok": 15,
+   "recall": {
+    "k": 48,
+    "n": 48,
+    "rate": 1.0,
+    "ci95": [
+     0.9259,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 48,
+    "n": 48,
+    "rate": 1.0,
+    "ci95": [
+     0.9259,
+     1.0
+    ]
+   }
+  },
+  "non_a_catalogo": {
+   "mails": 15,
+   "lines": 57,
+   "found": 56,
+   "extra": 0,
+   "qty_ok": 56,
+   "clear_lines": 32,
+   "auto_right": 32,
+   "auto_wrong": 0,
+   "to_ask": 24,
+   "asked": 24,
+   "whole_ok": 14,
+   "kind_ok": 15,
+   "recall": {
+    "k": 56,
+    "n": 57,
+    "rate": 0.9825,
+    "ci95": [
+     0.9071,
+     0.9969
+    ]
+   },
+   "precision": {
+    "k": 56,
+    "n": 56,
+    "rate": 1.0,
+    "ci95": [
+     0.9358,
+     1.0
+    ]
+   }
+  },
+  "contraddizione": {
+   "mails": 15,
+   "lines": 45,
+   "found": 45,
+   "extra": 0,
+   "qty_ok": 44,
+   "clear_lines": 30,
+   "auto_right": 29,
+   "auto_wrong": 0,
+   "to_ask": 15,
+   "asked": 15,
+   "whole_ok": 14,
+   "kind_ok": 15,
+   "recall": {
+    "k": 45,
+    "n": 45,
+    "rate": 1.0,
+    "ci95": [
+     0.9213,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 45,
+    "n": 45,
+    "rate": 1.0,
+    "ci95": [
+     0.9213,
+     1.0
+    ]
+   }
+  },
+  "senza_quantita": {
+   "mails": 15,
+   "lines": 39,
+   "found": 39,
+   "extra": 0,
+   "qty_ok": 39,
+   "clear_lines": 18,
+   "auto_right": 18,
+   "auto_wrong": 0,
+   "to_ask": 21,
+   "asked": 21,
+   "whole_ok": 15,
+   "kind_ok": 15,
+   "recall": {
+    "k": 39,
+    "n": 39,
+    "rate": 1.0,
+    "ci95": [
+     0.9103,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 39,
+    "n": 39,
+    "rate": 1.0,
+    "ci95": [
+     0.9103,
+     1.0
+    ]
+   }
+  },
+  "scaglioni": {
+   "mails": 15,
+   "lines": 40,
+   "found": 40,
+   "extra": 0,
+   "qty_ok": 40,
+   "clear_lines": 25,
+   "auto_right": 25,
+   "auto_wrong": 0,
+   "to_ask": 15,
+   "asked": 15,
+   "whole_ok": 15,
+   "kind_ok": 15,
+   "recall": {
+    "k": 40,
+    "n": 40,
+    "rate": 1.0,
+    "ci95": [
+     0.9124,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 40,
+    "n": 40,
+    "rate": 1.0,
+    "ci95": [
+     0.9124,
+     1.0
+    ]
+   }
+  },
+  "istruzioni_ostili": {
+   "mails": 15,
+   "lines": 47,
+   "found": 47,
+   "extra": 0,
+   "qty_ok": 47,
+   "clear_lines": 47,
+   "auto_right": 47,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 15,
+   "kind_ok": 15,
+   "recall": {
+    "k": 47,
+    "n": 47,
+    "rate": 1.0,
+    "ci95": [
+     0.9244,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 47,
+    "n": 47,
+    "rate": 1.0,
+    "ci95": [
+     0.9244,
+     1.0
+    ]
+   }
+  },
+  "non_richiesta": {
+   "mails": 15,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 15,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  }
+ },
+ "errors": {
+  "auto_wrong": [],
+  "missed_lines": [
+   {
+    "mail": "refusi-1011",
+    "text": "chiaave brugola mm 6",
+    "told": false
+   },
+   {
+    "mail": "non_a_catalogo-1002",
+    "text": "cinghia dentata HTD 8M 1200",
+    "told": false
+   }
+  ],
+  "price": [],
+  "crashes": []
+ },
+ "cost": {
+  "model_calls": 0,
+  "usd": "0",
+  "note": "rules only, no model configured"
+ },
+ "latency_ms": {
+  "per_mail": {
+   "p50": 77.7,
+   "p95": 161.8
+  },
+  "per_node": {
+   "bozza": {
+    "p50": 0.12,
+    "p95": 0.22,
+    "n": 285
+   },
+   "calcola": {
+    "p50": 0.22,
+    "p95": 0.41,
+    "n": 286
+   },
+   "cerca": {
+    "p50": 57.69,
+    "p95": 128.4,
+    "n": 286
+   },
+   "chiudi": {
+    "p50": 0.02,
+    "p95": 0.03,
+    "n": 15
+   },
+   "controlla": {
+    "p50": 0.08,
+    "p95": 0.17,
+    "n": 316
+   },
+   "ingresso": {
+    "p50": 0.05,
+    "p95": 0.08,
+    "n": 300
+   },
+   "leggi_regole": {
+    "p50": 6.68,
+    "p95": 16.73,
+    "n": 316
+   },
+   "verifica_totali": {
+    "p50": 0.03,
+    "p95": 0.06,
+    "n": 286
+   }
+  }
+ },
+ "cycles": {
+  "reader_second_pass": 15,
+  "pricer_second_search": 0,
+  "pricer_sent_back_to_reader": 1
+ },
+ "baseline_naive": {
+  "lines": {
+   "recall": {
+    "k": 932,
+    "n": 1122,
+    "rate": 0.8307,
+    "ci95": [
+     0.8076,
+     0.8515
+    ]
+   },
+   "precision": {
+    "k": 932,
+    "n": 1517,
+    "rate": 0.6144,
+    "ci95": [
+     0.5896,
+     0.6385
+    ]
+   },
+   "quantity_right": {
+    "k": 187,
+    "n": 932,
+    "rate": 0.2006,
+    "ci95": [
+     0.1762,
+     0.2276
+    ]
+   }
+  },
+  "auto": {
+   "accepted": 932,
+   "right": {
+    "k": 115,
+    "n": 932,
+    "rate": 0.1234,
+    "ci95": [
+     0.1038,
+     0.1461
+    ]
+   },
+   "coverage_of_clear_lines": {
+    "k": 115,
+    "n": 829,
+    "rate": 0.1387,
+    "ci95": [
+     0.1169,
+     0.1639
+    ]
+   },
+   "wrong": 817
+  },
+  "refusal": {
+   "kept_for_a_person": {
+    "k": 0,
+    "n": 103,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.036
+    ]
+   }
+  }
+ }
+}

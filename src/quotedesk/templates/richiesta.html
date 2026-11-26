@@ -1,0 +1,200 @@
+{% extends "base.html" %}
+{% block title %}{{ r.subject }}{% endblock %}
+{% block head %}{% if moving %}<script src="/static/live.js" nonce="{{ nonce }}" integrity="{{ live_sri }}" defer></script><noscript><meta http-equiv="refresh" content="2"></noscript>{% endif %}{% endblock %}
+{% block content %}
+<p class="eyebrow"><a href="/richieste">Richieste</a><span>{{ r.sent_on.isoformat() | itdate }}</span><span class="mono">{{ r.id }}</span></p>
+<div class="head">
+  <div><h1>{{ r.subject }}</h1>
+  <p class="lead">{% if customer %}{{ customer.name }}, classe {{ customer.cls }}, {{ customer.province if customer.province != 'EE' else 'estero' }}{% else %}Mittente non in anagrafica: {{ r.sender or 'indirizzo assente' }}{% endif %}{% if v.reading and v.reading.delivery %} · consegna richiesta entro il {{ v.reading.delivery | itdate }}{% elif v.reading and v.reading.delivery_text %} · consegna: {{ v.reading.delivery_text }}{% endif %}</p></div>
+  <div class="actions">{{ m.status(r.status) }}{% if q.lines %}<a class="btn" href="/richieste/{{ r.id }}/bozza.pdf">{{ m.icon('doc') }}Bozza PDF</a>{% endif %}</div>
+</div>
+{% if error %}<p class="note warn" role="alert">{{ error }}</p>{% endif %}
+{% if notice %}<p class="note info">{{ notice }}</p>{% endif %}
+{% if v.refused %}<p class="note warn" role="alert">La decisione non è stata accettata: {{ v.refused }}.</p>{% endif %}
+
+<div class="work" aria-label="Passi della lavorazione">
+  {% for s in stages %}
+  <div class="stage"><b>{{ s.title }}</b><ul>
+    {% for n in s.nodes %}<li class="st" data-nodo="{{ n.id }}"{% if n.state %} data-stato="{{ n.state }}"{% endif %}>{{ n.name }}{% if n.visits > 1 %} <span class="st-x" title="passaggi">×{{ n.visits }}</span>{% endif %} <span class="st-ms">{% if n.ms >= 1 %}{{ n.ms | ms }}{% endif %}</span></li>{% endfor %}
+  </ul></div>
+  {% endfor %}
+</div>
+
+{% if r.status == 'ricevuto' %}
+<div class="card decide">
+  <h2>{{ m.icon('route') }}Messaggio non ancora elaborato</h2>
+  <p class="reason">All'avvio il grafo legge il messaggio, cerca gli articoli, calcola i prezzi e si ferma per una decisione. I passi compaiono qui man mano.</p>
+  <form class="actions" method="post" action="/richieste/{{ r.id }}/avvia">{{ m.csrf_field(csrf) }}<button class="btn primary" type="submit">Elabora la richiesta</button></form>
+</div>
+{% elif r.status == 'errore' %}
+<div class="card decide">
+  <h2>{{ m.icon('alert') }}La lavorazione si è fermata</h2>
+  <p class="reason">{{ r.error }}</p>
+  <form class="actions" method="post" action="/richieste/{{ r.id }}/avvia">{{ m.csrf_field(csrf) }}<button class="btn primary" type="submit">Riprendi dall'ultimo passo salvato</button></form>
+</div>
+{% elif r.status == 'chiuso' %}
+<div class="card decide"><h2>{{ m.icon('doc') }}Non è una richiesta di preventivo</h2>
+  <p class="reason">{{ {'ordine': 'Sembra un ordine', 'altro': 'Tratta un altro argomento'}.get((v.reading or {}).get('kind'), 'Il messaggio è chiuso') }}: nessuna offerta da preparare. Se invece chiede dei prezzi, si può riaprire.</p>
+  <form class="actions" method="post" action="/richieste/{{ r.id }}/riapri">{{ m.csrf_field(csrf) }}<button class="btn" type="submit">Trattalo come richiesta</button></form>
+</div>
+{% endif %}
+
+<section class="desk">
+  <div class="mail">
+    <div class="mail-head"><b>{{ r.subject }}</b><span>{% if r.parsed.sender_name %}{{ r.parsed.sender_name }} · {% endif %}{{ r.sender or 'mittente non indicato' }}</span></div>
+    <div class="mail-body" tabindex="0" aria-label="Testo del messaggio">
+      {% for l in lines %}<div class="ml {{ l.role }}{% if l.tags %} req{% endif %}{% if l.unread %} unread{% endif %}{% if l.hostile %} hostile{% endif %}" id="m{{ l.n }}"><span class="no">{{ l.n }}</span><span class="tx">{% for t in l.tags %}{% set row = (rows | selectattr('n', 'equalto', t) | list | first) %}<a class="tag{% if row and not row.ready and not row.excluded %} open{% elif row and row.excluded %} out{% endif %}" href="#r{{ t }}" title="riga {{ t }}">{{ t }}</a>{% endfor %}{{ l.text or ' ' }}</span></div>{% endfor %}
+    </div>
+    <div class="legend"><span><i class="req"></i>letto come riga</span>{% if v.reading and v.reading.unread %}<span><i class="unread"></i>non compreso</span>{% endif %}{% if v.reading and v.reading.warnings %}<span><i class="hostile"></i>istruzione ignorata</span>{% endif %}<span><i class="old"></i>firma, citazioni, note legali</span></div>
+  </div>
+
+  <div>
+    {% if moving %}
+    <div class="card raised" id="diretta" data-url="/richieste/{{ r.id }}/flusso?da={{ last_event }}" aria-live="polite">
+  <h2>Lavorazione in corso</h2>
+  <ul class="live" id="passi">{% for e in events if e.type == 'fine' %}<li><b>{{ NODE_IT[e.node] }}</b> {{ e.data.note | default([]) | join('; ') }}</li>{% endfor %}</ul>
+</div>
+    {% endif %}
+    {% set editing = r.status == 'da_approvare' %}
+    {% if v.reading and v.reading.warnings %}<div class="note warn"><b>Il messaggio contiene istruzioni rivolte a un programma.</b> Sono state ignorate e il calcolo non ne tiene conto.<ul>{% for w in v.reading.warnings %}<li>{{ w }}</li>{% endfor %}</ul></div>{% endif %}
+    {% if parts %}<div class="note ask"><b>Parti che il programma non ha compreso: possono cambiare le righe.</b>
+      {% if editing %}<form method="post" action="/richieste/{{ r.id }}/decisione" id="parti">{{ m.csrf_field(csrf) }}<input type="hidden" name="azione" value="correggi"><input type="hidden" name="bozza" value="{{ q.hash }}"><input type="hidden" name="pagina" value="{{ r.page }}">{% endif %}
+      <ol class="parts">{% for u in parts %}<li><blockquote>{{ u.text }}</blockquote><p>{% if u.n %}Riga {{ u.n }} del messaggio. {% endif %}{{ u.why | cap }}.{% if u.holds %} Tiene ferme le righe {{ u.holds | join(', ') }}.{% endif %}</p>
+        {% if u.confirmed %}<p><b>Letta da una persona: non cambia le righe.</b></p>
+        {% elif u.final %}<p><b>Qui non si può leggere: le righe restano ferme. Aprirla fuori da qui e rispondere a mano, o chiedere al cliente.</b></p>
+        {% elif not u.may %}<p><b>Può cambiare le righe: non si può confermare. Portarla nelle righe, una per una, o chiedere al cliente.</b></p>
+        {% elif editing and u.holds %}<fieldset class="choice"><legend class="sr">Parte {{ loop.index }}</legend><label><input type="radio" name="parte_{{ u.id }}" value="non_cambia"> Non cambia le righe</label><label><input type="radio" name="parte_{{ u.id }}" value="cambia" checked> Cambia qualcosa: tenere ferme</label></fieldset>{% endif %}</li>{% endfor %}</ol>
+      {% if editing %}{% if parts | selectattr('may') | rejectattr('confirmed') | list and only_context %}<div class="actions"><button class="btn" type="submit">{{ m.icon('check') }}Registra la lettura</button></div>{% endif %}</form>{% endif %}</div>{% endif %}
+    {% if late %}<div class="note ask"><b>Risposte arrivate fuori tempo: il programma non le ha usate.</b><ul>{% for x in late %}<li>{{ x.sender }}, {{ x.at | when }}<blockquote>{{ x.text }}</blockquote></li>{% endfor %}</ul></div>{% endif %}
+    {% if v.reading and v.reading.kind != 'richiesta' and not moving and rows and not v.kind_ok %}<div class="note ask">Il messaggio elenca articoli ma non chiede chiaramente un prezzo: verificare che sia una richiesta.{% if editing %}<form class="actions totals" method="post" action="/richieste/{{ r.id }}/decisione">{{ m.csrf_field(csrf) }}<input type="hidden" name="azione" value="correggi"><input type="hidden" name="bozza" value="{{ q.hash }}"><input type="hidden" name="pagina" value="{{ r.page }}"><input type="hidden" name="tipo" value="richiesta"><button class="btn" type="submit">{{ m.icon('check') }}È una richiesta di prezzo</button></form>{% endif %}</div>{% endif %}
+
+    {% if v.replies %}<div class="card replies"><h2>Risposte del cliente</h2>{% for t in v.replies %}<pre class="preview totals">{{ t }}</pre>{% endfor %}</div>{% endif %}
+    {% if rows %}
+    {% if editing %}<form method="post" action="/richieste/{{ r.id }}/decisione" id="correzioni">{{ m.csrf_field(csrf) }}<input type="hidden" name="azione" value="correggi"><input type="hidden" name="bozza" value="{{ q.hash }}"><input type="hidden" name="pagina" value="{{ r.page }}">{% endif %}
+    <div class="lines">
+      {% for x in rows %}
+      <article class="line{% if x.excluded %} out{% elif not x.ready %} open{% endif %}" id="r{{ x.n }}">
+        <span class="tag{% if x.excluded %} out{% elif not x.ready %} open{% endif %}">{{ x.n }}</span>
+        <div>
+          <div class="line-top"><span class="said">{{ x.full or x.code or x.quote }}</span>{% if x.priced %}<span class="amount">{{ x.priced.total | eur }}</span>{% elif x.excluded %}<span class="chip off">esclusa</span>{% else %}{{ m.match(x.status) if x.status != 'ok' else '' }}{% if x.status == 'ok' and x.qty_why %}<span class="chip ask">quantità</span>{% elif x.held %}<span class="chip ask">da rileggere</span>{% endif %}{% endif %}</div>
+          {% if x.item and not x.excluded %}<div class="got"><code>{{ x.item.sku }}</code> {{ x.item.desc }}</div>{% endif %}
+          {% if x.priced %}
+          <div class="calc">{{ x.priced.qty | qty }} {{ UNIT_IT[x.priced.unit] }} × {{ x.priced.net | unitprice }} €{% if x.priced.price_per != 1 %}/{{ x.priced.price_per }}{% endif %} · listino {{ x.priced.list_price | unitprice }} €, sconto {{ x.priced.discount }}%{% if x.priced.tier != '0' %} + {{ x.priced.tier }}% quantità{% endif %} · spedizione {{ x.priced.ships | shortdate }}</div>
+          {% endif %}
+          <div class="why">
+            {% if not x.priced and not x.excluded %}<span>{{ x.reason }}{% if x.qty_why %} {{ x.qty_why | cap }}.{% endif %}{% if x.held %} {{ x.held | cap }}.{% endif %}</span>{% endif %}
+            {% if x.person and not x.excluded %}<span>Deciso da una persona.</span>{% endif %}
+            {% if x.how == 'memory' and not x.excluded %}<span class="chip run" >regola approvata</span>{% endif %}
+            {% if x.by == 'model' %}<span class="chip off">letta dal modello, citazione verificata</span>{% endif %}
+            {% for a in x.assumptions %}<span>{{ a | cap }}.</span>{% endfor %}
+            {% for a in x.qty_notes %}<span>{{ a | cap }}.</span>{% endfor %}
+            {% if x.priced %}{% for a in x.priced.notes %}<span>{{ a | cap }}.</span>{% endfor %}{% endif %}
+          </div>
+          {% if editing %}
+          {% set body %}
+          <fieldset class="cands"><legend>Articolo della riga {{ x.n }}</legend>
+            {% for c in x.active %}<label class="cand"><input type="radio" name="articolo_{{ x.n }}" value="{{ c.sku }}"{% if x.sku == c.sku and not x.excluded %} checked{% endif %}><span><code>{{ c.sku }}</code> {{ c.desc }}{% if c.diff %}<br><span class="d">diverso: {{ c.diff | join(', ') }}</span>{% endif %}</span></label>{% endfor %}
+            <div class="extra">
+              <label class="cand more"><input type="radio" name="articolo_{{ x.n }}" value="altro"><span class="nowrap">Altro codice <input type="text" name="altro_{{ x.n }}" maxlength="30" autocomplete="off" aria-label="Codice per la riga {{ x.n }}"></span></label>
+              <label class="cand more"><input type="radio" name="articolo_{{ x.n }}" value="escludi"><span>Non lo offriamo</span></label>
+              <label class="cand more"><input type="radio" name="articolo_{{ x.n }}" value="ignora"{% if x.excluded %} checked{% endif %}><span>Non è una richiesta</span></label>
+            </div>
+          </fieldset>
+          <div class="qty-row"><label>Quantità<span class="sr"> della riga {{ x.n }}</span> <input class="qty" type="text" inputmode="decimal" name="quantita_{{ x.n }}" value="{{ (x.qty | qty) if x.qty else '' }}" placeholder="{{ (x.qty_asked | qty) if x.qty_asked else '' }}" maxlength="12" autocomplete="off"></label>{% if x.item %}<span>{{ UNIT_IT[x.item.unit] }}{% if x.item.pack > 1 %}, confezione da {{ x.item.pack }}{% endif %}</span>{% endif %}{% if x.qty_asked and x.qty_asked != x.qty %}<span>chiesti {{ x.qty_asked | qty }} {{ UNIT_IT[x.unit_asked] }}</span>{% endif %}{% if x.qty_why and x.qty %}<label><input type="checkbox" name="conferma_{{ x.n }}" value="si"> Confermo la quantità<span class="sr"> della riga {{ x.n }}</span></label>{% endif %}{% if x.held %}<label><input type="checkbox" name="tieni_{{ x.n }}" value="si"> Riga giusta così, lette tutte le parti<span class="sr">, riga {{ x.n }}</span></label>{% endif %}</div>
+          {% endset %}
+          {% if x.ready or x.excluded %}<details><summary>Correggi<span class="sr"> la riga {{ x.n }}</span></summary>{{ body }}</details>{% else %}{{ body }}{% endif %}
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    {% if editing %}
+      {% if not customer %}<div class="card decide"><label class="field">Assegna il messaggio a un cliente in anagrafica<select name="cliente"><option value="">Lascia senza cliente</option>{% for c in customers %}<option value="{{ c.id }}">{{ c.name }}</option>{% endfor %}</select></label></div>{% endif %}
+      <div class="actions totals"><button class="btn{% if q.open %} primary{% endif %}" type="submit">Applica le correzioni e ricalcola</button></div>
+    </form>{% endif %}
+    {% elif v.reading and r.status == 'da_approvare' %}{{ m.empty('Sembra una richiesta, ma non si riconosce nessuna riga. Leggere il messaggio e rispondere a mano.', 'ask') }}
+    {% elif not v.reading and r.status not in ('in_coda', 'in_corso') %}{{ m.empty('Le righe compaiono dopo l\'elaborazione.', 'tasks') }}{% endif %}
+
+    {% if q.lines %}
+    <div class="card totals"><h2>Offerta{% if r.status != 'inviato' %} in bozza{% endif %}</h2>
+      <dl>
+        <dt>Merce, {{ q.lines | length }} {{ 'riga' if q.lines | length == 1 else 'righe' }}</dt><dd>{{ q.totals.goods | eur }}</dd>
+        {% if q.totals.handling != '0.00' %}<dt>Contributo di gestione</dt><dd>{{ q.totals.handling | eur }}</dd>{% endif %}
+        <dt>Trasporto, zona {{ q.totals.zone }}</dt><dd>{{ 'porto franco' if q.totals.transport == '0.00' else q.totals.transport | eur }}</dd>
+        <dt>Imponibile</dt><dd>{{ q.totals.taxable | eur }}</dd>
+        <dt>{{ q.totals.vat_text }}</dt><dd>{{ q.totals.vat | eur }}</dd>
+        <dt class="sum">Totale</dt><dd class="sum">{{ q.totals.total | eur }}</dd>
+      </dl>
+      <ul><li>Valida fino al {{ q.totals.valid_until | itdate }}</li>{% for n in q.totals.notes %}<li>{{ n | cap }}</li>{% endfor %}{% for n in q.totals.internal | default([]) %}<li>Solo per noi: {{ n }}</li>{% endfor %}</ul>
+    </div>
+    {% endif %}
+
+    {% if r.status == 'da_approvare' %}
+    <div class="card decide raised">
+      <h2>{{ m.icon('people') }}Decisione</h2>
+      {% if q.open %}<p class="reason">{{ 'Una riga è' if q.open | length == 1 else q.open | length ~ ' righe sono' }} ancora da decidere: {% if only_context %}leggere le parti non comprese, poi confermare o correggere.{% else %}scegliere l'articolo, {{ 'escluderla' if q.open | length == 1 else 'escluderle' }}, oppure chiedere al cliente.{% endif %}</p>
+      {% elif not q.lines %}<p class="reason">Non c'è nessuna riga da quotare.</p>
+      {% elif q.totals.needs_manager and me.role != 'responsabile' %}<p class="reason">Serve un responsabile: il cliente non è in anagrafica o è stato assegnato a mano, oppure un prezzo è sotto il margine minimo.</p>
+      {% elif parts | selectattr('final') | list %}<p class="reason">Il messaggio ha parti che qui non si possono leggere: questa offerta non si può inviare da qui.</p>
+      {% elif expired %}<p class="reason">La bozza è scaduta il {{ q.totals.valid_until | itdate }}: va ricalcolata con i prezzi e le date di oggi.</p>
+      {% else %}<p class="reason">Con l'approvazione l'offerta va nella posta in uscita{% if me.demo %} della prova{% endif %}. Vale solo per questa bozza.</p>{% endif %}
+      <div class="actions">
+        <form method="post" action="/richieste/{{ r.id }}/decisione">{{ m.csrf_field(csrf) }}<input type="hidden" name="azione" value="approva"><input type="hidden" name="bozza" value="{{ q.hash }}"><input type="hidden" name="pagina" value="{{ r.page }}">{% if not q.open %}{% for u in parts if not u.confirmed and not u.final %}<label class="ack"><input type="checkbox" name="parte_{{ u.id }}" value="letta" required> Ho letto la parte {{ loop.index }} e l'ho portata nelle righe: «{{ u.text | truncate(90) }}»</label>{% endfor %}{% for x in late %}<label class="ack"><input type="checkbox" name="risposta_{{ x.id }}" value="letta" required> Ho letto la risposta di {{ x.sender }} del {{ x.at | when }}</label>{% endfor %}{% endif %}<button class="btn{% if not q.open %} primary{% endif %}" type="submit"{% if q.open or not q.lines or expired or (q.totals.needs_manager and me.role != 'responsabile') or parts | selectattr('final') | list %} disabled{% endif %}>{{ m.icon('check') }}Approva l'offerta</button></form>
+        <form method="post" action="/richieste/{{ r.id }}/decisione">{{ m.csrf_field(csrf) }}<input type="hidden" name="azione" value="rifiuta"><input type="hidden" name="bozza" value="{{ q.hash }}"><input type="hidden" name="pagina" value="{{ r.page }}"><button class="btn danger" type="submit">Rifiuta la richiesta</button></form>
+        {% if expired or v.refused %}<form method="post" action="/richieste/{{ r.id }}/decisione">{{ m.csrf_field(csrf) }}<input type="hidden" name="azione" value="ricalcola"><input type="hidden" name="bozza" value="{{ q.hash }}"><input type="hidden" name="pagina" value="{{ r.page }}"><button class="btn{% if expired %} primary{% endif %}" type="submit">Ricalcola la bozza</button></form>{% endif %}
+      </div>
+      {% if q.questions %}
+      <section>
+        <h3>Oppure chiedere al cliente</h3>
+        <p class="reason">Il messaggio pronto, con una domanda per ogni riga aperta:</p>
+        <pre class="preview">{{ preview }}</pre>
+        <form class="actions" method="post" action="/richieste/{{ r.id }}/decisione">{{ m.csrf_field(csrf) }}<input type="hidden" name="azione" value="chiedi"><input type="hidden" name="bozza" value="{{ q.hash }}"><input type="hidden" name="pagina" value="{{ r.page }}"><button class="btn" type="submit">{{ m.icon('ask') }}Approva la domanda</button></form>
+      </section>
+      {% endif %}
+    </div>
+    {% elif r.status == 'attesa_cliente' %}
+    <div class="card decide raised">
+      <h2>{{ m.icon('clock') }}In attesa della risposta del cliente</h2>
+      <p class="reason">La lavorazione è in sospeso e riprende quando arriva la risposta. {% if me.demo %}Nella prova la risposta si scrive qui, come se fosse il cliente.{% else %}Una risposta ricevuta per telefono si può riportare qui.{% endif %}</p>
+      <form class="stack totals" method="post" action="/richieste/{{ r.id }}/decisione">{{ m.csrf_field(csrf) }}<input type="hidden" name="azione" value="risposta"><input type="hidden" name="pagina" value="{{ r.page }}">
+        <label class="field">Risposta del cliente<textarea name="testo" rows="4" maxlength="4000" required placeholder="1) zincate&#10;2) inox A2"></textarea></label>
+        <div class="actions"><button class="btn primary" type="submit">Riprendi con questa risposta</button></div>
+      </form>
+      <form class="totals" method="post" action="/richieste/{{ r.id }}/decisione">{{ m.csrf_field(csrf) }}<input type="hidden" name="azione" value="chiudi"><input type="hidden" name="pagina" value="{{ r.page }}"><button class="btn danger" type="submit">Chiudi senza risposta</button></form>
+    </div>
+    {% endif %}
+
+    {% if sent %}
+    <div class="card totals"><h2>Messaggi in uscita</h2><ul class="list">
+      {% for s in sent %}<li><span class="grow"><a href="/posta/{{ s.id }}">{{ s.subject }}</a><br><span class="muted small">{{ s.number or 'domanda' }} · a {{ s.recipient }}</span></span><span class="muted small nowrap">{{ s.at | when }}</span></li>{% endfor %}
+    </ul></div>
+    {% endif %}
+    {% if rules %}
+    <div class="card totals"><h2>Regole proposte da questa lavorazione</h2><ul class="list">
+      {% for x in rules %}<li><span class="grow">{% if x.kind == 'alias' %}«{{ x.key }}» significa <code>{{ x.value }}</code>{% else %}{{ FAMILY_IT.get(x.family, x.family) | cap }}: {{ ATTR_IT.get(x.key, x.key) }} = {{ x.value }} se non indicato{% endif %}</span><span class="chip {{ {'proposta': 'ask', 'approvata': 'ok'}.get(x.status, 'off') }}">{{ x.status }}</span></li>{% endfor %}
+    </ul><p class="totals"><a href="/memoria">Decidere nella pagina Memoria</a></p></div>
+    {% endif %}
+  </div>
+</section>
+
+{% if chart and not moving %}
+<section>
+  <h2>Traccia dell'ultimo tratto</h2>
+  <p class="sub">Ogni barra è un passaggio del grafo, uno dopo l'altro: solo tempo di lavoro, senza le attese. Token {{ tokens }}, costo {{ ('%.4f' % cost).replace('.', ',') }} $: {{ 'nessun modello chiamato' if not tokens else 'modello chiamato solo dove le regole erano incerte' }}.{% if r.recovered %} Ripresa {{ r.recovered }} {{ 'volta' if r.recovered == 1 else 'volte' }} dopo la caduta di un processo.{% endif %}</p>
+  <div class="card"><div class="chart-wrap"><svg class="chart wide" viewBox="0 0 {{ chart.w }} {{ chart.h }}" role="img" aria-label="Durata dei passaggi in millisecondi">
+    {% for t in chart.ticks %}<line class="gl" x1="{{ t.x }}" y1="2" x2="{{ t.x }}" y2="{{ chart.base }}"/><text x="{{ t.x }}" y="{{ chart.base + 16 }}" text-anchor="middle">{{ t.v }}{% if loop.last %} ms{% endif %}</text>{% endfor %}
+    <line class="axis" x1="{{ chart.left }}" y1="2" x2="{{ chart.left }}" y2="{{ chart.base }}"/>
+    {% for b in chart.bars %}<text class="lbl" x="0" y="{{ b.y + 13 }}">{{ b.name }}</text><rect class="{{ 'be' if b.err else 'b1' }}" x="{{ b.x }}" y="{{ b.y }}" width="{{ b.w }}" height="16" rx="2"/><text x="{{ b.x + b.w + 6 }}" y="{{ b.y + 13 }}">{{ b.ms | ms }}</text>{% endfor %}
+  </svg></div></div>
+</section>
+{% endif %}
+{% if events and not moving %}
+<section>
+  <details><summary>Tutti i passaggi ({{ events | length }} eventi)</summary>
+  <div class="table-wrap"><table class="fold"><thead><tr><th>Ora</th><th>Grafo</th><th>Passo</th><th>Evento</th><th class="n">Durata</th><th>Note</th></tr></thead><tbody>
+    {% for e in events if e.type != 'inizio' %}<tr><td class="nowrap">{{ e.at.astimezone().strftime('%H:%M:%S') }}</td><td data-l="Grafo">{{ e.graph }}</td><td data-l="Passo">{{ NODE_IT.get(e.node, e.node) }}</td><td data-l="Evento">{{ STATUS_IT.get(e.data.stato, e.type) if e.type == 'stato' else e.type }}</td><td class="n" data-l="Durata">{{ e.ms | ms if e.ms is not none else '' }}</td><td>{{ (e.data.note | default([])) | join('; ') }}{% if e.data.errore %}{{ e.data.errore }}{% endif %}{% if e.data.strumenti %} <span class="muted small">{% for k, n in e.data.strumenti.items() %}{{ k }} ×{{ n }} {% endfor %}</span>{% endif %}</td></tr>{% endfor %}
+  </tbody></table></div></details>
+  {% if approvals %}<details class="totals"><summary>Decisioni registrate ({{ approvals | length }})</summary><ul class="list">{% for a in approvals %}<li><span class="grow">{{ AUDIT_IT.get('decisione.' ~ a.action, a.action) }}<br><span class="muted small">{{ a.actor }}{% if a.role %}, {{ a.role }}{% endif %} · bozza <span class="hash">{{ a.quote_hash[:12] }}</span></span></span><span class="muted small nowrap">{{ a.at | when }}</span></li>{% endfor %}</ul></details>{% endif %}
+</section>
+{% endif %}
+{% endblock %}

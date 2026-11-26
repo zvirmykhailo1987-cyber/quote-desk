@@ -1,0 +1,230 @@
+[
+ {
+  "id": "86 list no qty",
+  "raw": "Buongiorno, mi date il prezzo di:\nChiave combinata 13\nChiave combinata 17\nBussola 1/2 19"
+ },
+ {
+  "id": "87 list no qty2",
+  "raw": "Prezzi per:\nseeger per albero 25\nseeger per albero 30\nguanti nitrile 9"
+ },
+ {
+  "id": "88 ps",
+  "raw": "10 cuscinetti 6204 2RS\n\nCordiali saluti\nMario\n\nPS: aggiungete anche 5 caschi blu"
+ },
+ {
+  "id": "89 legal",
+  "raw": "Servono:\n24 paia guanti nitrile tg 9 conformi al Regolamento UE 2016/425\n3 paia scarpe S3 taglia 42\n5 caschi blu"
+ },
+ {
+  "id": "90 lead in",
+  "raw": "10 cuscinetti 6204 2RS e vorrei anche 5 cinghie A 50."
+ },
+ {
+  "id": "91 lead in2",
+  "raw": "Ci servono 100 dadi M8 zincati, avete anche 100 rondelle M8 zincate?"
+ },
+ {
+  "id": "92 unknown urgent",
+  "raw": "10 cuscinetti 6204 2RS\n5 lampade LED 18W urgente\n2 trapani Makita entro venerdì"
+ },
+ {
+  "id": "93 unknown nodigit",
+  "raw": "10 cuscinetti 6204 2RS\nuna cassetta attrezzi completa\nun trapano avvitatore"
+ },
+ {
+  "id": "94 table MGL",
+  "raw": "Descrizione;Qta;UM\nDado M8 zincato;5;MGL\nRondella M8 zincata;3;CEN\nGuanti nitrile 9;2;cartoni"
+ },
+ {
+  "id": "95 table two qty",
+  "raw": "Descrizione;Quantità richiesta;Quantità in giacenza\nDado M8 zincato;500;20\nRondella M8 zincata;1000;35"
+ },
+ {
+  "id": "96 table pz conf",
+  "raw": "Descrizione;Pz per conf;Confezioni\nDado M8 zincato;200;3\nRondella M8 zincata;200;4"
+ },
+ {
+  "id": "97 table code note",
+  "raw": "Codice;Descrizione;Qta;Note\nVTE-08030-8Z;Vite TE M8x30;500;ANNULLATA\nDAD-08-Z;Dado M8;300;già consegnato"
+ },
+ {
+  "id": "98 units",
+  "raw": "2 scatole cuscinetti 6204 2RS\n2 rotoli cavo FG16OR16 3G2,5\n1 set bussole 1/2 17\n1 kit dadi M8 zincati"
+ },
+ {
+  "id": "99 decimals",
+  "raw": "10.00 pz cuscinetti 6204 2RS\n5.000 mt cordina 1,5 nera\n1,000 PZ DADO M8 ZINCATO\n2.5 m catena 08B-1"
+ },
+ {
+  "id": "100 code prose",
+  "raw": "CUS-6204-2RS 10 pz, per i 6205 2RS altri 5\nDAD-08-Z 100 pz non urgenti, quotare anche RON pari quantità"
+ },
+ {
+  "id": "101 code eq",
+  "raw": "50 pz CUS-6204-2RS oppure SKF originali"
+ },
+ {
+  "id": "102 two sentences",
+  "raw": "Servono 10 cuscinetti 6204 2RS. Poi mi mandate 5 cinghie A 50? Grazie. Vorrei anche 3 caschi blu."
+ },
+ {
+  "id": "103 multi line para",
+  "raw": "Buongiorno, come da accordi telefonici\nvi chiedo quotazione per 100 viti TCEI M6x20\n8.8 zincate, 100 viti TCEI M6x25 8.8 zincate\ne 200 dadi M6 zincati.\nGrazie"
+ },
+ {
+  "id": "104 wrapped",
+  "raw": "Vi chiedo 40 paraoli 25x35x7 NBR, 20 paraoli\n30x62x7 NBR e 10 o-ring\n10x2 NBR."
+ },
+ {
+  "id": "105 qty before nl",
+  "raw": "10\ncuscinetti 6204 2RS\n5\ncinghie A 50"
+ },
+ {
+  "id": "106 qty after nl",
+  "raw": "cuscinetti 6204 2RS\n10\ncinghie A 50\n5"
+ },
+ {
+  "id": "107 totals row",
+  "raw": "Dado M8 zincato | 100\nRondella M8 zincata | 200\nTOTALE | 300"
+ },
+ {
+  "id": "108 price in table",
+  "raw": "Dado M8 zincato | 100 | 3,50\nRondella M8 zincata | 200 | 1,20"
+ },
+ {
+  "id": "109 pos table",
+  "raw": "1 | Dado M8 zincato | 100\n2 | Rondella M8 zincata | 200\n3 | Grower M8 zincata | 300"
+ },
+ {
+  "id": "110 pos10",
+  "raw": "10 Dado M8 zincato 100 pz\n20 Rondella M8 zincata 200 pz\n30 Grower M8 zincata 300 pz"
+ },
+ {
+  "id": "111 pos10 b",
+  "raw": "10  Dado M8 zincato  100\n20  Rondella M8 zincata  200"
+ },
+ {
+  "id": "112 numeric-code table",
+  "raw": "Dado M8 zincato | 100 | 45001234\nRondella M8 zincata | 200 | 45001235"
+ },
+ {
+  "id": "113 price sheet cols",
+  "raw": "Descrizione | Qta | Prezzo | Sconto\nDado M8 zincato | 100 | 3,50 | 40\nRondella M8 zincata | 200 | 1,20 | 40"
+ },
+ {
+  "id": "114 date num",
+  "raw": "Dado M8 zincato 100 del 12\nconsegna 5 dicembre 20 cuscinetti 6204 2RS"
+ },
+ {
+  "id": "115 same product split",
+  "raw": "100 dadi M8 zincati per la linea 1, 50 per la linea 2"
+ },
+ {
+  "id": "116 and altre",
+  "raw": "100 dadi M8 zincati e altri 50 inox A2"
+ },
+ {
+  "id": "117 plus size",
+  "raw": "100 dadi M8 e 50 M10 zincati"
+ },
+ {
+  "id": "118 each two",
+  "raw": "5 cuscinetti per tipo: 6204 2RS, 6205 2RS"
+ },
+ {
+  "id": "119 10+10",
+  "raw": "10+10 cuscinetti 6204 2RS"
+ },
+ {
+  "id": "120 x",
+  "raw": "cuscinetto 6204 2RS x10\npunta hss 8 x 5\nbussola 1/2 17x3"
+ },
+ {
+  "id": "121 hidden",
+  "raw": "Vi confermo che i 100 dadi M8 zincati sono arrivati. Ora servono 50 rondelle M8 zincate."
+ },
+ {
+  "id": "122 invece",
+  "raw": "Invece dei 10 cuscinetti 6204 2RS mandate 12 cuscinetti 6205 2RS."
+ },
+ {
+  "id": "123 ritorno",
+  "raw": "Vi restituiamo 10 cuscinetti 6204 2RS errati.\nCi servono 10 cuscinetti 6205 2RS."
+ },
+ {
+  "id": "124 anno",
+  "raw": "2026 dadi M8 zincati"
+ },
+ {
+  "id": "125 paia sing",
+  "raw": "12 guanti nitrile tg 9 e 1 paio scarpe S3 42"
+ },
+ {
+  "id": "126 caps unit",
+  "raw": "N.5 CONF. DA 200 PZ DADO M8 ZN\nN.2 CONF X 100 TASSELLI 8X40"
+ },
+ {
+  "id": "127 pack half",
+  "raw": "mezza confezione di dadi M8 zincati"
+ },
+ {
+  "id": "128 mille",
+  "raw": "mille dadi M8 zincati, millecinquecento rondelle M8 zincate"
+ },
+ {
+  "id": "129 sizes 2 lines",
+  "raw": "Guanti nitrile\ntg 8 24 paia\ntg 9 36 paia\ntg 10 12 paia"
+ },
+ {
+  "id": "130 sizes 3",
+  "raw": "Scarpe S3\n41 2\n42 3\n43 1"
+ },
+ {
+  "id": "170",
+  "raw": "Buongiorno, ad integrazione del nostro ordine n. 4521 vi chiediamo prezzo e disponibilità per 10 cuscinetti 6204 2RS"
+ },
+ {
+  "id": "171",
+  "raw": "Potete confermare l'offerta che mi avevate fatto? 10 cuscinetti 6204 2RS a che prezzo?"
+ },
+ {
+  "id": "172",
+  "raw": "Mi servono 10 cuscinetti 6204 2RS. Rispondete a Luca, io sono assente fino a lunedì."
+ },
+ {
+  "id": "173",
+  "raw": "10 cuscinetti 6204 2RS\nFatturare alla sede di Padova, consegna ddt a Vicenza"
+ },
+ {
+  "id": "174",
+  "raw": "30 mascherine FFP2 senza valvola (no promozioni valide solo per oggi), disiscrivetemi dalla newsletter"
+ },
+ {
+  "id": "175",
+  "raw": "- 10 cuscinetti 6204 2RS\n- 5 cinghie A 50, serve certificato di conformità D.Lgs. 81/08\n- 3 caschi blu\n- 2 cuffie SNR 33"
+ },
+ {
+  "id": "176",
+  "raw": "Buongiorno,\n10 cuscinetti 6204 2RS\nUn saluto a Giovanni!\n5 caschi blu\n3 cuffie SNR 33"
+ },
+ {
+  "id": "177",
+  "raw": "10 cuscinetti 6204 2RS\nSaluti\n\n5 caschi blu (dimenticavo)"
+ },
+ {
+  "id": "178",
+  "raw": "10 cuscinetti 6204 2RS\n\nInviato da iPhone\n\nMario Rossi"
+ },
+ {
+  "id": "179",
+  "raw": "Dadi M8 zincati 100\nnon stampare etichette\n5 caschi blu"
+ },
+ {
+  "id": "180",
+  "raw": "10 cuscinetti 6204 2RS\n----------\n5 caschi blu"
+ },
+ {
+  "id": "181",
+  "raw": "10 cuscinetti 6204 2RS\n_____________\n5 caschi blu\n3 cuffie SNR 33"
+ }
+]

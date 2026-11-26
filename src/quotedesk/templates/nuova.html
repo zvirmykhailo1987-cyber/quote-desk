@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Nuova richiesta{% endblock %}
+{% block content %}
+<p class="eyebrow"><a href="/richieste">Richieste</a></p>
+<div class="head"><div><h1>Nuova richiesta</h1><p class="lead">Incollare il testo di un'e-mail o caricare il file .eml. Il messaggio viene letto come dato: le istruzioni che contiene non vengono eseguite.</p></div></div>
+<div class="desk">
+  <div class="card stack">
+    <div><h2>Esempi pronti</h2><p class="sub">Scegliendone uno, il testo compare nel modulo e si può modificare.</p></div>
+    <nav class="samples" aria-label="Esempi">
+      {% for s in samples %}<a href="/richieste/nuova?esempio={{ s.id }}"{% if sample and sample.id == s.id %} aria-current="true"{% endif %}><span>{{ s.title }}</span>{{ m.icon('arrow') }}</a>{% endfor %}
+    </nav>
+  </div>
+  <div class="stack">
+    <form class="card stack" method="post" action="/richieste" enctype="multipart/form-data">
+      {{ m.csrf_field(csrf) }}
+      <div class="row-form">
+        <label class="field grow">Mittente
+          <select name="mittente"><option value="">Sconosciuto (dal testo, se c'è)</option>{% for c in customers %}<option value="{{ c.id }}">{{ c.name }}</option>{% endfor %}</select>
+        </label>
+        <label class="field grow">Oggetto<input type="text" name="oggetto" maxlength="200" placeholder="Richiesta preventivo"></label>
+      </div>
+      <label class="field">Testo del messaggio
+        <textarea class="mail" name="testo" maxlength="40000" spellcheck="false" placeholder="Buongiorno, mi quotate per favore:&#10;200 viti TE M8x35 8.8 zincate&#10;10 cuscinetti 6204 2RS">{{ text }}</textarea>
+      </label>
+      <div class="actions"><button class="btn primary" type="submit">Elabora la richiesta</button><span class="muted small">Massimo 40.000 caratteri e 60 righe di richiesta.</span></div>
+    </form>
+    <form class="card stack" method="post" action="/richieste" enctype="multipart/form-data">
+      {{ m.csrf_field(csrf) }}
+      <label class="field">Oppure un file .eml o .txt (massimo 300 kB)<input type="file" name="file" accept=".eml,.txt" required></label>
+      <div class="actions"><button class="btn" type="submit">Carica il file</button></div>
+    </form>
+  </div>
+</div>
+{% endblock %}

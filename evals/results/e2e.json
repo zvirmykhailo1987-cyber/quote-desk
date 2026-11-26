@@ -1,0 +1,172 @@
+{
+ "at": "2026-11-25T19:28:37+00:00",
+ "target": "local process",
+ "all_ok": true,
+ "checks": [
+  {
+   "check": "the event stream shows the nodes of a run as they happen",
+   "ok": true,
+   "info": "17 events"
+  },
+  {
+   "check": "ambiguous line stops the run for a person",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "approval with an open line is refused",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "the approved question waits for the customer",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "the answer settles the line",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "approval puts one numbered quote in the demo outbox",
+   "ok": true,
+   "info": "PRV-2026-0001"
+  },
+  {
+   "check": "the PDF opens",
+   "ok": true,
+   "info": "22270 bytes"
+  },
+  {
+   "check": "another visitor sees nothing of it",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "the same message again is the same run",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a part nobody understood holds the line until a person has read it",
+   "ok": true,
+   "info": "[False] then [True]"
+  },
+  {
+   "check": "a correcting sentence holds the lines",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a correction cannot be waved through, and a stale page decides nothing",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "decided line by line, and each part acknowledged, it goes out",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a message closed as an order can be reopened",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "11 pages answer with CSP, no script, no third-party address",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "audit chain shown intact",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a new workspace is seeded and nothing failed",
+   "ok": true,
+   "info": "14 runs"
+  },
+  {
+   "check": "load: 300 pages, 12 at a time, all 200",
+   "ok": true,
+   "info": "p50 61 ms, p95 176 ms, 158 req/s"
+  },
+  {
+   "check": "20 requests at once, all processed",
+   "ok": true,
+   "info": "3.5 s for all"
+  },
+  {
+   "check": "server killed while working: every accepted message finished after the restart",
+   "ok": true,
+   "info": "16 messages, 3 taken over mid-run"
+  },
+  {
+   "check": "the totals are those of an undisturbed run",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "a run waiting for a person is still waiting on the same draft",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "and can be approved after the restart",
+   "ok": true,
+   "info": "inviato"
+  },
+  {
+   "check": "MCP lists four read-only tools, none that approves or sends",
+   "ok": true,
+   "info": "item, match_line, price_line, read_request"
+  },
+  {
+   "check": "MCP reads a request",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "MCP does not choose an ambiguous line",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "MCP prices by code",
+   "ok": true,
+   "info": "57.02"
+  },
+  {
+   "check": "CLI read",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "CLI match says when it does not know",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "CLI price",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "CLI migrate",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "CLI ingest is idempotent",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "check": "CLI audit",
+   "ok": true,
+   "info": ""
+  }
+ ]
+}

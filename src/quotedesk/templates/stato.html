@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Stato{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Stato e tracce</h1><p class="lead">Tempi per passo, limiti e permessi della lavorazione. Dati di questa sessione.</p></div></div>
+{% if degraded %}<p class="note ask">{{ degraded | cap }}.</p>{% endif %}
+<div class="grid g4">
+  {{ m.kpi(runs.n, 'lavorazioni', note=(runs.errors ~ ' ferme per errore') if runs.errors else 'nessuna ferma per errore') }}
+  {{ m.kpi(runs.recovered, 'riprese dopo la caduta di un processo', note='ogni passo è salvato prima del successivo') }}
+  {{ m.kpi(vectors.n | num, 'vettori in Postgres', note='pgvector ' ~ (ext.extversion if ext else '?') ~ ', scansione esatta') }}
+  {{ m.kpi('spento' if not model else 'acceso', 'lettore con modello', note='le regole leggono tutto; il modello servirebbe solo dove sono incerte') }}
+</div>
+<section><h2>Tempi per passo</h2><p class="sub">Mediana e 95° percentile dei passaggi conclusi.</p>
+{% if nodes %}
+<div class="table-wrap"><table class="fold"><thead><tr><th>Passo</th><th>Grafo</th><th class="n">Passaggi</th><th class="n">Mediana</th><th class="n">95°</th><th class="n">Token</th><th class="n">Errori</th></tr></thead><tbody>
+{% for n in nodes %}<tr><td class="main">{{ n.name }}</td><td data-l="Grafo">{{ n.graph }}</td><td class="n" data-l="Passaggi">{{ n.n }}</td><td class="n" data-l="Mediana">{{ n.p50 | ms }}</td><td class="n" data-l="95°">{{ n.p95 | ms }}</td><td class="n" data-l="Token">{{ n.tokens }}</td><td class="n" data-l="Errori">{{ n.errors }}</td></tr>{% endfor %}
+</tbody></table></div>
+{% else %}{{ m.empty('Nessuna lavorazione conclusa finora.', 'route', '/richieste', 'Vai alle richieste') }}{% endif %}</section>
+<section class="grid g2">
+  <div class="card"><h2>Limiti di una lavorazione</h2><dl class="facts totals"><dt>Righe per messaggio</dt><dd>{{ max_lines }}</dd><dt>Chiamate agli strumenti</dt><dd>{{ limits.max_tool_calls }}</dd><dt>Chiamate al modello</dt><dd>{{ limits.max_model_calls }}</dd><dt>Spesa per il modello</dt><dd>{{ limits.max_usd | string | replace('.', ',') }} $</dd><dt>Tempo per passo</dt><dd>{{ limits.node_seconds | int }} s</dd><dt>Ricerca vettoriale</dt><dd>{{ limits.search_seconds | int }} s, poi solo BM25</dd><dt>Presa in carico</dt><dd>{{ settings.lease_seconds | int }} s, rinnovata</dd>{% if settings.pace_ms %}<dt>Rallentamento della prova</dt><dd>{{ settings.pace_ms }} ms prima di ogni passo, non contati nei tempi</dd>{% endif %}</dl></div>
+  <div class="card"><h2>Permessi per passo</h2><p class="sub">Un passo che chiede altro viene fermato.</p><dl class="facts totals">{% for t in tools if t.tools %}<dt>{{ t.name }}</dt><dd><code>{{ t.tools | join(', ') }}</code></dd>{% endfor %}<dt>Gli altri</dt><dd>nessuno strumento</dd></dl></div>
+</section>
+{% endblock %}

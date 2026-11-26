@@ -1,0 +1,5 @@
+IBM Plex Sans, IBM Plex Mono (*.woff2): SIL Open Font License 1.1.
+Sources: github.com/google/fonts/ofl/ibmplexsans, /ibmplexmono
+qd-sans-400.ttf, qd-sans-600.ttf: static cuts of IBM Plex Sans for the PDF, made by scripts/make_pdf_fonts.py,
+renamed because "Plex" is a reserved font name; SIL Open Font License 1.1.
+Icons (icons.svg): Lucide, ISC licence, lucide.dev

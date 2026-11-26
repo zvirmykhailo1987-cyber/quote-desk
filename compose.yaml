@@ -1,0 +1,22 @@
+# The whole product on one machine: docker compose up --build, then http://127.0.0.1:8162
+name: quote-desk
+services:
+  db:
+    build: deploy/db
+    environment:
+      POSTGRES_PASSWORD: ${QUOTEDESK_DB_PASSWORD:-quotedesk-local}
+    volumes: ["pgdata:/var/lib/quotedesk"]
+    ports: ["127.0.0.1:5462:5432"]
+  web:
+    build: .
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    environment:
+      QUOTEDESK_DSN: postgresql://quotedesk:${QUOTEDESK_DB_PASSWORD:-quotedesk-local}@db:5432/quotedesk
+    depends_on:
+      db: { condition: service_healthy }
+    ports: ["127.0.0.1:8162:8162"]
+volumes:
+  pgdata:

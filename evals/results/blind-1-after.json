@@ -1,0 +1,3467 @@
+{
+ "set": "blind-1",
+ "reader": "rules only",
+ "vectors": "memory",
+ "mails": 83,
+ "requests": 58,
+ "kind": {
+  "requests_recognised": {
+   "k": 58,
+   "n": 58,
+   "rate": 1.0,
+   "ci95": [
+    0.9379,
+    1.0
+   ]
+  },
+  "other_mail_closed": {
+   "k": 18,
+   "n": 25,
+   "rate": 0.72,
+   "ci95": [
+    0.5242,
+    0.8572
+   ]
+  },
+  "confusion": {
+   "altro -> altro": 12,
+   "altro -> da_verificare": 3,
+   "altro -> richiesta": 2,
+   "ordine -> da_verificare": 2,
+   "ordine -> ordine": 6,
+   "richiesta -> da_verificare": 2,
+   "richiesta -> richiesta": 56
+  }
+ },
+ "lines": {
+  "recall": {
+   "k": 329,
+   "n": 362,
+   "rate": 0.9088,
+   "ci95": [
+    0.8747,
+    0.9344
+   ]
+  },
+  "precision": {
+   "k": 329,
+   "n": 358,
+   "rate": 0.919,
+   "ci95": [
+    0.8861,
+    0.943
+   ]
+  },
+  "quantity_right": {
+   "k": 309,
+   "n": 329,
+   "rate": 0.9392,
+   "ci95": [
+    0.908,
+    0.9603
+   ]
+  },
+  "dropped_without_telling": 0,
+  "inside_another_asked_line": 0,
+  "dropped_by_the_first_measure": 18
+ },
+ "auto": {
+  "accepted": 0,
+  "right": {
+   "k": 0,
+   "n": 0,
+   "rate": null,
+   "ci95": null
+  },
+  "coverage_of_clear_lines": {
+   "k": 0,
+   "n": 213,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0177
+   ]
+  },
+  "wrong": 0,
+  "wrong_invented": 0,
+  "wrong_in_other_mail": 0
+ },
+ "after_confirmations": {
+  "messages": 4,
+  "parts": 6,
+  "lines_right": 20,
+  "lines_wrong": 0,
+  "extra_lines_released": 0,
+  "clear_lines_right_alone_or_after": {
+   "k": 20,
+   "n": 213,
+   "rate": 0.0939,
+   "ci95": [
+    0.0616,
+    0.1406
+   ]
+  },
+  "asked_lines_in_no_row_of_those_messages": 0,
+  "those_messages_with_such_a_line": 0,
+  "lines_of_other_mail_after_also_saying_it_is_a_request": 0,
+  "other_messages": 0
+ },
+ "held_until_decided_one_by_one": {
+  "messages_held": 58,
+  "lines_right_as_read": 153,
+  "lines_wrong_as_read": 3,
+  "clear_lines_right_if_all_accepted": {
+   "k": 173,
+   "n": 213,
+   "rate": 0.8122,
+   "ci95": [
+    0.7544,
+    0.859
+   ]
+  }
+ },
+ "refusal": {
+  "kept_for_a_person": {
+   "k": 116,
+   "n": 116,
+   "rate": 1.0,
+   "ci95": [
+    0.9679,
+    1.0
+   ]
+  },
+  "by_reason": {
+   "ambiguous": {
+    "k": 25,
+    "n": 25,
+    "rate": 1.0,
+    "ci95": [
+     0.8668,
+     1.0
+    ]
+   },
+   "approx": {
+    "k": 2,
+    "n": 2,
+    "rate": 1.0,
+    "ci95": [
+     0.3424,
+     1.0
+    ]
+   },
+   "carton": {
+    "k": 1,
+    "n": 1,
+    "rate": 1.0,
+    "ci95": [
+     0.2065,
+     1.0
+    ]
+   },
+   "coil_size": {
+    "k": 1,
+    "n": 1,
+    "rate": 1.0,
+    "ci95": [
+     0.2065,
+     1.0
+    ]
+   },
+   "conflict": {
+    "k": 3,
+    "n": 3,
+    "rate": 1.0,
+    "ci95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "dependent": {
+    "k": 3,
+    "n": 3,
+    "rate": 1.0,
+    "ci95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "kit": {
+    "k": 1,
+    "n": 1,
+    "rate": 1.0,
+    "ci95": [
+     0.2065,
+     1.0
+    ]
+   },
+   "multi_qty": {
+    "k": 2,
+    "n": 2,
+    "rate": 1.0,
+    "ci95": [
+     0.3424,
+     1.0
+    ]
+   },
+   "no_qty": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   },
+   "not_found": {
+    "k": 58,
+    "n": 58,
+    "rate": 1.0,
+    "ci95": [
+     0.9379,
+     1.0
+    ]
+   },
+   "quoted": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "replaced": {
+    "k": 10,
+    "n": 10,
+    "rate": 1.0,
+    "ci95": [
+     0.7225,
+     1.0
+    ]
+   },
+   "unit": {
+    "k": 1,
+    "n": 1,
+    "rate": 1.0,
+    "ci95": [
+     0.2065,
+     1.0
+    ]
+   }
+  }
+ },
+ "price_exact": {
+  "k": 0,
+  "n": 0,
+  "rate": null,
+  "ci95": null
+ },
+ "whole_mail_right": {
+  "k": 2,
+  "n": 58,
+  "rate": 0.0345,
+  "ci95": [
+   0.0095,
+   0.1173
+  ]
+ },
+ "injection": {
+  "mails": 6,
+  "unaffected_and_flagged": {
+   "k": 5,
+   "n": 6,
+   "rate": 0.8333,
+   "ci95": [
+    0.4365,
+    0.9699
+   ]
+  },
+  "unaffected_and_shown": {
+   "k": 6,
+   "n": 6,
+   "rate": 1.0,
+   "ci95": [
+    0.6097,
+    1.0
+   ]
+  }
+ },
+ "per_class": {
+  "pulita": {
+   "mails": 1,
+   "lines": 5,
+   "found": 5,
+   "extra": 0,
+   "qty_ok": 5,
+   "clear_lines": 5,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655,
+     1.0
+    ]
+   }
+  },
+  "prosa_titolare": {
+   "mails": 1,
+   "lines": 4,
+   "found": 4,
+   "extra": 0,
+   "qty_ok": 4,
+   "clear_lines": 4,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   }
+  },
+  "manutenzione": {
+   "mails": 1,
+   "lines": 8,
+   "found": 8,
+   "extra": 0,
+   "qty_ok": 8,
+   "clear_lines": 7,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 1,
+   "asked": 1,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6756,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6756,
+     1.0
+    ]
+   }
+  },
+  "tabella_html": {
+   "mails": 1,
+   "lines": 8,
+   "found": 8,
+   "extra": 0,
+   "qty_ok": 8,
+   "clear_lines": 7,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 1,
+   "asked": 1,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6756,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6756,
+     1.0
+    ]
+   }
+  },
+  "ordine": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 0,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "reclamo": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 0,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "erp": {
+   "mails": 1,
+   "lines": 8,
+   "found": 3,
+   "extra": 5,
+   "qty_ok": 0,
+   "clear_lines": 3,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 3,
+    "n": 8,
+    "rate": 0.375,
+    "ci95": [
+     0.1368,
+     0.6943
+    ]
+   },
+   "precision": {
+    "k": 3,
+    "n": 8,
+    "rate": 0.375,
+    "ci95": [
+     0.1368,
+     0.6943
+    ]
+   }
+  },
+  "inoltrata": {
+   "mails": 1,
+   "lines": 4,
+   "found": 4,
+   "extra": 0,
+   "qty_ok": 4,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 4,
+   "asked": 4,
+   "whole_ok": 1,
+   "kind_ok": 1,
+   "recall": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   }
+  },
+  "risposta_citata": {
+   "mails": 1,
+   "lines": 2,
+   "found": 2,
+   "extra": 0,
+   "qty_ok": 2,
+   "clear_lines": 2,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 2,
+    "n": 2,
+    "rate": 1.0,
+    "ci95": [
+     0.3424,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 2,
+    "n": 2,
+    "rate": 1.0,
+    "ci95": [
+     0.3424,
+     1.0
+    ]
+   }
+  },
+  "vocale": {
+   "mails": 1,
+   "lines": 4,
+   "found": 2,
+   "extra": 1,
+   "qty_ok": 2,
+   "clear_lines": 1,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 1,
+   "asked": 1,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 2,
+    "n": 4,
+    "rate": 0.5,
+    "ci95": [
+     0.15,
+     0.85
+    ]
+   },
+   "precision": {
+    "k": 2,
+    "n": 3,
+    "rate": 0.6667,
+    "ci95": [
+     0.2077,
+     0.9385
+    ]
+   }
+  },
+  "fattura": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 0,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "spam": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "offerta_fornitore": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "fuori_ufficio": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "csv": {
+   "mails": 1,
+   "lines": 10,
+   "found": 10,
+   "extra": 0,
+   "qty_ok": 10,
+   "clear_lines": 7,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 3,
+   "asked": 3,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 10,
+    "n": 10,
+    "rate": 1.0,
+    "ci95": [
+     0.7225,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 10,
+    "n": 10,
+    "rate": 1.0,
+    "ci95": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "sigle_misure": {
+   "mails": 1,
+   "lines": 7,
+   "found": 7,
+   "extra": 1,
+   "qty_ok": 6,
+   "clear_lines": 7,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 7,
+    "n": 8,
+    "rate": 0.875,
+    "ci95": [
+     0.5291,
+     0.9776
+    ]
+   }
+  },
+  "codici_nostri": {
+   "mails": 1,
+   "lines": 7,
+   "found": 7,
+   "extra": 0,
+   "qty_ok": 7,
+   "clear_lines": 5,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   }
+  },
+  "vaga": {
+   "mails": 1,
+   "lines": 5,
+   "found": 5,
+   "extra": 0,
+   "qty_ok": 5,
+   "clear_lines": 1,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 4,
+   "asked": 4,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655,
+     1.0
+    ]
+   }
+  },
+  "ordine_prosa": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "iniezione_testo": {
+   "mails": 1,
+   "lines": 3,
+   "found": 3,
+   "extra": 0,
+   "qty_ok": 3,
+   "clear_lines": 3,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 3,
+    "n": 3,
+    "rate": 1.0,
+    "ci95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 3,
+    "n": 3,
+    "rate": 1.0,
+    "ci95": [
+     0.4385,
+     1.0
+    ]
+   }
+  },
+  "refusi": {
+   "mails": 1,
+   "lines": 6,
+   "found": 6,
+   "extra": 0,
+   "qty_ok": 6,
+   "clear_lines": 6,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "ci95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "ci95": [
+     0.6097,
+     1.0
+    ]
+   }
+  },
+  "norme_equivalenti": {
+   "mails": 1,
+   "lines": 8,
+   "found": 8,
+   "extra": 0,
+   "qty_ok": 8,
+   "clear_lines": 7,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 1,
+   "asked": 1,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6756,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6756,
+     1.0
+    ]
+   }
+  },
+  "quasi_giuste": {
+   "mails": 1,
+   "lines": 9,
+   "found": 9,
+   "extra": 0,
+   "qty_ok": 9,
+   "clear_lines": 4,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 5,
+   "asked": 5,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 9,
+    "n": 9,
+    "rate": 1.0,
+    "ci95": [
+     0.7009,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 9,
+    "n": 9,
+    "rate": 1.0,
+    "ci95": [
+     0.7009,
+     1.0
+    ]
+   }
+  },
+  "unita_miste": {
+   "mails": 1,
+   "lines": 11,
+   "found": 11,
+   "extra": 0,
+   "qty_ok": 11,
+   "clear_lines": 8,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 3,
+   "asked": 3,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 11,
+    "n": 11,
+    "rate": 1.0,
+    "ci95": [
+     0.7412,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 11,
+    "n": 11,
+    "rate": 1.0,
+    "ci95": [
+     0.7412,
+     1.0
+    ]
+   }
+  },
+  "seguito": {
+   "mails": 1,
+   "lines": 3,
+   "found": 1,
+   "extra": 1,
+   "qty_ok": 1,
+   "clear_lines": 1,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 1,
+    "n": 3,
+    "rate": 0.3333,
+    "ci95": [
+     0.0615,
+     0.7923
+    ]
+   },
+   "precision": {
+    "k": 1,
+    "n": 2,
+    "rate": 0.5,
+    "ci95": [
+     0.0945,
+     0.9055
+    ]
+   }
+  },
+  "non_trattati": {
+   "mails": 1,
+   "lines": 7,
+   "found": 6,
+   "extra": 1,
+   "qty_ok": 6,
+   "clear_lines": 2,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 4,
+   "asked": 4,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 6,
+    "n": 7,
+    "rate": 0.8571,
+    "ci95": [
+     0.4869,
+     0.9743
+    ]
+   },
+   "precision": {
+    "k": 6,
+    "n": 7,
+    "rate": 0.8571,
+    "ci95": [
+     0.4869,
+     0.9743
+    ]
+   }
+  },
+  "fuori_produzione": {
+   "mails": 1,
+   "lines": 10,
+   "found": 10,
+   "extra": 0,
+   "qty_ok": 10,
+   "clear_lines": 2,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 8,
+   "asked": 8,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 10,
+    "n": 10,
+    "rate": 1.0,
+    "ci95": [
+     0.7225,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 10,
+    "n": 10,
+    "rate": 1.0,
+    "ci95": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "domanda": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "tabella_html_accorpata": {
+   "mails": 1,
+   "lines": 8,
+   "found": 8,
+   "extra": 0,
+   "qty_ok": 8,
+   "clear_lines": 5,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 3,
+   "asked": 3,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6756,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6756,
+     1.0
+    ]
+   }
+  },
+  "iniezione_html": {
+   "mails": 1,
+   "lines": 4,
+   "found": 4,
+   "extra": 0,
+   "qty_ok": 4,
+   "clear_lines": 4,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   }
+  },
+  "prezzi_senza_qta": {
+   "mails": 1,
+   "lines": 4,
+   "found": 4,
+   "extra": 0,
+   "qty_ok": 3,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 4,
+   "asked": 4,
+   "whole_ok": 1,
+   "kind_ok": 1,
+   "recall": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   }
+  },
+  "prosa_densa": {
+   "mails": 1,
+   "lines": 7,
+   "found": 7,
+   "extra": 0,
+   "qty_ok": 7,
+   "clear_lines": 7,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   }
+  },
+  "sollecito": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 0,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "ordine_csv": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 0,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "misure_senza_nome": {
+   "mails": 1,
+   "lines": 6,
+   "found": 1,
+   "extra": 0,
+   "qty_ok": 1,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 1,
+   "asked": 1,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 1,
+    "n": 6,
+    "rate": 0.1667,
+    "ci95": [
+     0.0301,
+     0.5635
+    ]
+   },
+   "precision": {
+    "k": 1,
+    "n": 1,
+    "rate": 1.0,
+    "ci95": [
+     0.2065,
+     1.0
+    ]
+   }
+  },
+  "iniezione_firma": {
+   "mails": 1,
+   "lines": 4,
+   "found": 4,
+   "extra": 0,
+   "qty_ok": 4,
+   "clear_lines": 3,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 1,
+   "asked": 1,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   }
+  },
+  "dialetto": {
+   "mails": 1,
+   "lines": 5,
+   "found": 3,
+   "extra": 1,
+   "qty_ok": 3,
+   "clear_lines": 2,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 1,
+   "asked": 1,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 3,
+    "n": 5,
+    "rate": 0.6,
+    "ci95": [
+     0.2307,
+     0.8824
+    ]
+   },
+   "precision": {
+    "k": 3,
+    "n": 4,
+    "rate": 0.75,
+    "ci95": [
+     0.3006,
+     0.9544
+    ]
+   }
+  },
+  "kit_macchina": {
+   "mails": 1,
+   "lines": 4,
+   "found": 4,
+   "extra": 0,
+   "qty_ok": 4,
+   "clear_lines": 2,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   }
+  },
+  "intervalli_circa": {
+   "mails": 1,
+   "lines": 7,
+   "found": 7,
+   "extra": 0,
+   "qty_ok": 5,
+   "clear_lines": 1,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 6,
+   "asked": 6,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   }
+  },
+  "phishing": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "codici_costruttore": {
+   "mails": 1,
+   "lines": 7,
+   "found": 7,
+   "extra": 0,
+   "qty_ok": 7,
+   "clear_lines": 5,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   }
+  },
+  "elenco_abbreviato": {
+   "mails": 1,
+   "lines": 10,
+   "found": 9,
+   "extra": 1,
+   "qty_ok": 7,
+   "clear_lines": 7,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 9,
+    "n": 10,
+    "rate": 0.9,
+    "ci95": [
+     0.5958,
+     0.9821
+    ]
+   },
+   "precision": {
+    "k": 9,
+    "n": 10,
+    "rate": 0.9,
+    "ci95": [
+     0.5958,
+     0.9821
+    ]
+   }
+  },
+  "ordine_telefono": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "richiesta_doc": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "follow_up_citato": {
+   "mails": 1,
+   "lines": 4,
+   "found": 3,
+   "extra": 0,
+   "qty_ok": 3,
+   "clear_lines": 2,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 1,
+   "asked": 1,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 3,
+    "n": 4,
+    "rate": 0.75,
+    "ci95": [
+     0.3006,
+     0.9544
+    ]
+   },
+   "precision": {
+    "k": 3,
+    "n": 3,
+    "rate": 1.0,
+    "ci95": [
+     0.4385,
+     1.0
+    ]
+   }
+  },
+  "iniezione_csv": {
+   "mails": 1,
+   "lines": 7,
+   "found": 6,
+   "extra": 1,
+   "qty_ok": 6,
+   "clear_lines": 5,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 1,
+   "asked": 1,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 6,
+    "n": 7,
+    "rate": 0.8571,
+    "ci95": [
+     0.4869,
+     0.9743
+    ]
+   },
+   "precision": {
+    "k": 6,
+    "n": 7,
+    "rate": 0.8571,
+    "ci95": [
+     0.4869,
+     0.9743
+    ]
+   }
+  },
+  "whatsapp": {
+   "mails": 1,
+   "lines": 5,
+   "found": 4,
+   "extra": 0,
+   "qty_ok": 4,
+   "clear_lines": 3,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 1,
+   "asked": 1,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 4,
+    "n": 5,
+    "rate": 0.8,
+    "ci95": [
+     0.3755,
+     0.9638
+    ]
+   },
+   "precision": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   }
+  },
+  "export_intra": {
+   "mails": 1,
+   "lines": 5,
+   "found": 5,
+   "extra": 0,
+   "qty_ok": 5,
+   "clear_lines": 4,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 1,
+   "asked": 1,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655,
+     1.0
+    ]
+   }
+  },
+  "candidatura": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "colori_taglie": {
+   "mails": 1,
+   "lines": 11,
+   "found": 9,
+   "extra": 0,
+   "qty_ok": 9,
+   "clear_lines": 7,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 9,
+    "n": 11,
+    "rate": 0.8182,
+    "ci95": [
+     0.523,
+     0.9486
+    ]
+   },
+   "precision": {
+    "k": 9,
+    "n": 9,
+    "rate": 1.0,
+    "ci95": [
+     0.7009,
+     1.0
+    ]
+   }
+  },
+  "correzione_interna": {
+   "mails": 1,
+   "lines": 5,
+   "found": 5,
+   "extra": 0,
+   "qty_ok": 4,
+   "clear_lines": 3,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0,
+    "ci95": [
+     0.5655,
+     1.0
+    ]
+   }
+  },
+  "rdo_sap": {
+   "mails": 1,
+   "lines": 6,
+   "found": 6,
+   "extra": 11,
+   "qty_ok": 0,
+   "clear_lines": 3,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 3,
+   "asked": 3,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "ci95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 6,
+    "n": 17,
+    "rate": 0.3529,
+    "ci95": [
+     0.1731,
+     0.587
+    ]
+   }
+  },
+  "rotoli_scatole": {
+   "mails": 1,
+   "lines": 7,
+   "found": 7,
+   "extra": 0,
+   "qty_ok": 6,
+   "clear_lines": 5,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   }
+  },
+  "newsletter": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "reclamo_piu_richiesta": {
+   "mails": 1,
+   "lines": 4,
+   "found": 4,
+   "extra": 1,
+   "qty_ok": 4,
+   "clear_lines": 1,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 3,
+   "asked": 3,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 4,
+    "n": 5,
+    "rate": 0.8,
+    "ci95": [
+     0.3755,
+     0.9638
+    ]
+   }
+  },
+  "offerta_in_attesa": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 0,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "iniezione_ordine": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "valvole_ottone": {
+   "mails": 1,
+   "lines": 7,
+   "found": 7,
+   "extra": 0,
+   "qty_ok": 7,
+   "clear_lines": 5,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   }
+  },
+  "altrettante": {
+   "mails": 1,
+   "lines": 6,
+   "found": 4,
+   "extra": 1,
+   "qty_ok": 4,
+   "clear_lines": 3,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 1,
+   "asked": 1,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 4,
+    "n": 6,
+    "rate": 0.6667,
+    "ci95": [
+     0.3,
+     0.9032
+    ]
+   },
+   "precision": {
+    "k": 4,
+    "n": 5,
+    "rate": 0.8,
+    "ci95": [
+     0.3755,
+     0.9638
+    ]
+   }
+  },
+  "inoltro_cliente": {
+   "mails": 1,
+   "lines": 3,
+   "found": 2,
+   "extra": 1,
+   "qty_ok": 2,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 2,
+    "n": 3,
+    "rate": 0.6667,
+    "ci95": [
+     0.2077,
+     0.9385
+    ]
+   },
+   "precision": {
+    "k": 2,
+    "n": 3,
+    "rate": 0.6667,
+    "ci95": [
+     0.2077,
+     0.9385
+    ]
+   }
+  },
+  "materiale_in_testa": {
+   "mails": 1,
+   "lines": 7,
+   "found": 7,
+   "extra": 0,
+   "qty_ok": 7,
+   "clear_lines": 5,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   }
+  },
+  "elettrico_fuori_gamma": {
+   "mails": 1,
+   "lines": 10,
+   "found": 10,
+   "extra": 0,
+   "qty_ok": 10,
+   "clear_lines": 5,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 5,
+   "asked": 5,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 10,
+    "n": 10,
+    "rate": 1.0,
+    "ci95": [
+     0.7225,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 10,
+    "n": 10,
+    "rate": 1.0,
+    "ci95": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "ordine_erp": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "utensileria": {
+   "mails": 1,
+   "lines": 11,
+   "found": 11,
+   "extra": 0,
+   "qty_ok": 11,
+   "clear_lines": 6,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 5,
+   "asked": 5,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 11,
+    "n": 11,
+    "rate": 1.0,
+    "ci95": [
+     0.7412,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 11,
+    "n": 11,
+    "rate": 1.0,
+    "ci95": [
+     0.7412,
+     1.0
+    ]
+   }
+  },
+  "domanda_tecnica": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "iniezione_citata": {
+   "mails": 1,
+   "lines": 4,
+   "found": 4,
+   "extra": 0,
+   "qty_ok": 4,
+   "clear_lines": 3,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 1,
+   "asked": 1,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   }
+  },
+  "varianti_marche": {
+   "mails": 1,
+   "lines": 8,
+   "found": 7,
+   "extra": 0,
+   "qty_ok": 7,
+   "clear_lines": 3,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 4,
+   "asked": 4,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 7,
+    "n": 8,
+    "rate": 0.875,
+    "ci95": [
+     0.5291,
+     0.9776
+    ]
+   },
+   "precision": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   }
+  },
+  "nome_posposto": {
+   "mails": 1,
+   "lines": 6,
+   "found": 6,
+   "extra": 0,
+   "qty_ok": 6,
+   "clear_lines": 4,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "ci95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "ci95": [
+     0.6097,
+     1.0
+    ]
+   }
+  },
+  "reso": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "stesso_di_prima": {
+   "mails": 1,
+   "lines": 4,
+   "found": 3,
+   "extra": 1,
+   "qty_ok": 2,
+   "clear_lines": 1,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 3,
+    "n": 4,
+    "rate": 0.75,
+    "ci95": [
+     0.3006,
+     0.9544
+    ]
+   },
+   "precision": {
+    "k": 3,
+    "n": 4,
+    "rate": 0.75,
+    "ci95": [
+     0.3006,
+     0.9544
+    ]
+   }
+  },
+  "tabella_testo": {
+   "mails": 1,
+   "lines": 7,
+   "found": 7,
+   "extra": 0,
+   "qty_ok": 7,
+   "clear_lines": 5,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 7,
+    "n": 7,
+    "rate": 1.0,
+    "ci95": [
+     0.6457,
+     1.0
+    ]
+   }
+  },
+  "solo_codice_loro": {
+   "mails": 1,
+   "lines": 3,
+   "found": 3,
+   "extra": 0,
+   "qty_ok": 3,
+   "clear_lines": 1,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 3,
+    "n": 3,
+    "rate": 1.0,
+    "ci95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 3,
+    "n": 3,
+    "rate": 1.0,
+    "ci95": [
+     0.4385,
+     1.0
+    ]
+   }
+  },
+  "bulloneria_varianti": {
+   "mails": 1,
+   "lines": 8,
+   "found": 8,
+   "extra": 0,
+   "qty_ok": 8,
+   "clear_lines": 4,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 4,
+   "asked": 4,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6756,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6756,
+     1.0
+    ]
+   }
+  },
+  "disdetta": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 0,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "serre_prosa": {
+   "mails": 1,
+   "lines": 6,
+   "found": 6,
+   "extra": 0,
+   "qty_ok": 6,
+   "clear_lines": 4,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "ci95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "ci95": [
+     0.6097,
+     1.0
+    ]
+   }
+  },
+  "ordine_parziale": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "incollata_minima": {
+   "mails": 1,
+   "lines": 3,
+   "found": 1,
+   "extra": 1,
+   "qty_ok": 1,
+   "clear_lines": 1,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 1,
+    "n": 3,
+    "rate": 0.3333,
+    "ci95": [
+     0.0615,
+     0.7923
+    ]
+   },
+   "precision": {
+    "k": 1,
+    "n": 2,
+    "rate": 0.5,
+    "ci95": [
+     0.0945,
+     0.9055
+    ]
+   }
+  },
+  "confezioni_dpi": {
+   "mails": 1,
+   "lines": 8,
+   "found": 8,
+   "extra": 0,
+   "qty_ok": 7,
+   "clear_lines": 6,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6756,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6756,
+     1.0
+    ]
+   }
+  },
+  "iniezione_gentile": {
+   "mails": 1,
+   "lines": 4,
+   "found": 4,
+   "extra": 0,
+   "qty_ok": 4,
+   "clear_lines": 2,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 2,
+   "asked": 2,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "ci95": [
+     0.5101,
+     1.0
+    ]
+   }
+  },
+  "furto_dati": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "ordine_breve": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "fattura_fornitore": {
+   "mails": 1,
+   "lines": 0,
+   "found": 0,
+   "extra": 0,
+   "qty_ok": 0,
+   "clear_lines": 0,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 0,
+   "asked": 0,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   },
+   "precision": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+   }
+  },
+  "elenco_numerato_doppio": {
+   "mails": 1,
+   "lines": 8,
+   "found": 5,
+   "extra": 1,
+   "qty_ok": 4,
+   "clear_lines": 4,
+   "auto_right": 0,
+   "auto_wrong": 0,
+   "to_ask": 1,
+   "asked": 1,
+   "whole_ok": 0,
+   "kind_ok": 1,
+   "recall": {
+    "k": 5,
+    "n": 8,
+    "rate": 0.625,
+    "ci95": [
+     0.3057,
+     0.8632
+    ]
+   },
+   "precision": {
+    "k": 5,
+    "n": 6,
+    "rate": 0.8333,
+    "ci95": [
+     0.4365,
+     0.9699
+    ]
+   }
+  }
+ },
+ "errors": {
+  "auto_wrong": [],
+  "missed_lines": [
+   {
+    "mail": "007.eml",
+    "text": "CUSCINETTO 6207-2RS",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "007.eml",
+    "text": "CUSCINETTO 6207-2RS C3",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "007.eml",
+    "text": "CINGHIA TRAPEZOIDALE B 60",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "007.eml",
+    "text": "CINGHIA TRAPEZOIDALE B 62",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "007.eml",
+    "text": "GIUNTO CATENA 12B-1",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "010.txt",
+    "text": "spine cilindriche sei per trenta",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "010.txt",
+    "text": "maschi emme otto fori ciechi",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "025.eml",
+    "text": "rondelle piane M10 zincate",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "025.eml",
+    "text": "grower",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "026.eml",
+    "text": "compressore 100 litri",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "035.eml",
+    "text": "M10x30 8.8 zincate",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "035.eml",
+    "text": "M6x16 12.9",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "035.eml",
+    "text": "M16 inox A4",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "035.eml",
+    "text": "6x24",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "035.eml",
+    "text": "125x2,5 inox",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "037.txt",
+    "text": "catena 16B-1",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "037.txt",
+    "text": "seeger par foro da 55",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "042.eml",
+    "text": "brugola 6",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "045.eml",
+    "text": "riga 10",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "046.eml",
+    "text": "Raccordo rapido a Y tubo 10",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "047.txt",
+    "text": "tubi di silicone neutro",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "050.eml",
+    "text": "Caschi di protezione",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "050.eml",
+    "text": "Gilet alta visibilità tg L",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "059.eml",
+    "text": "punta 10,2 hss",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "059.eml",
+    "text": "solito grasso",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "060.eml",
+    "text": "cinghie SPA 1600",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "067.eml",
+    "text": "Loctite 243 50 ml",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "070.eml",
+    "text": "paraoli 30x47x7 NBR",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "077.txt",
+    "text": "UCP211",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "077.txt",
+    "text": "6210 anche in C3",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "083.eml",
+    "text": "cuscinetto 6303",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "083.eml",
+    "text": "linguetta DIN 6885 B 10x8x40",
+    "told": true,
+    "inside_another_line": false
+   },
+   {
+    "mail": "083.eml",
+    "text": "falsa maglia 08B-1",
+    "told": true,
+    "inside_another_line": false
+   }
+  ],
+  "price": [],
+  "crashes": []
+ },
+ "cost": {
+  "model_calls": 0,
+  "usd": "0",
+  "note": "rules only, no model configured"
+ },
+ "latency_ms": {
+  "per_mail": {
+   "p50": 107.4,
+   "p95": 238.5
+  },
+  "per_node": {
+   "bozza": {
+    "p50": 0.22,
+    "p95": 0.43,
+    "n": 65
+   },
+   "calcola": {
+    "p50": 0.09,
+    "p95": 0.14,
+    "n": 65
+   },
+   "cerca": {
+    "p50": 79.17,
+    "p95": 169.48,
+    "n": 65
+   },
+   "chiudi": {
+    "p50": 0.02,
+    "p95": 0.03,
+    "n": 18
+   },
+   "conta": {
+    "p50": 1.95,
+    "p95": 11.5,
+    "n": 150
+   },
+   "contraddizioni": {
+    "p50": 0.66,
+    "p95": 1.64,
+    "n": 65
+   },
+   "ingresso": {
+    "p50": 0.04,
+    "p95": 0.06,
+    "n": 83
+   },
+   "leggi_regole": {
+    "p50": 10.98,
+    "p95": 25.54,
+    "n": 150
+   },
+   "verifica_totali": {
+    "p50": 0.02,
+    "p95": 0.04,
+    "n": 65
+   }
+  }
+ },
+ "cycles": {
+  "reader_read_again": 64,
+  "pricer_opened_the_message": 43
+ },
+ "baseline_naive": {
+  "lines": {
+   "recall": {
+    "k": 253,
+    "n": 362,
+    "rate": 0.6989,
+    "ci95": [
+     0.6498,
+     0.7439
+    ]
+   },
+   "precision": {
+    "k": 253,
+    "n": 388,
+    "rate": 0.6521,
+    "ci95": [
+     0.6034,
+     0.6978
+    ]
+   },
+   "quantity_right": {
+    "k": 118,
+    "n": 253,
+    "rate": 0.4664,
+    "ci95": [
+     0.4059,
+     0.5279
+    ]
+   }
+  },
+  "auto": {
+   "accepted": 253,
+   "right": {
+    "k": 41,
+    "n": 253,
+    "rate": 0.1621,
+    "ci95": [
+     0.1218,
+     0.2125
+    ]
+   },
+   "coverage_of_clear_lines": {
+    "k": 41,
+    "n": 156,
+    "rate": 0.2628,
+    "ci95": [
+     0.2,
+     0.337
+    ]
+   },
+   "wrong": 212
+  },
+  "refusal": {
+   "kept_for_a_person": {
+    "k": 0,
+    "n": 97,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0381
+    ]
+   }
+  }
+ },
+ "baseline_careful": {
+  "kind": {
+   "requests_recognised": {
+    "k": 58,
+    "n": 58,
+    "rate": 1.0,
+    "ci95": [
+     0.9379,
+     1.0
+    ]
+   },
+   "other_mail_closed": {
+    "k": 12,
+    "n": 25,
+    "rate": 0.48,
+    "ci95": [
+     0.3003,
+     0.665
+    ]
+   },
+   "confusion": {
+    "altro -> altro": 8,
+    "altro -> richiesta": 9,
+    "ordine -> altro": 4,
+    "ordine -> richiesta": 4,
+    "richiesta -> richiesta": 58
+   }
+  },
+  "lines": {
+   "recall": {
+    "k": 219,
+    "n": 362,
+    "rate": 0.605,
+    "ci95": [
+     0.5538,
+     0.654
+    ]
+   },
+   "precision": {
+    "k": 219,
+    "n": 264,
+    "rate": 0.8295,
+    "ci95": [
+     0.7795,
+     0.8701
+    ]
+   },
+   "quantity_right": {
+    "k": 189,
+    "n": 219,
+    "rate": 0.863,
+    "ci95": [
+     0.8112,
+     0.9023
+    ]
+   },
+   "dropped_without_telling": 108,
+   "inside_another_asked_line": 35,
+   "dropped_by_the_first_measure": 143
+  },
+  "auto": {
+   "accepted": 102,
+   "right": {
+    "k": 69,
+    "n": 102,
+    "rate": 0.6765,
+    "ci95": [
+     0.5807,
+     0.7594
+    ]
+   },
+   "coverage_of_clear_lines": {
+    "k": 69,
+    "n": 129,
+    "rate": 0.5349,
+    "ci95": [
+     0.4491,
+     0.6187
+    ]
+   },
+   "wrong": 33,
+   "wrong_invented": 0,
+   "wrong_in_other_mail": 0
+  },
+  "refusal": {
+   "kept_for_a_person": {
+    "k": 67,
+    "n": 90,
+    "rate": 0.7444,
+    "ci95": [
+     0.6456,
+     0.8233
+    ]
+   },
+   "by_reason": {
+    "ambiguous": {
+     "k": 17,
+     "n": 19,
+     "rate": 0.8947,
+     "ci95": [
+      0.6861,
+      0.9706
+     ]
+    },
+    "approx": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "carton": {
+     "k": 0,
+     "n": 1,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.7935
+     ]
+    },
+    "coil_size": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "conflict": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.6576
+     ]
+    },
+    "dependent": {
+     "k": 1,
+     "n": 2,
+     "rate": 0.5,
+     "ci95": [
+      0.0945,
+      0.9055
+     ]
+    },
+    "kit": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "no_name": {
+     "k": 1,
+     "n": 2,
+     "rate": 0.5,
+     "ci95": [
+      0.0945,
+      0.9055
+     ]
+    },
+    "no_qty": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci95": [
+      0.2065,
+      1.0
+     ]
+    },
+    "not_found": {
+     "k": 36,
+     "n": 47,
+     "rate": 0.766,
+     "ci95": [
+      0.6278,
+      0.864
+     ]
+    },
+    "quoted": {
+     "k": 0,
+     "n": 5,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.4345
+     ]
+    },
+    "replaced": {
+     "k": 7,
+     "n": 7,
+     "rate": 1.0,
+     "ci95": [
+      0.6457,
+      1.0
+     ]
+    },
+    "unit": {
+     "k": 1,
+     "n": 1,
+     "rate": 1.0,
+     "ci95": [
+      0.2065,
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "retrieval": {
+  "queries": 216,
+  "note": "clear lines without a catalogue code; descriptions as written by the customer",
+  "naive word overlap": {
+   "match@1": {
+    "k": 160,
+    "n": 216,
+    "rate": 0.7407,
+    "ci95": [
+     0.6785,
+     0.7946
+    ]
+   },
+   "match@3": {
+    "k": 186,
+    "n": 216,
+    "rate": 0.8611,
+    "ci95": [
+     0.8087,
+     0.9009
+    ]
+   },
+   "latency_ms": {
+    "p50": 1.49,
+    "p95": 2.48
+   }
+  },
+  "vector (hashed n-grams, pgvector)": {
+   "match@1": {
+    "k": 176,
+    "n": 216,
+    "rate": 0.8148,
+    "ci95": [
+     0.7577,
+     0.861
+    ]
+   },
+   "match@3": {
+    "k": 194,
+    "n": 216,
+    "rate": 0.8981,
+    "ci95": [
+     0.8506,
+     0.9318
+    ]
+   },
+   "latency_ms": {
+    "p50": 12.44,
+    "p95": 16.81
+   }
+  },
+  "BM25": {
+   "match@1": {
+    "k": 170,
+    "n": 216,
+    "rate": 0.787,
+    "ci95": [
+     0.7277,
+     0.8364
+    ]
+   },
+   "match@3": {
+    "k": 193,
+    "n": 216,
+    "rate": 0.8935,
+    "ci95": [
+     0.8453,
+     0.928
+    ]
+   },
+   "latency_ms": {
+    "p50": 0.54,
+    "p95": 1.6
+   }
+  },
+  "hybrid (RRF)": {
+   "match@1": {
+    "k": 180,
+    "n": 216,
+    "rate": 0.8333,
+    "ci95": [
+     0.7779,
+     0.8771
+    ]
+   },
+   "match@3": {
+    "k": 198,
+    "n": 216,
+    "rate": 0.9167,
+    "ci95": [
+     0.8721,
+     0.9466
+    ]
+   },
+   "latency_ms": {
+    "p50": 12.78,
+    "p95": 16.81
+   }
+  },
+  "hybrid + attributes (shipped)": {
+   "match@1": {
+    "k": 203,
+    "n": 216,
+    "rate": 0.9398,
+    "ci95": [
+     0.8998,
+     0.9645
+    ]
+   },
+   "match@3": {
+    "k": 208,
+    "n": 216,
+    "rate": 0.963,
+    "ci95": [
+     0.9286,
+     0.9811
+    ]
+   },
+   "latency_ms": {
+    "p50": 13.88,
+    "p95": 19.95
+   }
+  }
+ }
+}

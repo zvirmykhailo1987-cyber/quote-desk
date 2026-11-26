@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}{{ r.number or r.subject }}{% endblock %}
+{% block content %}
+<p class="eyebrow"><a href="/posta">Posta in uscita</a><span>{{ r.at | when }}</span></p>
+<div class="head"><div><h1>{{ r.number or r.subject }}</h1><p class="lead">A {{ r.recipient }} · approvato da {{ r.approved_by }} · non inviato fuori dalla prova</p></div>
+<div class="actions">{% if r.quote %}<a class="btn primary" href="/posta/{{ r.id }}/offerta.pdf">{{ m.icon('doc') }}Offerta PDF</a>{% endif %}<a class="btn" href="/richieste/{{ r.run_id }}">Lavorazione</a></div></div>
+<div class="desk">
+  <div class="card"><h2>{{ r.subject }}</h2><p class="sub">Testo del messaggio</p><pre class="preview totals">{{ r.body }}</pre></div>
+  {% if r.quote %}
+  <div class="table-wrap"><table class="fold">
+    <thead><tr><th>Articolo</th><th class="n">Quantità</th><th class="n">Prezzo netto</th><th class="n">Importo</th></tr></thead>
+    <tbody>{% for x in r.quote.lines %}<tr><td class="main"><code>{{ x.sku }}</code><div class="sub">{{ x.desc }}{% if x.notes %}<br>{{ x.notes | join('; ') }}{% endif %}</div></td><td class="n" data-l="Quantità">{{ x.qty | qty }} {{ UNIT_IT[x.unit] }}</td><td class="n" data-l="Prezzo netto">{{ x.net | unitprice }} €{% if x.price_per != 1 %}/{{ x.price_per }}{% endif %}</td><td class="n" data-l="Importo">{{ x.total | eur }}</td></tr>{% endfor %}</tbody>
+    <tfoot>
+      <tr><td colspan="3">Merce</td><td class="n">{{ r.quote.totals.goods | eur }}</td></tr>
+      {% if r.quote.totals.handling != '0.00' %}<tr><td colspan="3">Contributo di gestione</td><td class="n">{{ r.quote.totals.handling | eur }}</td></tr>{% endif %}
+      <tr><td colspan="3">Trasporto</td><td class="n">{{ 'porto franco' if r.quote.totals.transport == '0.00' else r.quote.totals.transport | eur }}</td></tr>
+      <tr><td colspan="3">{{ r.quote.totals.vat_text }}</td><td class="n">{{ r.quote.totals.vat | eur }}</td></tr>
+      <tr class="sum"><td colspan="3">Totale</td><td class="n">{{ r.quote.totals.total | eur }}</td></tr>
+    </tfoot>
+  </table></div>
+  {% else %}<div class="card"><h2>Domanda al cliente</h2><p class="reason muted totals">Quando arriva la risposta, la lavorazione riprende dallo stesso punto e le righe aperte vengono cercate di nuovo.</p></div>{% endif %}
+</div>
+{% endblock %}

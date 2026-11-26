@@ -1,0 +1,170 @@
+{
+ "dev": {
+  "all edges": {
+   "lines_found": 1063,
+   "of": 1063,
+   "quantity_right": 1061,
+   "taken_right": 224,
+   "taken_wrong": 0,
+   "held_right": 664,
+   "held_wrong": 0,
+   "kept_for_a_person": 168,
+   "lost_silently": 0,
+   "inside_another_line": 0
+  },
+  "without pricer_to_message": {
+   "lines_found": 1063,
+   "of": 1063,
+   "quantity_right": 1061,
+   "taken_right": 230,
+   "taken_wrong": 0,
+   "held_right": 658,
+   "held_wrong": 0,
+   "kept_for_a_person": 168,
+   "lost_silently": 0,
+   "inside_another_line": 0
+  },
+  "without reader_cycle": {
+   "lines_found": 1014,
+   "of": 1063,
+   "quantity_right": 1014,
+   "taken_right": 224,
+   "taken_wrong": 0,
+   "held_right": 666,
+   "held_wrong": 0,
+   "kept_for_a_person": 119,
+   "lost_silently": 0,
+   "inside_another_line": 0
+  },
+  "no edge": {
+   "lines_found": 1014,
+   "of": 1063,
+   "quantity_right": 1014,
+   "taken_right": 230,
+   "taken_wrong": 0,
+   "held_right": 660,
+   "held_wrong": 0,
+   "kept_for_a_person": 119,
+   "lost_silently": 0,
+   "inside_another_line": 0
+  }
+ },
+ "blind-1": {
+  "all edges": {
+   "lines_found": 329,
+   "of": 362,
+   "quantity_right": 309,
+   "taken_right": 0,
+   "taken_wrong": 0,
+   "held_right": 173,
+   "held_wrong": 3,
+   "kept_for_a_person": 116,
+   "lost_silently": 0,
+   "inside_another_line": 0
+  },
+  "without pricer_to_message": {
+   "lines_found": 329,
+   "of": 362,
+   "quantity_right": 309,
+   "taken_right": 2,
+   "taken_wrong": 0,
+   "held_right": 171,
+   "held_wrong": 3,
+   "kept_for_a_person": 116,
+   "lost_silently": 0,
+   "inside_another_line": 10
+  },
+  "without reader_cycle": {
+   "lines_found": 310,
+   "of": 362,
+   "quantity_right": 290,
+   "taken_right": 0,
+   "taken_wrong": 0,
+   "held_right": 163,
+   "held_wrong": 3,
+   "kept_for_a_person": 106,
+   "lost_silently": 0,
+   "inside_another_line": 0
+  },
+  "no edge": {
+   "lines_found": 310,
+   "of": 362,
+   "quantity_right": 290,
+   "taken_right": 2,
+   "taken_wrong": 0,
+   "held_right": 161,
+   "held_wrong": 3,
+   "kept_for_a_person": 106,
+   "lost_silently": 0,
+   "inside_another_line": 12
+  }
+ },
+ "blind-2": {
+  "all edges": {
+   "lines_found": 246,
+   "of": 257,
+   "quantity_right": 227,
+   "taken_right": 36,
+   "taken_wrong": 0,
+   "held_right": 124,
+   "held_wrong": 8,
+   "kept_for_a_person": 55,
+   "lost_silently": 0,
+   "inside_another_line": 0
+  },
+  "without pricer_to_message": {
+   "lines_found": 246,
+   "of": 257,
+   "quantity_right": 227,
+   "taken_right": 36,
+   "taken_wrong": 0,
+   "held_right": 124,
+   "held_wrong": 8,
+   "kept_for_a_person": 55,
+   "lost_silently": 0,
+   "inside_another_line": 1
+  },
+  "without reader_cycle": {
+   "lines_found": 238,
+   "of": 257,
+   "quantity_right": 219,
+   "taken_right": 36,
+   "taken_wrong": 0,
+   "held_right": 122,
+   "held_wrong": 8,
+   "kept_for_a_person": 50,
+   "lost_silently": 0,
+   "inside_another_line": 0
+  },
+  "no edge": {
+   "lines_found": 238,
+   "of": 257,
+   "quantity_right": 219,
+   "taken_right": 36,
+   "taken_wrong": 0,
+   "held_right": 122,
+   "held_wrong": 8,
+   "kept_for_a_person": 50,
+   "lost_silently": 0,
+   "inside_another_line": 5
+  }
+ },
+ "context": {
+  "all edges": {
+   "messages": 280,
+   "with_a_line_taken_that_the_sentence_may_change": 0
+  },
+  "without pricer_to_message": {
+   "messages": 280,
+   "with_a_line_taken_that_the_sentence_may_change": 57
+  },
+  "without reader_cycle": {
+   "messages": 280,
+   "with_a_line_taken_that_the_sentence_may_change": 0
+  },
+  "no edge": {
+   "messages": 280,
+   "with_a_line_taken_that_the_sentence_may_change": 57
+  }
+ }
+}

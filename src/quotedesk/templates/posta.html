@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Posta in uscita{% endblock %}
+{% block content %}
+<div class="head"><div><h1>Posta in uscita</h1><p class="lead">Offerte e domande approvate da una persona. In questa prova restano qui: non viene inviato nulla.</p></div></div>
+{% if rows %}
+<div class="table-wrap"><table class="fold">
+  <thead><tr><th>Messaggio</th><th>Destinatario</th><th>Numero</th><th class="n">Totale</th><th>Approvato da</th><th>Quando</th></tr></thead>
+  <tbody>{% for r in rows %}<tr>
+    <td class="main"><a href="/posta/{{ r.id }}">{{ r.subject }}</a><div class="sub">{{ 'Offerta' if r.kind == 'preventivo' else 'Domanda al cliente' }} · <a href="/richieste/{{ r.run_id }}">lavorazione</a></div></td>
+    <td data-l="A">{{ r.customer }}</td><td class="nowrap" data-l="Numero">{{ r.number or '' }}</td><td class="n" data-l="Totale">{% if r.quote %}{{ r.quote.totals.total | eur }}{% endif %}</td><td data-l="Approvato da">{{ r.approved_by }}</td><td class="nowrap">{{ r.at | when }}</td>
+  </tr>{% endfor %}</tbody>
+</table></div>
+{% else %}{{ m.empty('Nessun messaggio approvato finora.', 'send', '/richieste', 'Vai alle richieste') }}{% endif %}
+{% endblock %}

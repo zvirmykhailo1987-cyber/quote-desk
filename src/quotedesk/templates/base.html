@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>{% block title %}quote-desk{% endblock %} · quote-desk</title>
+<meta name="description" content="Richieste di preventivo lette, abbinate al catalogo e calcolate. Decide sempre una persona.">
+{% block head %}{% endblock %}
+<link rel="preload" href="/static/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/app.css?v={{ css_version }}">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+{% import "_macros.html" as m %}
+<a class="sr" href="#contenuto">Vai al contenuto</a>
+{% if me %}
+<div class="shell">
+  <aside class="rail">
+    <div class="rail-top"><a class="brand" href="/richieste"><img src="/static/favicon.svg" alt="" width="26" height="26"> quote-desk</a></div>
+    <nav class="main" aria-label="Principale">
+      {% for href, icon, label in [('/richieste', 'inbox', 'Richieste'), ('/posta', 'send', 'Posta in uscita'), ('/memoria', 'book', 'Memoria'), ('/catalogo', 'package', 'Catalogo'), ('/qualita', 'gauge', 'Qualità'), ('/registro', 'shield', 'Registro'), ('/stato', 'route', 'Stato')] %}
+      <a href="{{ href }}"{% if path.startswith(href) %} aria-current="page"{% endif %}>{{ m.icon(icon) }}{{ label }}</a>
+      {% endfor %}
+    </nav>
+    <div class="rail-foot">
+      <div class="who">
+        <span>{{ me.actor }}</span>
+        {% if me.demo %}
+        <form method="post" action="/ruolo">
+          <input type="hidden" name="csrf" value="{{ csrf }}">
+          <label class="sr" for="ruolo">Ruolo</label>
+          <select id="ruolo" name="role">
+            <option value="operatore"{% if me.role == 'operatore' %} selected{% endif %}>Operatore</option>
+            <option value="responsabile"{% if me.role == 'responsabile' %} selected{% endif %}>Responsabile</option>
+          </select>
+          <button class="btn sm" type="submit">Cambia ruolo</button>
+        </form>
+        {% else %}<span>{{ me.role | cap }}</span>{% endif %}
+      </div>
+      <form method="post" action="{{ '/prova/termina' if me.demo else '/esci' }}">
+        <input type="hidden" name="csrf" value="{{ csrf }}">
+        <button class="btn sm ghost" type="submit">{{ m.icon('logout') }}{% if me.demo %}<span>Termina<span class="long"> la prova</span></span>{% else %}Esci{% endif %}</button>
+      </form>
+    </div>
+  </aside>
+  <main id="contenuto">
+    {% block content %}{% endblock %}
+    <footer class="foot">
+      <p>{{ company.note }} Nessun messaggio esce da qui: la posta in uscita è una tabella.</p>
+      <p>© 2026 Mykhailo Zvir · MIT · v{{ version }}</p>
+    </footer>
+  </main>
+</div>
+{% else %}
+<div class="plain" id="contenuto">
+  <header class="plain-head"><a class="brand" href="/"><img src="/static/favicon.svg" alt="" width="26" height="26"> quote-desk</a>{% block plain_action %}{% endblock %}</header>
+  {{ self.content() }}
+  <footer class="foot">
+    <p>{{ company.note }}</p>
+    <p>© 2026 Mykhailo Zvir · MIT · v{{ version }}</p>
+  </footer>
+</div>
+{% endif %}
+</body>
+</html>

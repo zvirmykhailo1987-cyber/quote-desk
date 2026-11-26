@@ -1,0 +1,129 @@
+{
+ "workdays": 22,
+ "assumptions": {
+  "mails_per_day": 14,
+  "share_of_mail_from_customers_with_habits": 0.4,
+  "crash_probability_per_drain": 0.06,
+  "resent_mail": 0.04
+ },
+ "with_memory": {
+  "mails": 308,
+  "duplicates_received": 9,
+  "duplicate_runs": 0,
+  "runs_for_a_person": 299,
+  "closed_alone": 9,
+  "lines": 1035,
+  "lines_alone": 412,
+  "lines_alone_wrong": 0,
+  "lines_held": 358,
+  "parts_confirmed": 0,
+  "lines_kept_one_by_one": 371,
+  "decisions": 647,
+  "approvals": 280,
+  "approvals_with_unread_parts": 134,
+  "questions_sent": 10,
+  "crashes": 35,
+  "recovered": 35,
+  "stuck": 0,
+  "duplicates": 0,
+  "quotes_sent": 280,
+  "lines_sent": 920,
+  "wrong_sent": 0,
+  "rules_approved": 57,
+  "lines_by_memory": 164,
+  "lines_alone_rate": 0.3981,
+  "audit_entries": 1240,
+  "audit_intact": true,
+  "wrong_lines": [],
+  "weeks": [
+   {
+    "lines": 222,
+    "lines_alone": 50,
+    "lines_by_memory": 0,
+    "decisions": 174,
+    "alone_rate": 0.2252
+   },
+   {
+    "lines": 242,
+    "lines_alone": 127,
+    "lines_by_memory": 53,
+    "decisions": 122,
+    "alone_rate": 0.5248
+   },
+   {
+    "lines": 239,
+    "lines_alone": 83,
+    "lines_by_memory": 41,
+    "decisions": 164,
+    "alone_rate": 0.3473
+   },
+   {
+    "lines": 225,
+    "lines_alone": 107,
+    "lines_by_memory": 52,
+    "decisions": 123,
+    "alone_rate": 0.4756
+   }
+  ]
+ },
+ "without_memory": {
+  "mails": 308,
+  "duplicates_received": 8,
+  "duplicate_runs": 0,
+  "runs_for_a_person": 299,
+  "closed_alone": 9,
+  "lines": 1035,
+  "lines_alone": 188,
+  "lines_alone_wrong": 0,
+  "lines_held": 403,
+  "parts_confirmed": 0,
+  "lines_kept_one_by_one": 418,
+  "decisions": 873,
+  "approvals": 280,
+  "approvals_with_unread_parts": 194,
+  "questions_sent": 11,
+  "crashes": 47,
+  "recovered": 47,
+  "stuck": 0,
+  "duplicates": 0,
+  "quotes_sent": 280,
+  "lines_sent": 921,
+  "wrong_sent": 0,
+  "rules_approved": 0,
+  "lines_by_memory": 0,
+  "lines_alone_rate": 0.1816,
+  "audit_entries": 1263,
+  "audit_intact": true,
+  "wrong_lines": [],
+  "weeks": [
+   {
+    "lines": 222,
+    "lines_alone": 50,
+    "lines_by_memory": 0,
+    "decisions": 174,
+    "alone_rate": 0.2252
+   },
+   {
+    "lines": 242,
+    "lines_alone": 57,
+    "lines_by_memory": 0,
+    "decisions": 194,
+    "alone_rate": 0.2355
+   },
+   {
+    "lines": 239,
+    "lines_alone": 26,
+    "lines_by_memory": 0,
+    "decisions": 221,
+    "alone_rate": 0.1088
+   },
+   {
+    "lines": 225,
+    "lines_alone": 36,
+    "lines_by_memory": 0,
+    "decisions": 194,
+    "alone_rate": 0.16
+   }
+  ]
+ }
+}

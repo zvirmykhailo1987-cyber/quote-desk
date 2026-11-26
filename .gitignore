@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.egg-info/
+.env.local
+.env
+.coverage
+htmlcov/
+build/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.claude/
+out/
